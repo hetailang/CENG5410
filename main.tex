@@ -1,14 +1,113 @@
-\documentclass{article}
-\usepackage{graphicx} % Required for inserting images
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlist[itemize]{leftmargin=*,topsep=2pt,itemsep=1pt,parsep=0pt}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+\urlstyle{same}
 
-\title{CENG5410}
-\author{c4tlhz26 }
-\date{October 2026}
+\title{\vspace{-1.4cm}\large CENG5410 Project Proposal\\[5pt]
+\LARGE Understanding the Memory--Performance\\
+Trade-offs of PagedAttention on H100}
+\author{Zihao WANG \qquad Anbo FENG\\\small Group 16}
+\date{\small October 6, 2026 }
 
 \begin{document}
-
 \maketitle
+\vspace{-0.7cm}
 
-\section{Introduction}
+\section{Motivation and Research Question}
+
+PagedAttention divides each sequence's growing KV cache into fixed-size blocks stored at separate locations in GPU memory~\cite{pagedattention}. This improves allocation flexibility, but the relationship between allocation granularity and serving performance depends on the workload and hardware.
+
+\textbf{Research question: How does KV-cache block size affect memory efficiency and serving performance on an NVIDIA H100, and under what conditions do memory savings translate into higher throughput or lower latency?}
+
+We will examine unused capacity in partially filled blocks, the resulting limit on resident requests, and attention execution time. Smaller blocks may reduce fragmentation without improving performance if memory capacity is not the bottleneck or kernel overhead offsets the savings. A negligible benefit, supported by measurements and an explanation, is a valid outcome.
+
+Under the \emph{architecture-aware LLM serving} topic, we will contribute an analytical allocation model and a reproducible hardware characterization.
+
+\section{Methodology}
+
+\subsection{Analytical KV-cache Model}
+
+We will first consider a standard full-attention transformer on one GPU, without prefix sharing, sliding-window attention, or KV-cache quantization. Let $n_{\mathrm{layer}}$ be the number of layers, $n_{\mathrm{KV}}$ the KV-head count, $d_{\mathrm{head}}$ the head dimension, and $s$ the bytes per element. The KV storage per token is
+\[
+ c_{\mathrm{KV}}=2n_{\mathrm{layer}}n_{\mathrm{KV}}d_{\mathrm{head}}s.
+\]
+For $N$ resident sequences with materialized KV lengths $L_i$ and a block size of $B$ tokens, the idealized allocated storage and internal waste are
+\[
+ M_{\mathrm{alloc}}=c_{\mathrm{KV}}B\sum_{i=1}^{N}\left\lceil\frac{L_i}{B}\right\rceil,
+ \qquad
+ M_{\mathrm{waste}}=M_{\mathrm{alloc}}-c_{\mathrm{KV}}\sum_{i=1}^{N}L_i.
+\]
+We will replay request-length snapshots to estimate occupancy and capacity pressure under different block sizes and budgets. This model excludes metadata, allocator padding, and implementation-specific reservations; discrepancies with runtime counters will be measured and explained. It predicts memory demand and a capacity bound, \emph{not throughput directly}. After checking instrumentation on pilot workloads, we will validate it on separate request traces.
+
+\subsection{Controlled H100 Experiments}
+
+The initial implementation will use one H100, one 7B/8B-class dense full-attention model, and a fixed vLLM version, model precision, and attention backend. A pilot will verify the actual GPU configuration, model fit, and supported block sizes. Backend restrictions vary~\cite{backends}; we will select two or three supported sizes without switching backends between comparisons.
+
+We will hold scheduler settings, KV precision, and other optimizations constant, disable prefix caching and speculative decoding, and use the backend's default block size as the reference. Explicit KV-cache budgets~\cite{cacheconfig} will create both ample-capacity and memory-constrained conditions. Requests will have short, long, or mixed input-length distributions, with controlled output lengths and fixed seeds. Lengths will vary within each profile to avoid artifacts from block-aligned lengths. Low and high offered loads will be selected in the pilot and then held fixed across block sizes.
+
+\section{Evaluation and Expected Outcomes}
+
+\textbf{Memory and service metrics.} We will measure occupied KV blocks, estimated unused token slots, resident requests, and preemptions where available. We will distinguish the preallocated KV pool from blocks occupied by requests. Serving metrics will include completed output tokens per second, time to first token, and mean and tail time per output token. Runs will use the same request traces and a documented warm-up procedure, with at least three repetitions of the main configurations and variability reported. Queue growth, failures, and unfinished requests will also be reported so overload is not mistaken for sustainable throughput.
+
+\textbf{Architectural explanation.} For a small number of representative configurations, we will profile decode attention execution time and HBM traffic/bandwidth utilization. These measurements will help distinguish capacity benefits from changes in memory access and kernel execution. Profiling runs will be separate from end-to-end timing runs. We will inspect whether changing block size also changes the kernel path and explicitly report that limitation. A comparison against another serving framework will not be used to attribute gains specifically to PagedAttention.
+
+\textbf{Expected deliverables.}
+\begin{itemize}
+  \item An analytical allocation model, trace-replay scripts, and validation against runtime observations.
+  \item A reproducible benchmark setup recording hardware, software versions, backend, cache budgets, request traces, and relevant settings.
+  \item Plots connecting block size to fragmentation, capacity pressure, throughput, and latency, supported by selected kernel measurements.
+  \item A final report explaining when allocation granularity matters, when it does not, and the limits of generalizing beyond the tested model and H100 configuration.
+\end{itemize}
+
+\section{Plan, Scope, and Risks}
+
+The following milestones are proposed for the project period:
+
+\begin{tabularx}{\textwidth}{@{}p{2.8cm}X@{}}
+\toprule
+\textbf{Period} & \textbf{Milestone} \\
+\midrule
+Oct.\ 6--9 & Finalize the question and proposal; check environment and backend feasibility if access permits. \\
+Oct.\ 10--23 & Read the relevant vLLM allocation and attention paths; complete the pilot, instrumentation, and analytical model. \\
+Oct.\ 24--Nov.\ 6 & Validate allocation estimates and freeze workload profiles, budgets, and offered loads. \\
+Nov.\ 7--20 & Run the controlled experiment matrix and repeat measurements; analyze fragmentation and service performance. \\
+Nov.\ 21--Dec.\ 4 & Profile selected cases, investigate discrepancies, and draft the report and figures. \\
+Dec.\ 5--13 & Check reproducibility, finalize the report, and prepare presentation material if required. \\
+\bottomrule
+\end{tabularx}
+
+\textbf{Minimum complete project.} The core deliverable is a validated allocation model and a controlled H100 study explaining the observed service behavior. Custom CUDA kernels, dynamic block sizes, multi-GPU serving, and simulator integration are outside the core scope. One member can lead modeling/instrumentation and the other benchmarking/profiling; both will review the analysis and report.
+
+\textbf{Fallbacks.} If the selected backend supports too few block sizes, we will first seek one backend that supports at least two sizes on the same model. If this is infeasible, the hardware study will focus on workload and cache-budget sensitivity at a supported size; other block sizes will be explored only in the analytical model and clearly labeled as unvalidated on hardware. If fragmentation has little effect, we will quantify its upper bound and explain the dominant bottleneck rather than expand the scope to force a speedup. Prefix sharing is an optional extension only after the core study is complete.
+
+\vspace{-3pt}
+\begin{thebibliography}{3}
+\setlength{\itemsep}{0pt}
+\small
+\bibitem{pagedattention}
+W. Kwon et al., ``Efficient Memory Management for Large Language Model Serving with PagedAttention,'' SOSP, 2023.
+\url{https://arxiv.org/abs/2309.06180}.
+
+\bibitem{backends}
+vLLM, ``Attention Backend Feature Support.''
+\url{https://docs.vllm.ai/en/latest/design/attention_backends/}. Accessed Oct.\ 6, 2026.
+
+\bibitem{cacheconfig}
+vLLM, ``CacheConfig.''
+\url{https://docs.vllm.ai/en/stable/api/vllm/config/cache/}. Accessed Oct.\ 6, 2026.
+\end{thebibliography}
+
+\vspace{-3pt}
+{\footnotesize\textbf{AI assistance disclosure.} OpenAI Codex assisted with topic refinement, experimental-plan suggestions, and drafting this proposal. No experimental results are claimed in this draft.}
 
 \end{document}
