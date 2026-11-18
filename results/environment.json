@@ -1,0 +1,60 @@
+{
+  "checked_at_utc": "2026-11-13T10:40:41.105751+00:00",
+  "python": "3.11.15 (main, Apr  7 2026, 20:48:58) [Clang 22.1.1 ]",
+  "executable": "/data/260010071/CENG5410/.venv/bin/python",
+  "packages": {
+    "torch": "2.13.0+cu129",
+    "vllm": "0.32.0+cu129",
+    "transformers": "5.19.0",
+    "tokenizers": "0.23.3",
+    "huggingface-hub": "1.33.0",
+    "datasets": "5.2.0",
+    "pyarrow": "26.0.1",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "triton": "3.7.1",
+    "flashinfer-python": "0.7.0.post1"
+  },
+  "torch_cuda": "12.9",
+  "gpu": {
+    "name": "NVIDIA H100 80GB HBM3",
+    "capability": [
+      9,
+      0
+    ],
+    "total_memory_bytes": 85017624576,
+    "visible_count": 1
+  },
+  "nvidia_smi": {
+    "returncode": 0,
+    "output": "0, NVIDIA H100 80GB HBM3, GPU-67d53d24-2828-d99c-2641-31a5b658cc6c, 580.95.05, 81559 MiB"
+  },
+  "nvcc": {
+    "returncode": 0,
+    "output": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Tue_May_27_02:21:03_PDT_2025\nCuda compilation tools, release 12.9, V12.9.86\nBuild cuda_12.9.r12.9/compiler.36037853_0"
+  },
+  "nsys": {
+    "returncode": 0,
+    "output": "NVIDIA Nsight Systems version 2025.3.1.90-253135822126v0"
+  },
+  "ncu": {
+    "returncode": 0,
+    "output": "NVIDIA (R) Nsight Compute Command Line Profiler\nCopyright (c) 2018-2025 NVIDIA Corporation\nVersion 2025.2.1.0 (build 35987062) (public-release)"
+  },
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "dataset_rows": {
+    "train": 1801350,
+    "validation": 3760,
+    "test": 4358
+  },
+  "checks": {
+    "cuda_bf16_matmul": "passed",
+    "local_tokenizer": "passed",
+    "parquet_sample_reads": "passed",
+    "datasets_arrow": "passed",
+    "png_render": "passed"
+  }
+}

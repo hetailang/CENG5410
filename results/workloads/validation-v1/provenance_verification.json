@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-15T08:52:06.707990+00:00",
+  "trace_sha256": "ebfa80a9e0c9f1e20d33824343c6590449efb81a75003512115ecc1105309861",
+  "reference_train_sha256": "a64734b9e19427fa69065994b415ab6b2d0c9a120a780141a10e219f49b3ca45",
+  "request_count": 48,
+  "document_pool_count": 60,
+  "sampled_distinct_articles": 31,
+  "request_seed": 5411,
+  "inference_seed": 5410,
+  "sampling_changes": [
+    "document_pool_size",
+    "request_seed",
+    "split"
+  ],
+  "sweep_parameters_unchanged": true,
+  "worker_and_instrumentation_unchanged": true,
+  "requests_verified_against_validation_parquet": 48,
+  "sampled_article_hash_overlap_with_train_trace": 0,
+  "prompt_hash_overlap_with_train_trace": 0,
+  "test_split_used": false,
+  "config_sha256": {
+    "configs/validation.json": "93fc3d0eab66b1781bb2b9de803ae7aead4d2aeb54b589b0e6540ea8f92f80a1",
+    "configs/validation_sweep.json": "8220cc3665b9674c44c187e7644a71a413d0d4a2eb2e4035cf1c8271e40ff200"
+  },
+  "lengths": {
+    "short": {
+      "min": 202,
+      "max": 319,
+      "sum": 4289
+    },
+    "long": {
+      "min": 1288,
+      "max": 1530,
+      "sum": 22261
+    },
+    "mixed": {
+      "min": 192,
+      "max": 1533,
+      "sum": 13861
+    }
+  }
+}

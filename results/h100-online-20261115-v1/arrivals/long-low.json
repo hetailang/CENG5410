@@ -1,0 +1,757 @@
+[
+  {
+    "id": "a000000",
+    "source_id": "long-011",
+    "arrival_s": 0.07941819131344838
+  },
+  {
+    "id": "a000001",
+    "source_id": "long-012",
+    "arrival_s": 0.08458925729252303
+  },
+  {
+    "id": "a000002",
+    "source_id": "long-000",
+    "arrival_s": 0.2306509348483977
+  },
+  {
+    "id": "a000003",
+    "source_id": "long-001",
+    "arrival_s": 0.6006016887453572
+  },
+  {
+    "id": "a000004",
+    "source_id": "long-013",
+    "arrival_s": 1.0512762938576383
+  },
+  {
+    "id": "a000005",
+    "source_id": "long-010",
+    "arrival_s": 1.06544643672653
+  },
+  {
+    "id": "a000006",
+    "source_id": "long-014",
+    "arrival_s": 1.0762119933519079
+  },
+  {
+    "id": "a000007",
+    "source_id": "long-007",
+    "arrival_s": 1.2578699125271933
+  },
+  {
+    "id": "a000008",
+    "source_id": "long-003",
+    "arrival_s": 1.3411428774767808
+  },
+  {
+    "id": "a000009",
+    "source_id": "long-004",
+    "arrival_s": 1.3447650558603785
+  },
+  {
+    "id": "a000010",
+    "source_id": "long-015",
+    "arrival_s": 1.7979741512574636
+  },
+  {
+    "id": "a000011",
+    "source_id": "long-006",
+    "arrival_s": 1.9772894178492242
+  },
+  {
+    "id": "a000012",
+    "source_id": "long-009",
+    "arrival_s": 2.5947148194298597
+  },
+  {
+    "id": "a000013",
+    "source_id": "long-002",
+    "arrival_s": 2.729627301259651
+  },
+  {
+    "id": "a000014",
+    "source_id": "long-005",
+    "arrival_s": 2.9062942571626933
+  },
+  {
+    "id": "a000015",
+    "source_id": "long-008",
+    "arrival_s": 2.9163463341441886
+  },
+  {
+    "id": "a000016",
+    "source_id": "long-010",
+    "arrival_s": 3.019392552575839
+  },
+  {
+    "id": "a000017",
+    "source_id": "long-005",
+    "arrival_s": 3.1415363776604837
+  },
+  {
+    "id": "a000018",
+    "source_id": "long-006",
+    "arrival_s": 3.2427610646869907
+  },
+  {
+    "id": "a000019",
+    "source_id": "long-002",
+    "arrival_s": 4.286489167124075
+  },
+  {
+    "id": "a000020",
+    "source_id": "long-004",
+    "arrival_s": 5.503396404292081
+  },
+  {
+    "id": "a000021",
+    "source_id": "long-001",
+    "arrival_s": 5.544045580859405
+  },
+  {
+    "id": "a000022",
+    "source_id": "long-003",
+    "arrival_s": 5.547022577707215
+  },
+  {
+    "id": "a000023",
+    "source_id": "long-009",
+    "arrival_s": 5.631815923079947
+  },
+  {
+    "id": "a000024",
+    "source_id": "long-015",
+    "arrival_s": 5.838631134944206
+  },
+  {
+    "id": "a000025",
+    "source_id": "long-008",
+    "arrival_s": 6.032010765725385
+  },
+  {
+    "id": "a000026",
+    "source_id": "long-011",
+    "arrival_s": 6.466605590558626
+  },
+  {
+    "id": "a000027",
+    "source_id": "long-013",
+    "arrival_s": 6.609798717162572
+  },
+  {
+    "id": "a000028",
+    "source_id": "long-014",
+    "arrival_s": 6.662321000589733
+  },
+  {
+    "id": "a000029",
+    "source_id": "long-000",
+    "arrival_s": 6.994097732640562
+  },
+  {
+    "id": "a000030",
+    "source_id": "long-012",
+    "arrival_s": 7.317160139479716
+  },
+  {
+    "id": "a000031",
+    "source_id": "long-007",
+    "arrival_s": 7.871372726312113
+  },
+  {
+    "id": "a000032",
+    "source_id": "long-013",
+    "arrival_s": 8.418390351616381
+  },
+  {
+    "id": "a000033",
+    "source_id": "long-002",
+    "arrival_s": 8.943445023343996
+  },
+  {
+    "id": "a000034",
+    "source_id": "long-004",
+    "arrival_s": 8.947617982179244
+  },
+  {
+    "id": "a000035",
+    "source_id": "long-008",
+    "arrival_s": 9.088054007666022
+  },
+  {
+    "id": "a000036",
+    "source_id": "long-000",
+    "arrival_s": 9.176796086952923
+  },
+  {
+    "id": "a000037",
+    "source_id": "long-005",
+    "arrival_s": 9.427536938190984
+  },
+  {
+    "id": "a000038",
+    "source_id": "long-003",
+    "arrival_s": 10.686925101685162
+  },
+  {
+    "id": "a000039",
+    "source_id": "long-001",
+    "arrival_s": 10.7876073164374
+  },
+  {
+    "id": "a000040",
+    "source_id": "long-006",
+    "arrival_s": 11.253020627642869
+  },
+  {
+    "id": "a000041",
+    "source_id": "long-009",
+    "arrival_s": 11.82774788634255
+  },
+  {
+    "id": "a000042",
+    "source_id": "long-011",
+    "arrival_s": 11.883881283669945
+  },
+  {
+    "id": "a000043",
+    "source_id": "long-007",
+    "arrival_s": 11.973848983667002
+  },
+  {
+    "id": "a000044",
+    "source_id": "long-015",
+    "arrival_s": 12.422236785728165
+  },
+  {
+    "id": "a000045",
+    "source_id": "long-010",
+    "arrival_s": 12.55299929104403
+  },
+  {
+    "id": "a000046",
+    "source_id": "long-014",
+    "arrival_s": 12.916599521191449
+  },
+  {
+    "id": "a000047",
+    "source_id": "long-012",
+    "arrival_s": 13.105298028492331
+  },
+  {
+    "id": "a000048",
+    "source_id": "long-013",
+    "arrival_s": 13.334164100130767
+  },
+  {
+    "id": "a000049",
+    "source_id": "long-002",
+    "arrival_s": 13.986552311324717
+  },
+  {
+    "id": "a000050",
+    "source_id": "long-012",
+    "arrival_s": 14.036669112659728
+  },
+  {
+    "id": "a000051",
+    "source_id": "long-000",
+    "arrival_s": 14.359605464233681
+  },
+  {
+    "id": "a000052",
+    "source_id": "long-010",
+    "arrival_s": 14.450699531656966
+  },
+  {
+    "id": "a000053",
+    "source_id": "long-004",
+    "arrival_s": 15.122126791971585
+  },
+  {
+    "id": "a000054",
+    "source_id": "long-001",
+    "arrival_s": 15.251089733347944
+  },
+  {
+    "id": "a000055",
+    "source_id": "long-003",
+    "arrival_s": 15.443560828856086
+  },
+  {
+    "id": "a000056",
+    "source_id": "long-007",
+    "arrival_s": 15.681318555607046
+  },
+  {
+    "id": "a000057",
+    "source_id": "long-015",
+    "arrival_s": 15.88723628082375
+  },
+  {
+    "id": "a000058",
+    "source_id": "long-009",
+    "arrival_s": 16.030281468723118
+  },
+  {
+    "id": "a000059",
+    "source_id": "long-005",
+    "arrival_s": 16.34821761890488
+  },
+  {
+    "id": "a000060",
+    "source_id": "long-008",
+    "arrival_s": 16.596709755942058
+  },
+  {
+    "id": "a000061",
+    "source_id": "long-011",
+    "arrival_s": 16.733378676731732
+  },
+  {
+    "id": "a000062",
+    "source_id": "long-006",
+    "arrival_s": 16.819129143506576
+  },
+  {
+    "id": "a000063",
+    "source_id": "long-014",
+    "arrival_s": 17.56897657293025
+  },
+  {
+    "id": "a000064",
+    "source_id": "long-007",
+    "arrival_s": 17.83856964141839
+  },
+  {
+    "id": "a000065",
+    "source_id": "long-004",
+    "arrival_s": 17.84321115932702
+  },
+  {
+    "id": "a000066",
+    "source_id": "long-012",
+    "arrival_s": 17.844337189615878
+  },
+  {
+    "id": "a000067",
+    "source_id": "long-001",
+    "arrival_s": 18.033891704362347
+  },
+  {
+    "id": "a000068",
+    "source_id": "long-015",
+    "arrival_s": 18.239079757423447
+  },
+  {
+    "id": "a000069",
+    "source_id": "long-000",
+    "arrival_s": 18.474675361608387
+  },
+  {
+    "id": "a000070",
+    "source_id": "long-014",
+    "arrival_s": 18.79457218923057
+  },
+  {
+    "id": "a000071",
+    "source_id": "long-006",
+    "arrival_s": 18.94552207074646
+  },
+  {
+    "id": "a000072",
+    "source_id": "long-003",
+    "arrival_s": 19.48715575344876
+  },
+  {
+    "id": "a000073",
+    "source_id": "long-005",
+    "arrival_s": 19.962906570794804
+  },
+  {
+    "id": "a000074",
+    "source_id": "long-002",
+    "arrival_s": 20.110240290496208
+  },
+  {
+    "id": "a000075",
+    "source_id": "long-009",
+    "arrival_s": 20.343472653611276
+  },
+  {
+    "id": "a000076",
+    "source_id": "long-010",
+    "arrival_s": 20.545468636334736
+  },
+  {
+    "id": "a000077",
+    "source_id": "long-011",
+    "arrival_s": 20.700991385887946
+  },
+  {
+    "id": "a000078",
+    "source_id": "long-008",
+    "arrival_s": 20.874639829612477
+  },
+  {
+    "id": "a000079",
+    "source_id": "long-013",
+    "arrival_s": 21.03527901719196
+  },
+  {
+    "id": "a000080",
+    "source_id": "long-015",
+    "arrival_s": 21.144643062558668
+  },
+  {
+    "id": "a000081",
+    "source_id": "long-007",
+    "arrival_s": 21.415023968879453
+  },
+  {
+    "id": "a000082",
+    "source_id": "long-010",
+    "arrival_s": 21.531609661103573
+  },
+  {
+    "id": "a000083",
+    "source_id": "long-006",
+    "arrival_s": 21.82542863823039
+  },
+  {
+    "id": "a000084",
+    "source_id": "long-009",
+    "arrival_s": 21.893408641920043
+  },
+  {
+    "id": "a000085",
+    "source_id": "long-011",
+    "arrival_s": 22.177933496133836
+  },
+  {
+    "id": "a000086",
+    "source_id": "long-002",
+    "arrival_s": 22.283350491503054
+  },
+  {
+    "id": "a000087",
+    "source_id": "long-008",
+    "arrival_s": 22.373801072616626
+  },
+  {
+    "id": "a000088",
+    "source_id": "long-014",
+    "arrival_s": 22.605491648451054
+  },
+  {
+    "id": "a000089",
+    "source_id": "long-000",
+    "arrival_s": 22.694979248464406
+  },
+  {
+    "id": "a000090",
+    "source_id": "long-001",
+    "arrival_s": 22.723729245427492
+  },
+  {
+    "id": "a000091",
+    "source_id": "long-012",
+    "arrival_s": 22.866646188489657
+  },
+  {
+    "id": "a000092",
+    "source_id": "long-013",
+    "arrival_s": 23.226502504312368
+  },
+  {
+    "id": "a000093",
+    "source_id": "long-003",
+    "arrival_s": 23.320141715846162
+  },
+  {
+    "id": "a000094",
+    "source_id": "long-005",
+    "arrival_s": 23.336611090055914
+  },
+  {
+    "id": "a000095",
+    "source_id": "long-004",
+    "arrival_s": 23.447135101626163
+  },
+  {
+    "id": "a000096",
+    "source_id": "long-001",
+    "arrival_s": 24.260234359236748
+  },
+  {
+    "id": "a000097",
+    "source_id": "long-015",
+    "arrival_s": 24.46662108569976
+  },
+  {
+    "id": "a000098",
+    "source_id": "long-014",
+    "arrival_s": 24.784111654065693
+  },
+  {
+    "id": "a000099",
+    "source_id": "long-012",
+    "arrival_s": 24.86183188519741
+  },
+  {
+    "id": "a000100",
+    "source_id": "long-013",
+    "arrival_s": 24.987915439020014
+  },
+  {
+    "id": "a000101",
+    "source_id": "long-002",
+    "arrival_s": 26.02431043950013
+  },
+  {
+    "id": "a000102",
+    "source_id": "long-008",
+    "arrival_s": 26.35854899123251
+  },
+  {
+    "id": "a000103",
+    "source_id": "long-000",
+    "arrival_s": 27.36913312305831
+  },
+  {
+    "id": "a000104",
+    "source_id": "long-011",
+    "arrival_s": 27.574751089531464
+  },
+  {
+    "id": "a000105",
+    "source_id": "long-007",
+    "arrival_s": 27.661923563818974
+  },
+  {
+    "id": "a000106",
+    "source_id": "long-004",
+    "arrival_s": 27.87897607740955
+  },
+  {
+    "id": "a000107",
+    "source_id": "long-009",
+    "arrival_s": 28.268101058085264
+  },
+  {
+    "id": "a000108",
+    "source_id": "long-006",
+    "arrival_s": 28.467171320885193
+  },
+  {
+    "id": "a000109",
+    "source_id": "long-003",
+    "arrival_s": 28.773240820313585
+  },
+  {
+    "id": "a000110",
+    "source_id": "long-010",
+    "arrival_s": 30.011637529542867
+  },
+  {
+    "id": "a000111",
+    "source_id": "long-005",
+    "arrival_s": 30.15201870460654
+  },
+  {
+    "id": "a000112",
+    "source_id": "long-014",
+    "arrival_s": 30.707375885391077
+  },
+  {
+    "id": "a000113",
+    "source_id": "long-002",
+    "arrival_s": 31.376130810937795
+  },
+  {
+    "id": "a000114",
+    "source_id": "long-011",
+    "arrival_s": 31.897642124106447
+  },
+  {
+    "id": "a000115",
+    "source_id": "long-007",
+    "arrival_s": 32.41494833676984
+  },
+  {
+    "id": "a000116",
+    "source_id": "long-001",
+    "arrival_s": 32.49895847447215
+  },
+  {
+    "id": "a000117",
+    "source_id": "long-010",
+    "arrival_s": 32.51808336035779
+  },
+  {
+    "id": "a000118",
+    "source_id": "long-008",
+    "arrival_s": 32.61888780983404
+  },
+  {
+    "id": "a000119",
+    "source_id": "long-000",
+    "arrival_s": 33.38199327164421
+  },
+  {
+    "id": "a000120",
+    "source_id": "long-015",
+    "arrival_s": 33.57148193518168
+  },
+  {
+    "id": "a000121",
+    "source_id": "long-004",
+    "arrival_s": 33.84994035710902
+  },
+  {
+    "id": "a000122",
+    "source_id": "long-009",
+    "arrival_s": 33.875467803515335
+  },
+  {
+    "id": "a000123",
+    "source_id": "long-013",
+    "arrival_s": 34.17364401447186
+  },
+  {
+    "id": "a000124",
+    "source_id": "long-006",
+    "arrival_s": 34.25834200794608
+  },
+  {
+    "id": "a000125",
+    "source_id": "long-003",
+    "arrival_s": 34.26255759308663
+  },
+  {
+    "id": "a000126",
+    "source_id": "long-012",
+    "arrival_s": 34.266909875052235
+  },
+  {
+    "id": "a000127",
+    "source_id": "long-005",
+    "arrival_s": 34.53230916011714
+  },
+  {
+    "id": "a000128",
+    "source_id": "long-004",
+    "arrival_s": 34.58164489511788
+  },
+  {
+    "id": "a000129",
+    "source_id": "long-014",
+    "arrival_s": 34.74993059325307
+  },
+  {
+    "id": "a000130",
+    "source_id": "long-012",
+    "arrival_s": 34.98064329585951
+  },
+  {
+    "id": "a000131",
+    "source_id": "long-009",
+    "arrival_s": 35.46283998722053
+  },
+  {
+    "id": "a000132",
+    "source_id": "long-005",
+    "arrival_s": 36.06873793220503
+  },
+  {
+    "id": "a000133",
+    "source_id": "long-007",
+    "arrival_s": 36.603225279026496
+  },
+  {
+    "id": "a000134",
+    "source_id": "long-011",
+    "arrival_s": 36.72988089256624
+  },
+  {
+    "id": "a000135",
+    "source_id": "long-002",
+    "arrival_s": 36.790030204526936
+  },
+  {
+    "id": "a000136",
+    "source_id": "long-000",
+    "arrival_s": 37.00047857888318
+  },
+  {
+    "id": "a000137",
+    "source_id": "long-015",
+    "arrival_s": 37.182175309190356
+  },
+  {
+    "id": "a000138",
+    "source_id": "long-006",
+    "arrival_s": 37.400009115728274
+  },
+  {
+    "id": "a000139",
+    "source_id": "long-008",
+    "arrival_s": 37.47842245914012
+  },
+  {
+    "id": "a000140",
+    "source_id": "long-003",
+    "arrival_s": 38.42022374326775
+  },
+  {
+    "id": "a000141",
+    "source_id": "long-010",
+    "arrival_s": 38.52679672131156
+  },
+  {
+    "id": "a000142",
+    "source_id": "long-013",
+    "arrival_s": 38.58077710841221
+  },
+  {
+    "id": "a000143",
+    "source_id": "long-001",
+    "arrival_s": 38.72521811008142
+  },
+  {
+    "id": "a000144",
+    "source_id": "long-001",
+    "arrival_s": 38.879746158548265
+  },
+  {
+    "id": "a000145",
+    "source_id": "long-015",
+    "arrival_s": 38.93194446045076
+  },
+  {
+    "id": "a000146",
+    "source_id": "long-007",
+    "arrival_s": 39.26575615212714
+  },
+  {
+    "id": "a000147",
+    "source_id": "long-009",
+    "arrival_s": 39.42406406773706
+  },
+  {
+    "id": "a000148",
+    "source_id": "long-008",
+    "arrival_s": 39.46267692432724
+  },
+  {
+    "id": "a000149",
+    "source_id": "long-003",
+    "arrival_s": 39.7231273791774
+  },
+  {
+    "id": "a000150",
+    "source_id": "long-006",
+    "arrival_s": 39.87396218181356
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "analyzed_at_utc": "2026-11-15T14:37:12.832117+00:00",
+  "captures": 9,
+  "pure_decode_steps": 1506,
+  "attention_kernel_calls": 84336,
+  "unmatched_kernels": 0,
+  "source_sha256_verified": true,
+  "gpu": "NVIDIA H100 80GB HBM3, GPU-a9613237-47d6-a443-813d-85ab4cfcc7c8, 580.95.05, 81559, 0, 0",
+  "trace_sha256": "ebfa80a9e0c9f1e20d33824343c6590449efb81a75003512115ecc1105309861",
+  "input_sha256": {
+    "mixed-768-b16/kernel-analysis.json": "43d9e90af2606cb741294347aaeafb5ca94b4f0e2f05627e9c8f2568c9ba790a",
+    "long-1536-b16/kernel-analysis.json": "45743632f2c8d627f0175425b7234b127cc5eacf38815c40e8258045db809302",
+    "mixed-1536-b32/kernel-analysis.json": "d7e3d901165608e17de0f7b2cb52c511ca3295f81d18971099f96012d005e7ef",
+    "mixed-1536-b64/kernel-analysis.json": "f7e75e4ea19dca4148cdb73b0b0c831cb68e33c5da7ecf19b3ae526caba6f08b",
+    "mixed-768-b32/kernel-analysis.json": "c526d9a32ab764a6611bf5c76c7f1828e5196bf126f66dc64011e3d4505091b2",
+    "long-1536-b32/kernel-analysis.json": "08ac1167a7ef7915d80212005cba1f200d63ccfacdaa61eeec48ca8547e4fdb8",
+    "long-1536-b64/kernel-analysis.json": "16912a7e795b33905f1dea06ad2ef2b17c8108a88d17396e5b3b8e57e6a36d41",
+    "mixed-768-b64/kernel-analysis.json": "a13b5572d79c0c98710267c83ba1bd88dbe58013ca6a0f11b5e676d38a5482af",
+    "mixed-1536-b16/kernel-analysis.json": "ef2f4a0298bb6080ea96555736bddbaf5bce668b094f15d91a23ee97d8704670"
+  },
+  "same_symbols_across_all_captures": true,
+  "caveat": "One capture per configuration. Steps are not independent process replicates. Ordered context matching does not match physical KV layout or all runtime branches. Kernel duration sums exclude other kernels and are not service latency. No HBM counters."
+}

@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "code_and_archived_source_hashes": "passed",
+  "trace_sha256": "a64734b9e19427fa69065994b415ab6b2d0c9a120a780141a10e219f49b3ca45",
+  "final_request_lengths_checked": 144,
+  "groups": [
+    {
+      "block_size": 16,
+      "workload": "short",
+      "final_lengths_checked": 16,
+      "same_target_length_schedule_across_blocks": true,
+      "identical_outputs_within_repetitions": true
+    },
+    {
+      "block_size": 16,
+      "workload": "long",
+      "final_lengths_checked": 16,
+      "same_target_length_schedule_across_blocks": true,
+      "identical_outputs_within_repetitions": true
+    },
+    {
+      "block_size": 16,
+      "workload": "mixed",
+      "final_lengths_checked": 16,
+      "same_target_length_schedule_across_blocks": true,
+      "identical_outputs_within_repetitions": true
+    },
+    {
+      "block_size": 32,
+      "workload": "short",
+      "final_lengths_checked": 16,
+      "same_target_length_schedule_across_blocks": true,
+      "identical_outputs_within_repetitions": true
+    },
+    {
+      "block_size": 32,
+      "workload": "long",
+      "final_lengths_checked": 16,
+      "same_target_length_schedule_across_blocks": true,
+      "identical_outputs_within_repetitions": true
+    },
+    {
+      "block_size": 32,
+      "workload": "mixed",
+      "final_lengths_checked": 16,
+      "same_target_length_schedule_across_blocks": true,
+      "identical_outputs_within_repetitions": true
+    },
+    {
+      "block_size": 64,
+      "workload": "short",
+      "final_lengths_checked": 16,
+      "same_target_length_schedule_across_blocks": true,
+      "identical_outputs_within_repetitions": true
+    },
+    {
+      "block_size": 64,
+      "workload": "long",
+      "final_lengths_checked": 16,
+      "same_target_length_schedule_across_blocks": true,
+      "identical_outputs_within_repetitions": true
+    },
+    {
+      "block_size": 64,
+      "workload": "mixed",
+      "final_lengths_checked": 16,
+      "same_target_length_schedule_across_blocks": true,
+      "identical_outputs_within_repetitions": true
+    }
+  ]
+}

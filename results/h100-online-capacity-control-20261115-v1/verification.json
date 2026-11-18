@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "completed_processes": 9,
+  "planned_processes": 9,
+  "completed_windows": 18,
+  "conditions": 6,
+  "timed_requests": 7074,
+  "output_tokens": 905472,
+  "scheduler_steps": 93417,
+  "failures": 0,
+  "unfinished_after_drain": 0,
+  "failed_attempts": 0,
+  "sd_definition": "Sample SD of three independent processes per condition. Latency summaries are means/SDs of per-process arrival-cohort quantiles.",
+  "checked_reports": [
+    "r0-mixed-ample_bound-b64",
+    "r0-mixed-ample_bound-b16",
+    "r0-mixed-ample_bound-b32",
+    "r1-mixed-ample_bound-b64",
+    "r1-mixed-ample_bound-b32",
+    "r1-mixed-ample_bound-b16",
+    "r2-mixed-ample_bound-b32",
+    "r2-mixed-ample_bound-b64",
+    "r2-mixed-ample_bound-b16"
+  ],
+  "versions": {
+    "torch": "2.13.0+cu129",
+    "vllm": "0.32.0+cu129",
+    "transformers": "5.19.0",
+    "triton": "3.7.1"
+  },
+  "gpu": "NVIDIA H100 80GB HBM3, GPU-a9613237-47d6-a443-813d-85ab4cfcc7c8, 580.95.05, 81559, 0, 0",
+  "trace_sha256": "ebfa80a9e0c9f1e20d33824343c6590449efb81a75003512115ecc1105309861"
+}

@@ -1,0 +1,20 @@
+{
+  "dtype": "bfloat16",
+  "kv_cache_memory_bytes": 1610612736,
+  "max_model_len": 2048,
+  "max_num_seqs": 16,
+  "max_num_batched_tokens": 2048,
+  "async_scheduling": false,
+  "enable_prefix_caching": false,
+  "enable_chunked_prefill": true,
+  "enforce_eager": false,
+  "model": "/tmp/ceng5410-pressure-runtime-20261113-v2/model",
+  "tensor_parallel_size": 1,
+  "seed": 5410,
+  "block_size": 64,
+  "attention_backend": "FLASH_ATTN",
+  "attention_config": {
+    "flash_attn_version": 3
+  },
+  "disable_log_stats": false
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "seed": 5410,
+  "document_pool_size": 128,
+  "requests_per_workload": 16,
+  "prompt_ranges": {"short": [192, 319], "long": [1280, 1535]},
+  "workloads": ["short", "long", "mixed"],
+  "output_tokens": 128,
+  "block_sizes": [16, 32, 64],
+  "repetitions": 3,
+  "kv_cache_memory_bytes": 2147483648,
+  "max_model_len": 2048,
+  "max_num_seqs": 16,
+  "max_num_batched_tokens": 2048,
+  "dtype": "bfloat16",
+  "attention_backend": "FLASH_ATTN",
+  "flash_attn_version": 3,
+  "async_scheduling": false,
+  "enable_prefix_caching": false,
+  "enable_chunked_prefill": true,
+  "enforce_eager": false
+}

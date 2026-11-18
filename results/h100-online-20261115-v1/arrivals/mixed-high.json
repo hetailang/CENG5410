@@ -1,0 +1,3167 @@
+[
+  {
+    "id": "a000000",
+    "source_id": "mixed-010",
+    "arrival_s": 0.041374047783567736
+  },
+  {
+    "id": "a000001",
+    "source_id": "mixed-007",
+    "arrival_s": 0.11661924921079306
+  },
+  {
+    "id": "a000002",
+    "source_id": "mixed-006",
+    "arrival_s": 0.16513297864930376
+  },
+  {
+    "id": "a000003",
+    "source_id": "mixed-012",
+    "arrival_s": 0.24033051715711512
+  },
+  {
+    "id": "a000004",
+    "source_id": "mixed-013",
+    "arrival_s": 0.5428905350658886
+  },
+  {
+    "id": "a000005",
+    "source_id": "mixed-008",
+    "arrival_s": 0.5562855879003411
+  },
+  {
+    "id": "a000006",
+    "source_id": "mixed-009",
+    "arrival_s": 0.6443485093769556
+  },
+  {
+    "id": "a000007",
+    "source_id": "mixed-000",
+    "arrival_s": 0.6512701005563555
+  },
+  {
+    "id": "a000008",
+    "source_id": "mixed-005",
+    "arrival_s": 0.7301652585961761
+  },
+  {
+    "id": "a000009",
+    "source_id": "mixed-001",
+    "arrival_s": 0.8431466752691056
+  },
+  {
+    "id": "a000010",
+    "source_id": "mixed-002",
+    "arrival_s": 0.8570519207578726
+  },
+  {
+    "id": "a000011",
+    "source_id": "mixed-014",
+    "arrival_s": 1.0094189413777972
+  },
+  {
+    "id": "a000012",
+    "source_id": "mixed-003",
+    "arrival_s": 1.0823448743918809
+  },
+  {
+    "id": "a000013",
+    "source_id": "mixed-011",
+    "arrival_s": 1.1443835669090099
+  },
+  {
+    "id": "a000014",
+    "source_id": "mixed-015",
+    "arrival_s": 1.1639370661433084
+  },
+  {
+    "id": "a000015",
+    "source_id": "mixed-004",
+    "arrival_s": 1.2251228945346722
+  },
+  {
+    "id": "a000016",
+    "source_id": "mixed-000",
+    "arrival_s": 1.2508893859603394
+  },
+  {
+    "id": "a000017",
+    "source_id": "mixed-014",
+    "arrival_s": 1.3136251117346944
+  },
+  {
+    "id": "a000018",
+    "source_id": "mixed-003",
+    "arrival_s": 1.3803294549235103
+  },
+  {
+    "id": "a000019",
+    "source_id": "mixed-005",
+    "arrival_s": 1.3957256393656985
+  },
+  {
+    "id": "a000020",
+    "source_id": "mixed-015",
+    "arrival_s": 1.4121972981688629
+  },
+  {
+    "id": "a000021",
+    "source_id": "mixed-007",
+    "arrival_s": 1.4461865604691255
+  },
+  {
+    "id": "a000022",
+    "source_id": "mixed-009",
+    "arrival_s": 1.4635470706393503
+  },
+  {
+    "id": "a000023",
+    "source_id": "mixed-002",
+    "arrival_s": 1.5150056516200772
+  },
+  {
+    "id": "a000024",
+    "source_id": "mixed-001",
+    "arrival_s": 1.6495885951117981
+  },
+  {
+    "id": "a000025",
+    "source_id": "mixed-006",
+    "arrival_s": 1.701162344328171
+  },
+  {
+    "id": "a000026",
+    "source_id": "mixed-012",
+    "arrival_s": 1.828496917605524
+  },
+  {
+    "id": "a000027",
+    "source_id": "mixed-013",
+    "arrival_s": 1.9057211945061159
+  },
+  {
+    "id": "a000028",
+    "source_id": "mixed-004",
+    "arrival_s": 1.9094339769187667
+  },
+  {
+    "id": "a000029",
+    "source_id": "mixed-010",
+    "arrival_s": 1.9678819256611795
+  },
+  {
+    "id": "a000030",
+    "source_id": "mixed-011",
+    "arrival_s": 2.0821720319585393
+  },
+  {
+    "id": "a000031",
+    "source_id": "mixed-008",
+    "arrival_s": 2.0861744517605336
+  },
+  {
+    "id": "a000032",
+    "source_id": "mixed-015",
+    "arrival_s": 2.1223329491800964
+  },
+  {
+    "id": "a000033",
+    "source_id": "mixed-013",
+    "arrival_s": 2.2828667092971013
+  },
+  {
+    "id": "a000034",
+    "source_id": "mixed-002",
+    "arrival_s": 2.348867751233052
+  },
+  {
+    "id": "a000035",
+    "source_id": "mixed-007",
+    "arrival_s": 2.491329607253414
+  },
+  {
+    "id": "a000036",
+    "source_id": "mixed-000",
+    "arrival_s": 2.496043814732377
+  },
+  {
+    "id": "a000037",
+    "source_id": "mixed-009",
+    "arrival_s": 2.4998594210419163
+  },
+  {
+    "id": "a000038",
+    "source_id": "mixed-006",
+    "arrival_s": 2.517364368135473
+  },
+  {
+    "id": "a000039",
+    "source_id": "mixed-003",
+    "arrival_s": 2.544159690257016
+  },
+  {
+    "id": "a000040",
+    "source_id": "mixed-001",
+    "arrival_s": 2.5512850350855127
+  },
+  {
+    "id": "a000041",
+    "source_id": "mixed-011",
+    "arrival_s": 2.625680573891011
+  },
+  {
+    "id": "a000042",
+    "source_id": "mixed-004",
+    "arrival_s": 2.7923519978552265
+  },
+  {
+    "id": "a000043",
+    "source_id": "mixed-008",
+    "arrival_s": 2.809764248148092
+  },
+  {
+    "id": "a000044",
+    "source_id": "mixed-010",
+    "arrival_s": 3.1578948481176496
+  },
+  {
+    "id": "a000045",
+    "source_id": "mixed-005",
+    "arrival_s": 3.4507438410865134
+  },
+  {
+    "id": "a000046",
+    "source_id": "mixed-012",
+    "arrival_s": 3.4604389848528587
+  },
+  {
+    "id": "a000047",
+    "source_id": "mixed-014",
+    "arrival_s": 3.60215580824448
+  },
+  {
+    "id": "a000048",
+    "source_id": "mixed-002",
+    "arrival_s": 3.7050235469096866
+  },
+  {
+    "id": "a000049",
+    "source_id": "mixed-013",
+    "arrival_s": 3.705687283120608
+  },
+  {
+    "id": "a000050",
+    "source_id": "mixed-008",
+    "arrival_s": 3.739808890571182
+  },
+  {
+    "id": "a000051",
+    "source_id": "mixed-015",
+    "arrival_s": 3.755631723563932
+  },
+  {
+    "id": "a000052",
+    "source_id": "mixed-004",
+    "arrival_s": 3.8204090432210314
+  },
+  {
+    "id": "a000053",
+    "source_id": "mixed-000",
+    "arrival_s": 3.831199074623868
+  },
+  {
+    "id": "a000054",
+    "source_id": "mixed-006",
+    "arrival_s": 3.874141535585288
+  },
+  {
+    "id": "a000055",
+    "source_id": "mixed-012",
+    "arrival_s": 3.95843344287985
+  },
+  {
+    "id": "a000056",
+    "source_id": "mixed-014",
+    "arrival_s": 4.068775195904236
+  },
+  {
+    "id": "a000057",
+    "source_id": "mixed-011",
+    "arrival_s": 4.076647520663311
+  },
+  {
+    "id": "a000058",
+    "source_id": "mixed-001",
+    "arrival_s": 4.100431601321011
+  },
+  {
+    "id": "a000059",
+    "source_id": "mixed-003",
+    "arrival_s": 4.145385994056926
+  },
+  {
+    "id": "a000060",
+    "source_id": "mixed-007",
+    "arrival_s": 4.229407406812499
+  },
+  {
+    "id": "a000061",
+    "source_id": "mixed-009",
+    "arrival_s": 4.270435815682423
+  },
+  {
+    "id": "a000062",
+    "source_id": "mixed-005",
+    "arrival_s": 4.303898176120976
+  },
+  {
+    "id": "a000063",
+    "source_id": "mixed-010",
+    "arrival_s": 4.312998360978418
+  },
+  {
+    "id": "a000064",
+    "source_id": "mixed-004",
+    "arrival_s": 4.329805729400288
+  },
+  {
+    "id": "a000065",
+    "source_id": "mixed-014",
+    "arrival_s": 4.342858796577458
+  },
+  {
+    "id": "a000066",
+    "source_id": "mixed-008",
+    "arrival_s": 4.352909089417871
+  },
+  {
+    "id": "a000067",
+    "source_id": "mixed-010",
+    "arrival_s": 4.37302105810195
+  },
+  {
+    "id": "a000068",
+    "source_id": "mixed-012",
+    "arrival_s": 4.4005410637051385
+  },
+  {
+    "id": "a000069",
+    "source_id": "mixed-013",
+    "arrival_s": 4.547724923250906
+  },
+  {
+    "id": "a000070",
+    "source_id": "mixed-005",
+    "arrival_s": 4.67140916367609
+  },
+  {
+    "id": "a000071",
+    "source_id": "mixed-000",
+    "arrival_s": 4.680612535207303
+  },
+  {
+    "id": "a000072",
+    "source_id": "mixed-006",
+    "arrival_s": 4.692186043675314
+  },
+  {
+    "id": "a000073",
+    "source_id": "mixed-009",
+    "arrival_s": 4.697622705412177
+  },
+  {
+    "id": "a000074",
+    "source_id": "mixed-001",
+    "arrival_s": 4.734181399302512
+  },
+  {
+    "id": "a000075",
+    "source_id": "mixed-007",
+    "arrival_s": 4.754216697690514
+  },
+  {
+    "id": "a000076",
+    "source_id": "mixed-015",
+    "arrival_s": 4.871518957807618
+  },
+  {
+    "id": "a000077",
+    "source_id": "mixed-003",
+    "arrival_s": 4.884570976694678
+  },
+  {
+    "id": "a000078",
+    "source_id": "mixed-002",
+    "arrival_s": 4.922544385478544
+  },
+  {
+    "id": "a000079",
+    "source_id": "mixed-011",
+    "arrival_s": 4.934973779777366
+  },
+  {
+    "id": "a000080",
+    "source_id": "mixed-014",
+    "arrival_s": 4.948916909732551
+  },
+  {
+    "id": "a000081",
+    "source_id": "mixed-004",
+    "arrival_s": 5.024951566409437
+  },
+  {
+    "id": "a000082",
+    "source_id": "mixed-006",
+    "arrival_s": 5.123257811372222
+  },
+  {
+    "id": "a000083",
+    "source_id": "mixed-003",
+    "arrival_s": 5.239152687034331
+  },
+  {
+    "id": "a000084",
+    "source_id": "mixed-008",
+    "arrival_s": 5.366676528775844
+  },
+  {
+    "id": "a000085",
+    "source_id": "mixed-000",
+    "arrival_s": 5.397914741294101
+  },
+  {
+    "id": "a000086",
+    "source_id": "mixed-007",
+    "arrival_s": 5.448003819530305
+  },
+  {
+    "id": "a000087",
+    "source_id": "mixed-012",
+    "arrival_s": 5.705063962520992
+  },
+  {
+    "id": "a000088",
+    "source_id": "mixed-001",
+    "arrival_s": 5.754240773689537
+  },
+  {
+    "id": "a000089",
+    "source_id": "mixed-002",
+    "arrival_s": 5.767615330259501
+  },
+  {
+    "id": "a000090",
+    "source_id": "mixed-011",
+    "arrival_s": 5.7941109158969475
+  },
+  {
+    "id": "a000091",
+    "source_id": "mixed-013",
+    "arrival_s": 5.86734039375355
+  },
+  {
+    "id": "a000092",
+    "source_id": "mixed-009",
+    "arrival_s": 5.880324297468528
+  },
+  {
+    "id": "a000093",
+    "source_id": "mixed-015",
+    "arrival_s": 5.901266856135291
+  },
+  {
+    "id": "a000094",
+    "source_id": "mixed-005",
+    "arrival_s": 5.928995789881732
+  },
+  {
+    "id": "a000095",
+    "source_id": "mixed-010",
+    "arrival_s": 5.943536617954341
+  },
+  {
+    "id": "a000096",
+    "source_id": "mixed-002",
+    "arrival_s": 5.953223642223917
+  },
+  {
+    "id": "a000097",
+    "source_id": "mixed-008",
+    "arrival_s": 5.960066871797179
+  },
+  {
+    "id": "a000098",
+    "source_id": "mixed-013",
+    "arrival_s": 6.000314210345963
+  },
+  {
+    "id": "a000099",
+    "source_id": "mixed-004",
+    "arrival_s": 6.126852195176448
+  },
+  {
+    "id": "a000100",
+    "source_id": "mixed-007",
+    "arrival_s": 6.1829220042635
+  },
+  {
+    "id": "a000101",
+    "source_id": "mixed-000",
+    "arrival_s": 6.196133231160414
+  },
+  {
+    "id": "a000102",
+    "source_id": "mixed-003",
+    "arrival_s": 6.2094007789966374
+  },
+  {
+    "id": "a000103",
+    "source_id": "mixed-009",
+    "arrival_s": 6.219846573367875
+  },
+  {
+    "id": "a000104",
+    "source_id": "mixed-010",
+    "arrival_s": 6.281643761122333
+  },
+  {
+    "id": "a000105",
+    "source_id": "mixed-011",
+    "arrival_s": 6.329137981752244
+  },
+  {
+    "id": "a000106",
+    "source_id": "mixed-012",
+    "arrival_s": 6.34481802000229
+  },
+  {
+    "id": "a000107",
+    "source_id": "mixed-001",
+    "arrival_s": 6.4237458415886515
+  },
+  {
+    "id": "a000108",
+    "source_id": "mixed-015",
+    "arrival_s": 6.424981609822702
+  },
+  {
+    "id": "a000109",
+    "source_id": "mixed-014",
+    "arrival_s": 6.447090874262813
+  },
+  {
+    "id": "a000110",
+    "source_id": "mixed-005",
+    "arrival_s": 6.48530528824056
+  },
+  {
+    "id": "a000111",
+    "source_id": "mixed-006",
+    "arrival_s": 6.489461332483885
+  },
+  {
+    "id": "a000112",
+    "source_id": "mixed-010",
+    "arrival_s": 6.506687900239614
+  },
+  {
+    "id": "a000113",
+    "source_id": "mixed-014",
+    "arrival_s": 6.669605611660284
+  },
+  {
+    "id": "a000114",
+    "source_id": "mixed-003",
+    "arrival_s": 6.676630880754683
+  },
+  {
+    "id": "a000115",
+    "source_id": "mixed-002",
+    "arrival_s": 6.6864979295775715
+  },
+  {
+    "id": "a000116",
+    "source_id": "mixed-015",
+    "arrival_s": 6.767632702252203
+  },
+  {
+    "id": "a000117",
+    "source_id": "mixed-005",
+    "arrival_s": 6.836763832116932
+  },
+  {
+    "id": "a000118",
+    "source_id": "mixed-013",
+    "arrival_s": 7.074270631027385
+  },
+  {
+    "id": "a000119",
+    "source_id": "mixed-004",
+    "arrival_s": 7.113895217154541
+  },
+  {
+    "id": "a000120",
+    "source_id": "mixed-009",
+    "arrival_s": 7.145800382303851
+  },
+  {
+    "id": "a000121",
+    "source_id": "mixed-008",
+    "arrival_s": 7.153802028545095
+  },
+  {
+    "id": "a000122",
+    "source_id": "mixed-011",
+    "arrival_s": 7.183111793255802
+  },
+  {
+    "id": "a000123",
+    "source_id": "mixed-012",
+    "arrival_s": 7.208274934400736
+  },
+  {
+    "id": "a000124",
+    "source_id": "mixed-007",
+    "arrival_s": 7.279586621095725
+  },
+  {
+    "id": "a000125",
+    "source_id": "mixed-001",
+    "arrival_s": 7.316847689910147
+  },
+  {
+    "id": "a000126",
+    "source_id": "mixed-006",
+    "arrival_s": 7.386108456187753
+  },
+  {
+    "id": "a000127",
+    "source_id": "mixed-000",
+    "arrival_s": 7.41446278147825
+  },
+  {
+    "id": "a000128",
+    "source_id": "mixed-014",
+    "arrival_s": 7.454053273493194
+  },
+  {
+    "id": "a000129",
+    "source_id": "mixed-013",
+    "arrival_s": 7.533753890742204
+  },
+  {
+    "id": "a000130",
+    "source_id": "mixed-006",
+    "arrival_s": 7.646715589487199
+  },
+  {
+    "id": "a000131",
+    "source_id": "mixed-000",
+    "arrival_s": 7.67747336267953
+  },
+  {
+    "id": "a000132",
+    "source_id": "mixed-009",
+    "arrival_s": 7.752802959441068
+  },
+  {
+    "id": "a000133",
+    "source_id": "mixed-003",
+    "arrival_s": 7.7654644727170465
+  },
+  {
+    "id": "a000134",
+    "source_id": "mixed-010",
+    "arrival_s": 7.919934944830053
+  },
+  {
+    "id": "a000135",
+    "source_id": "mixed-015",
+    "arrival_s": 8.00000376899083
+  },
+  {
+    "id": "a000136",
+    "source_id": "mixed-011",
+    "arrival_s": 8.153398945038859
+  },
+  {
+    "id": "a000137",
+    "source_id": "mixed-002",
+    "arrival_s": 8.31223349184994
+  },
+  {
+    "id": "a000138",
+    "source_id": "mixed-004",
+    "arrival_s": 8.37038915392663
+  },
+  {
+    "id": "a000139",
+    "source_id": "mixed-005",
+    "arrival_s": 8.423462534339997
+  },
+  {
+    "id": "a000140",
+    "source_id": "mixed-007",
+    "arrival_s": 8.598176784864378
+  },
+  {
+    "id": "a000141",
+    "source_id": "mixed-008",
+    "arrival_s": 8.680909482569087
+  },
+  {
+    "id": "a000142",
+    "source_id": "mixed-012",
+    "arrival_s": 8.697380497479353
+  },
+  {
+    "id": "a000143",
+    "source_id": "mixed-001",
+    "arrival_s": 8.772344914397827
+  },
+  {
+    "id": "a000144",
+    "source_id": "mixed-011",
+    "arrival_s": 8.928863928898659
+  },
+  {
+    "id": "a000145",
+    "source_id": "mixed-003",
+    "arrival_s": 8.958651541488925
+  },
+  {
+    "id": "a000146",
+    "source_id": "mixed-010",
+    "arrival_s": 9.066271595190674
+  },
+  {
+    "id": "a000147",
+    "source_id": "mixed-014",
+    "arrival_s": 9.147117638644739
+  },
+  {
+    "id": "a000148",
+    "source_id": "mixed-006",
+    "arrival_s": 9.247588051315518
+  },
+  {
+    "id": "a000149",
+    "source_id": "mixed-004",
+    "arrival_s": 9.319303221863985
+  },
+  {
+    "id": "a000150",
+    "source_id": "mixed-015",
+    "arrival_s": 9.644787316218883
+  },
+  {
+    "id": "a000151",
+    "source_id": "mixed-001",
+    "arrival_s": 9.655769810570845
+  },
+  {
+    "id": "a000152",
+    "source_id": "mixed-012",
+    "arrival_s": 9.684476295854754
+  },
+  {
+    "id": "a000153",
+    "source_id": "mixed-000",
+    "arrival_s": 9.946065922203598
+  },
+  {
+    "id": "a000154",
+    "source_id": "mixed-005",
+    "arrival_s": 9.997365948990721
+  },
+  {
+    "id": "a000155",
+    "source_id": "mixed-002",
+    "arrival_s": 10.122408611539768
+  },
+  {
+    "id": "a000156",
+    "source_id": "mixed-009",
+    "arrival_s": 10.21430437054449
+  },
+  {
+    "id": "a000157",
+    "source_id": "mixed-013",
+    "arrival_s": 10.265222912307353
+  },
+  {
+    "id": "a000158",
+    "source_id": "mixed-008",
+    "arrival_s": 10.294792228420555
+  },
+  {
+    "id": "a000159",
+    "source_id": "mixed-007",
+    "arrival_s": 10.296040301564265
+  },
+  {
+    "id": "a000160",
+    "source_id": "mixed-004",
+    "arrival_s": 10.325726048793383
+  },
+  {
+    "id": "a000161",
+    "source_id": "mixed-003",
+    "arrival_s": 10.350466651428656
+  },
+  {
+    "id": "a000162",
+    "source_id": "mixed-010",
+    "arrival_s": 10.476315144573757
+  },
+  {
+    "id": "a000163",
+    "source_id": "mixed-015",
+    "arrival_s": 10.509155006256083
+  },
+  {
+    "id": "a000164",
+    "source_id": "mixed-005",
+    "arrival_s": 10.607234444719843
+  },
+  {
+    "id": "a000165",
+    "source_id": "mixed-011",
+    "arrival_s": 10.643614847725743
+  },
+  {
+    "id": "a000166",
+    "source_id": "mixed-008",
+    "arrival_s": 10.672114994200326
+  },
+  {
+    "id": "a000167",
+    "source_id": "mixed-002",
+    "arrival_s": 10.73575414474238
+  },
+  {
+    "id": "a000168",
+    "source_id": "mixed-001",
+    "arrival_s": 10.820339090465932
+  },
+  {
+    "id": "a000169",
+    "source_id": "mixed-009",
+    "arrival_s": 10.859342765514471
+  },
+  {
+    "id": "a000170",
+    "source_id": "mixed-012",
+    "arrival_s": 10.94807149547571
+  },
+  {
+    "id": "a000171",
+    "source_id": "mixed-007",
+    "arrival_s": 11.165652029672515
+  },
+  {
+    "id": "a000172",
+    "source_id": "mixed-014",
+    "arrival_s": 11.166450914539263
+  },
+  {
+    "id": "a000173",
+    "source_id": "mixed-000",
+    "arrival_s": 11.203130385130208
+  },
+  {
+    "id": "a000174",
+    "source_id": "mixed-013",
+    "arrival_s": 11.210579608710194
+  },
+  {
+    "id": "a000175",
+    "source_id": "mixed-006",
+    "arrival_s": 11.248826837075123
+  },
+  {
+    "id": "a000176",
+    "source_id": "mixed-005",
+    "arrival_s": 11.259595219171322
+  },
+  {
+    "id": "a000177",
+    "source_id": "mixed-015",
+    "arrival_s": 11.281543485618128
+  },
+  {
+    "id": "a000178",
+    "source_id": "mixed-009",
+    "arrival_s": 11.413402233573729
+  },
+  {
+    "id": "a000179",
+    "source_id": "mixed-011",
+    "arrival_s": 11.450473299713153
+  },
+  {
+    "id": "a000180",
+    "source_id": "mixed-000",
+    "arrival_s": 11.485402467861025
+  },
+  {
+    "id": "a000181",
+    "source_id": "mixed-013",
+    "arrival_s": 11.50901052654548
+  },
+  {
+    "id": "a000182",
+    "source_id": "mixed-012",
+    "arrival_s": 11.571925739561783
+  },
+  {
+    "id": "a000183",
+    "source_id": "mixed-010",
+    "arrival_s": 11.593185679386202
+  },
+  {
+    "id": "a000184",
+    "source_id": "mixed-006",
+    "arrival_s": 11.61492768737474
+  },
+  {
+    "id": "a000185",
+    "source_id": "mixed-003",
+    "arrival_s": 11.707915751278327
+  },
+  {
+    "id": "a000186",
+    "source_id": "mixed-014",
+    "arrival_s": 11.711856563223556
+  },
+  {
+    "id": "a000187",
+    "source_id": "mixed-007",
+    "arrival_s": 11.799373541093315
+  },
+  {
+    "id": "a000188",
+    "source_id": "mixed-008",
+    "arrival_s": 11.801901268744688
+  },
+  {
+    "id": "a000189",
+    "source_id": "mixed-001",
+    "arrival_s": 11.896964415946735
+  },
+  {
+    "id": "a000190",
+    "source_id": "mixed-002",
+    "arrival_s": 11.993739966144888
+  },
+  {
+    "id": "a000191",
+    "source_id": "mixed-004",
+    "arrival_s": 12.076089194748207
+  },
+  {
+    "id": "a000192",
+    "source_id": "mixed-001",
+    "arrival_s": 12.193633383102682
+  },
+  {
+    "id": "a000193",
+    "source_id": "mixed-004",
+    "arrival_s": 12.204511304708966
+  },
+  {
+    "id": "a000194",
+    "source_id": "mixed-015",
+    "arrival_s": 12.23419493184987
+  },
+  {
+    "id": "a000195",
+    "source_id": "mixed-003",
+    "arrival_s": 12.27705900874764
+  },
+  {
+    "id": "a000196",
+    "source_id": "mixed-005",
+    "arrival_s": 12.28045527833244
+  },
+  {
+    "id": "a000197",
+    "source_id": "mixed-007",
+    "arrival_s": 12.344347490878768
+  },
+  {
+    "id": "a000198",
+    "source_id": "mixed-014",
+    "arrival_s": 12.37089975395317
+  },
+  {
+    "id": "a000199",
+    "source_id": "mixed-010",
+    "arrival_s": 12.477793312788377
+  },
+  {
+    "id": "a000200",
+    "source_id": "mixed-011",
+    "arrival_s": 12.478246654795187
+  },
+  {
+    "id": "a000201",
+    "source_id": "mixed-008",
+    "arrival_s": 12.939561047309159
+  },
+  {
+    "id": "a000202",
+    "source_id": "mixed-009",
+    "arrival_s": 12.960381111942837
+  },
+  {
+    "id": "a000203",
+    "source_id": "mixed-000",
+    "arrival_s": 12.972336632250546
+  },
+  {
+    "id": "a000204",
+    "source_id": "mixed-002",
+    "arrival_s": 12.980341391756486
+  },
+  {
+    "id": "a000205",
+    "source_id": "mixed-013",
+    "arrival_s": 13.024385077921202
+  },
+  {
+    "id": "a000206",
+    "source_id": "mixed-012",
+    "arrival_s": 13.081025636409045
+  },
+  {
+    "id": "a000207",
+    "source_id": "mixed-006",
+    "arrival_s": 13.186968138592915
+  },
+  {
+    "id": "a000208",
+    "source_id": "mixed-012",
+    "arrival_s": 13.247562501778008
+  },
+  {
+    "id": "a000209",
+    "source_id": "mixed-004",
+    "arrival_s": 13.258549355844977
+  },
+  {
+    "id": "a000210",
+    "source_id": "mixed-000",
+    "arrival_s": 13.379967414049181
+  },
+  {
+    "id": "a000211",
+    "source_id": "mixed-002",
+    "arrival_s": 13.389816759771884
+  },
+  {
+    "id": "a000212",
+    "source_id": "mixed-003",
+    "arrival_s": 13.51106695708551
+  },
+  {
+    "id": "a000213",
+    "source_id": "mixed-014",
+    "arrival_s": 13.649888014077098
+  },
+  {
+    "id": "a000214",
+    "source_id": "mixed-011",
+    "arrival_s": 13.688452526472739
+  },
+  {
+    "id": "a000215",
+    "source_id": "mixed-007",
+    "arrival_s": 13.900716426340253
+  },
+  {
+    "id": "a000216",
+    "source_id": "mixed-013",
+    "arrival_s": 14.01755541107348
+  },
+  {
+    "id": "a000217",
+    "source_id": "mixed-010",
+    "arrival_s": 14.052392908846466
+  },
+  {
+    "id": "a000218",
+    "source_id": "mixed-015",
+    "arrival_s": 14.173573242381426
+  },
+  {
+    "id": "a000219",
+    "source_id": "mixed-009",
+    "arrival_s": 14.389346189884334
+  },
+  {
+    "id": "a000220",
+    "source_id": "mixed-006",
+    "arrival_s": 14.411182161297672
+  },
+  {
+    "id": "a000221",
+    "source_id": "mixed-001",
+    "arrival_s": 14.475716356446004
+  },
+  {
+    "id": "a000222",
+    "source_id": "mixed-005",
+    "arrival_s": 14.506118158437603
+  },
+  {
+    "id": "a000223",
+    "source_id": "mixed-008",
+    "arrival_s": 14.756863139005743
+  },
+  {
+    "id": "a000224",
+    "source_id": "mixed-000",
+    "arrival_s": 14.82979343217592
+  },
+  {
+    "id": "a000225",
+    "source_id": "mixed-013",
+    "arrival_s": 14.884598461096314
+  },
+  {
+    "id": "a000226",
+    "source_id": "mixed-003",
+    "arrival_s": 14.902466352566258
+  },
+  {
+    "id": "a000227",
+    "source_id": "mixed-015",
+    "arrival_s": 14.996895433278288
+  },
+  {
+    "id": "a000228",
+    "source_id": "mixed-010",
+    "arrival_s": 15.073557896040702
+  },
+  {
+    "id": "a000229",
+    "source_id": "mixed-014",
+    "arrival_s": 15.096662449861473
+  },
+  {
+    "id": "a000230",
+    "source_id": "mixed-011",
+    "arrival_s": 15.147644909887537
+  },
+  {
+    "id": "a000231",
+    "source_id": "mixed-002",
+    "arrival_s": 15.188355180042743
+  },
+  {
+    "id": "a000232",
+    "source_id": "mixed-004",
+    "arrival_s": 15.205228602379808
+  },
+  {
+    "id": "a000233",
+    "source_id": "mixed-005",
+    "arrival_s": 15.322877906408516
+  },
+  {
+    "id": "a000234",
+    "source_id": "mixed-012",
+    "arrival_s": 15.43407207650803
+  },
+  {
+    "id": "a000235",
+    "source_id": "mixed-006",
+    "arrival_s": 15.45311842701389
+  },
+  {
+    "id": "a000236",
+    "source_id": "mixed-001",
+    "arrival_s": 15.511482321527584
+  },
+  {
+    "id": "a000237",
+    "source_id": "mixed-009",
+    "arrival_s": 15.581357573928326
+  },
+  {
+    "id": "a000238",
+    "source_id": "mixed-008",
+    "arrival_s": 15.59099765174535
+  },
+  {
+    "id": "a000239",
+    "source_id": "mixed-007",
+    "arrival_s": 15.69836459646684
+  },
+  {
+    "id": "a000240",
+    "source_id": "mixed-002",
+    "arrival_s": 15.704852186778908
+  },
+  {
+    "id": "a000241",
+    "source_id": "mixed-006",
+    "arrival_s": 15.742317745525998
+  },
+  {
+    "id": "a000242",
+    "source_id": "mixed-013",
+    "arrival_s": 15.80559833316059
+  },
+  {
+    "id": "a000243",
+    "source_id": "mixed-014",
+    "arrival_s": 16.110040500102354
+  },
+  {
+    "id": "a000244",
+    "source_id": "mixed-011",
+    "arrival_s": 16.126140645294665
+  },
+  {
+    "id": "a000245",
+    "source_id": "mixed-008",
+    "arrival_s": 16.15286901230058
+  },
+  {
+    "id": "a000246",
+    "source_id": "mixed-001",
+    "arrival_s": 16.155538761808078
+  },
+  {
+    "id": "a000247",
+    "source_id": "mixed-009",
+    "arrival_s": 16.223551410226396
+  },
+  {
+    "id": "a000248",
+    "source_id": "mixed-015",
+    "arrival_s": 16.341195242835997
+  },
+  {
+    "id": "a000249",
+    "source_id": "mixed-010",
+    "arrival_s": 16.4608975072134
+  },
+  {
+    "id": "a000250",
+    "source_id": "mixed-000",
+    "arrival_s": 16.46728900998663
+  },
+  {
+    "id": "a000251",
+    "source_id": "mixed-004",
+    "arrival_s": 16.514222321543556
+  },
+  {
+    "id": "a000252",
+    "source_id": "mixed-005",
+    "arrival_s": 16.686308778751197
+  },
+  {
+    "id": "a000253",
+    "source_id": "mixed-007",
+    "arrival_s": 16.711206735853516
+  },
+  {
+    "id": "a000254",
+    "source_id": "mixed-003",
+    "arrival_s": 16.763064916377036
+  },
+  {
+    "id": "a000255",
+    "source_id": "mixed-012",
+    "arrival_s": 16.85477042750448
+  },
+  {
+    "id": "a000256",
+    "source_id": "mixed-001",
+    "arrival_s": 16.934616621516426
+  },
+  {
+    "id": "a000257",
+    "source_id": "mixed-014",
+    "arrival_s": 16.94998096849536
+  },
+  {
+    "id": "a000258",
+    "source_id": "mixed-007",
+    "arrival_s": 17.12510664762556
+  },
+  {
+    "id": "a000259",
+    "source_id": "mixed-011",
+    "arrival_s": 17.22049329585399
+  },
+  {
+    "id": "a000260",
+    "source_id": "mixed-015",
+    "arrival_s": 17.284060809557474
+  },
+  {
+    "id": "a000261",
+    "source_id": "mixed-003",
+    "arrival_s": 17.434672564813578
+  },
+  {
+    "id": "a000262",
+    "source_id": "mixed-006",
+    "arrival_s": 17.56427547256269
+  },
+  {
+    "id": "a000263",
+    "source_id": "mixed-012",
+    "arrival_s": 17.578988706942628
+  },
+  {
+    "id": "a000264",
+    "source_id": "mixed-000",
+    "arrival_s": 17.7545689233457
+  },
+  {
+    "id": "a000265",
+    "source_id": "mixed-005",
+    "arrival_s": 17.8057581651938
+  },
+  {
+    "id": "a000266",
+    "source_id": "mixed-009",
+    "arrival_s": 17.996948420979262
+  },
+  {
+    "id": "a000267",
+    "source_id": "mixed-004",
+    "arrival_s": 18.022868655587303
+  },
+  {
+    "id": "a000268",
+    "source_id": "mixed-008",
+    "arrival_s": 18.092116596065818
+  },
+  {
+    "id": "a000269",
+    "source_id": "mixed-002",
+    "arrival_s": 18.142413582808828
+  },
+  {
+    "id": "a000270",
+    "source_id": "mixed-010",
+    "arrival_s": 18.41201037071549
+  },
+  {
+    "id": "a000271",
+    "source_id": "mixed-013",
+    "arrival_s": 18.610536594150535
+  },
+  {
+    "id": "a000272",
+    "source_id": "mixed-010",
+    "arrival_s": 18.63393139714223
+  },
+  {
+    "id": "a000273",
+    "source_id": "mixed-001",
+    "arrival_s": 18.658361376983002
+  },
+  {
+    "id": "a000274",
+    "source_id": "mixed-007",
+    "arrival_s": 18.831315080487094
+  },
+  {
+    "id": "a000275",
+    "source_id": "mixed-012",
+    "arrival_s": 18.878198015919004
+  },
+  {
+    "id": "a000276",
+    "source_id": "mixed-008",
+    "arrival_s": 19.026733831407466
+  },
+  {
+    "id": "a000277",
+    "source_id": "mixed-003",
+    "arrival_s": 19.034588364413192
+  },
+  {
+    "id": "a000278",
+    "source_id": "mixed-015",
+    "arrival_s": 19.19858567507001
+  },
+  {
+    "id": "a000279",
+    "source_id": "mixed-011",
+    "arrival_s": 19.306623529484597
+  },
+  {
+    "id": "a000280",
+    "source_id": "mixed-000",
+    "arrival_s": 19.308449527945726
+  },
+  {
+    "id": "a000281",
+    "source_id": "mixed-004",
+    "arrival_s": 19.394692031135975
+  },
+  {
+    "id": "a000282",
+    "source_id": "mixed-013",
+    "arrival_s": 19.40149055436521
+  },
+  {
+    "id": "a000283",
+    "source_id": "mixed-014",
+    "arrival_s": 19.58509909892329
+  },
+  {
+    "id": "a000284",
+    "source_id": "mixed-006",
+    "arrival_s": 19.645216905958623
+  },
+  {
+    "id": "a000285",
+    "source_id": "mixed-002",
+    "arrival_s": 19.676098764262928
+  },
+  {
+    "id": "a000286",
+    "source_id": "mixed-009",
+    "arrival_s": 19.825494531688086
+  },
+  {
+    "id": "a000287",
+    "source_id": "mixed-005",
+    "arrival_s": 19.84380156003598
+  },
+  {
+    "id": "a000288",
+    "source_id": "mixed-014",
+    "arrival_s": 19.928528198912584
+  },
+  {
+    "id": "a000289",
+    "source_id": "mixed-007",
+    "arrival_s": 20.034274942895916
+  },
+  {
+    "id": "a000290",
+    "source_id": "mixed-009",
+    "arrival_s": 20.13544701998566
+  },
+  {
+    "id": "a000291",
+    "source_id": "mixed-015",
+    "arrival_s": 20.21241087433044
+  },
+  {
+    "id": "a000292",
+    "source_id": "mixed-002",
+    "arrival_s": 20.270256343300403
+  },
+  {
+    "id": "a000293",
+    "source_id": "mixed-011",
+    "arrival_s": 20.405028077221683
+  },
+  {
+    "id": "a000294",
+    "source_id": "mixed-010",
+    "arrival_s": 20.434447252856497
+  },
+  {
+    "id": "a000295",
+    "source_id": "mixed-008",
+    "arrival_s": 20.527098200699314
+  },
+  {
+    "id": "a000296",
+    "source_id": "mixed-005",
+    "arrival_s": 20.52887590369703
+  },
+  {
+    "id": "a000297",
+    "source_id": "mixed-001",
+    "arrival_s": 20.574982580306425
+  },
+  {
+    "id": "a000298",
+    "source_id": "mixed-013",
+    "arrival_s": 20.72631828022249
+  },
+  {
+    "id": "a000299",
+    "source_id": "mixed-000",
+    "arrival_s": 20.823954545847688
+  },
+  {
+    "id": "a000300",
+    "source_id": "mixed-006",
+    "arrival_s": 20.96322507640763
+  },
+  {
+    "id": "a000301",
+    "source_id": "mixed-012",
+    "arrival_s": 21.07901296166537
+  },
+  {
+    "id": "a000302",
+    "source_id": "mixed-003",
+    "arrival_s": 21.095176164603345
+  },
+  {
+    "id": "a000303",
+    "source_id": "mixed-004",
+    "arrival_s": 21.17538884587702
+  },
+  {
+    "id": "a000304",
+    "source_id": "mixed-003",
+    "arrival_s": 21.178379915021445
+  },
+  {
+    "id": "a000305",
+    "source_id": "mixed-011",
+    "arrival_s": 21.191892953016193
+  },
+  {
+    "id": "a000306",
+    "source_id": "mixed-014",
+    "arrival_s": 21.23125116737008
+  },
+  {
+    "id": "a000307",
+    "source_id": "mixed-002",
+    "arrival_s": 21.282482336808624
+  },
+  {
+    "id": "a000308",
+    "source_id": "mixed-009",
+    "arrival_s": 21.4345017637708
+  },
+  {
+    "id": "a000309",
+    "source_id": "mixed-005",
+    "arrival_s": 21.43636535107527
+  },
+  {
+    "id": "a000310",
+    "source_id": "mixed-010",
+    "arrival_s": 21.45296822071518
+  },
+  {
+    "id": "a000311",
+    "source_id": "mixed-008",
+    "arrival_s": 21.468273460799566
+  },
+  {
+    "id": "a000312",
+    "source_id": "mixed-015",
+    "arrival_s": 21.557596578370575
+  },
+  {
+    "id": "a000313",
+    "source_id": "mixed-006",
+    "arrival_s": 21.591204850740187
+  },
+  {
+    "id": "a000314",
+    "source_id": "mixed-001",
+    "arrival_s": 21.603994691436345
+  },
+  {
+    "id": "a000315",
+    "source_id": "mixed-000",
+    "arrival_s": 21.66854422948423
+  },
+  {
+    "id": "a000316",
+    "source_id": "mixed-012",
+    "arrival_s": 21.684202271086086
+  },
+  {
+    "id": "a000317",
+    "source_id": "mixed-013",
+    "arrival_s": 21.743847311790773
+  },
+  {
+    "id": "a000318",
+    "source_id": "mixed-007",
+    "arrival_s": 21.78131489418356
+  },
+  {
+    "id": "a000319",
+    "source_id": "mixed-004",
+    "arrival_s": 21.841961619051396
+  },
+  {
+    "id": "a000320",
+    "source_id": "mixed-011",
+    "arrival_s": 21.893416691396308
+  },
+  {
+    "id": "a000321",
+    "source_id": "mixed-005",
+    "arrival_s": 21.910401372159267
+  },
+  {
+    "id": "a000322",
+    "source_id": "mixed-009",
+    "arrival_s": 22.083048863393685
+  },
+  {
+    "id": "a000323",
+    "source_id": "mixed-000",
+    "arrival_s": 22.101273812246355
+  },
+  {
+    "id": "a000324",
+    "source_id": "mixed-014",
+    "arrival_s": 22.1686329024511
+  },
+  {
+    "id": "a000325",
+    "source_id": "mixed-015",
+    "arrival_s": 22.234411740564102
+  },
+  {
+    "id": "a000326",
+    "source_id": "mixed-003",
+    "arrival_s": 22.416966570049702
+  },
+  {
+    "id": "a000327",
+    "source_id": "mixed-002",
+    "arrival_s": 22.44221345298643
+  },
+  {
+    "id": "a000328",
+    "source_id": "mixed-004",
+    "arrival_s": 22.483763086391757
+  },
+  {
+    "id": "a000329",
+    "source_id": "mixed-007",
+    "arrival_s": 22.54879680175005
+  },
+  {
+    "id": "a000330",
+    "source_id": "mixed-010",
+    "arrival_s": 22.54996964343222
+  },
+  {
+    "id": "a000331",
+    "source_id": "mixed-008",
+    "arrival_s": 22.62183722270254
+  },
+  {
+    "id": "a000332",
+    "source_id": "mixed-012",
+    "arrival_s": 22.715194019434282
+  },
+  {
+    "id": "a000333",
+    "source_id": "mixed-006",
+    "arrival_s": 22.8675661254094
+  },
+  {
+    "id": "a000334",
+    "source_id": "mixed-001",
+    "arrival_s": 22.921969621986182
+  },
+  {
+    "id": "a000335",
+    "source_id": "mixed-013",
+    "arrival_s": 22.97792822484179
+  },
+  {
+    "id": "a000336",
+    "source_id": "mixed-009",
+    "arrival_s": 23.016736783247822
+  },
+  {
+    "id": "a000337",
+    "source_id": "mixed-000",
+    "arrival_s": 23.04166726036408
+  },
+  {
+    "id": "a000338",
+    "source_id": "mixed-005",
+    "arrival_s": 23.108103620355152
+  },
+  {
+    "id": "a000339",
+    "source_id": "mixed-006",
+    "arrival_s": 23.11580793523807
+  },
+  {
+    "id": "a000340",
+    "source_id": "mixed-007",
+    "arrival_s": 23.429341465802672
+  },
+  {
+    "id": "a000341",
+    "source_id": "mixed-003",
+    "arrival_s": 23.460557471548725
+  },
+  {
+    "id": "a000342",
+    "source_id": "mixed-002",
+    "arrival_s": 23.486489336753475
+  },
+  {
+    "id": "a000343",
+    "source_id": "mixed-011",
+    "arrival_s": 23.531070399624127
+  },
+  {
+    "id": "a000344",
+    "source_id": "mixed-014",
+    "arrival_s": 23.55076047762726
+  },
+  {
+    "id": "a000345",
+    "source_id": "mixed-001",
+    "arrival_s": 23.695357038520378
+  },
+  {
+    "id": "a000346",
+    "source_id": "mixed-008",
+    "arrival_s": 23.746982261065313
+  },
+  {
+    "id": "a000347",
+    "source_id": "mixed-015",
+    "arrival_s": 23.79085787752025
+  },
+  {
+    "id": "a000348",
+    "source_id": "mixed-004",
+    "arrival_s": 23.800245762962508
+  },
+  {
+    "id": "a000349",
+    "source_id": "mixed-012",
+    "arrival_s": 23.832115499089905
+  },
+  {
+    "id": "a000350",
+    "source_id": "mixed-010",
+    "arrival_s": 24.079939115164255
+  },
+  {
+    "id": "a000351",
+    "source_id": "mixed-013",
+    "arrival_s": 24.081284763281147
+  },
+  {
+    "id": "a000352",
+    "source_id": "mixed-001",
+    "arrival_s": 24.1245809868207
+  },
+  {
+    "id": "a000353",
+    "source_id": "mixed-013",
+    "arrival_s": 24.1695293113895
+  },
+  {
+    "id": "a000354",
+    "source_id": "mixed-000",
+    "arrival_s": 24.179159583807078
+  },
+  {
+    "id": "a000355",
+    "source_id": "mixed-002",
+    "arrival_s": 24.27521626942831
+  },
+  {
+    "id": "a000356",
+    "source_id": "mixed-006",
+    "arrival_s": 24.397414694634598
+  },
+  {
+    "id": "a000357",
+    "source_id": "mixed-009",
+    "arrival_s": 24.511917833094806
+  },
+  {
+    "id": "a000358",
+    "source_id": "mixed-007",
+    "arrival_s": 24.60332819012124
+  },
+  {
+    "id": "a000359",
+    "source_id": "mixed-012",
+    "arrival_s": 24.82093633707811
+  },
+  {
+    "id": "a000360",
+    "source_id": "mixed-015",
+    "arrival_s": 24.913298964884305
+  },
+  {
+    "id": "a000361",
+    "source_id": "mixed-010",
+    "arrival_s": 24.969827641238258
+  },
+  {
+    "id": "a000362",
+    "source_id": "mixed-005",
+    "arrival_s": 24.99317881397076
+  },
+  {
+    "id": "a000363",
+    "source_id": "mixed-014",
+    "arrival_s": 25.020588666290614
+  },
+  {
+    "id": "a000364",
+    "source_id": "mixed-008",
+    "arrival_s": 25.076422327172242
+  },
+  {
+    "id": "a000365",
+    "source_id": "mixed-011",
+    "arrival_s": 25.09487673214201
+  },
+  {
+    "id": "a000366",
+    "source_id": "mixed-004",
+    "arrival_s": 25.095285941562338
+  },
+  {
+    "id": "a000367",
+    "source_id": "mixed-003",
+    "arrival_s": 25.161865762482346
+  },
+  {
+    "id": "a000368",
+    "source_id": "mixed-004",
+    "arrival_s": 25.19216209711209
+  },
+  {
+    "id": "a000369",
+    "source_id": "mixed-006",
+    "arrival_s": 25.205886401914313
+  },
+  {
+    "id": "a000370",
+    "source_id": "mixed-005",
+    "arrival_s": 25.21739556474679
+  },
+  {
+    "id": "a000371",
+    "source_id": "mixed-003",
+    "arrival_s": 25.25292170806932
+  },
+  {
+    "id": "a000372",
+    "source_id": "mixed-010",
+    "arrival_s": 25.36595799293414
+  },
+  {
+    "id": "a000373",
+    "source_id": "mixed-015",
+    "arrival_s": 25.37167649774626
+  },
+  {
+    "id": "a000374",
+    "source_id": "mixed-000",
+    "arrival_s": 25.412864724195273
+  },
+  {
+    "id": "a000375",
+    "source_id": "mixed-001",
+    "arrival_s": 25.434135056719903
+  },
+  {
+    "id": "a000376",
+    "source_id": "mixed-008",
+    "arrival_s": 25.444852362360997
+  },
+  {
+    "id": "a000377",
+    "source_id": "mixed-009",
+    "arrival_s": 25.557809965380596
+  },
+  {
+    "id": "a000378",
+    "source_id": "mixed-014",
+    "arrival_s": 25.566925964596713
+  },
+  {
+    "id": "a000379",
+    "source_id": "mixed-011",
+    "arrival_s": 25.67574761206001
+  },
+  {
+    "id": "a000380",
+    "source_id": "mixed-012",
+    "arrival_s": 25.74719016197872
+  },
+  {
+    "id": "a000381",
+    "source_id": "mixed-013",
+    "arrival_s": 25.748571534070777
+  },
+  {
+    "id": "a000382",
+    "source_id": "mixed-002",
+    "arrival_s": 25.800965062695848
+  },
+  {
+    "id": "a000383",
+    "source_id": "mixed-007",
+    "arrival_s": 25.929669357834374
+  },
+  {
+    "id": "a000384",
+    "source_id": "mixed-011",
+    "arrival_s": 25.978096355879302
+  },
+  {
+    "id": "a000385",
+    "source_id": "mixed-002",
+    "arrival_s": 25.994626606760697
+  },
+  {
+    "id": "a000386",
+    "source_id": "mixed-001",
+    "arrival_s": 26.031211081013947
+  },
+  {
+    "id": "a000387",
+    "source_id": "mixed-007",
+    "arrival_s": 26.05133953406418
+  },
+  {
+    "id": "a000388",
+    "source_id": "mixed-014",
+    "arrival_s": 26.05901761002696
+  },
+  {
+    "id": "a000389",
+    "source_id": "mixed-004",
+    "arrival_s": 26.222496102138052
+  },
+  {
+    "id": "a000390",
+    "source_id": "mixed-010",
+    "arrival_s": 26.329822691255153
+  },
+  {
+    "id": "a000391",
+    "source_id": "mixed-015",
+    "arrival_s": 26.341959102832924
+  },
+  {
+    "id": "a000392",
+    "source_id": "mixed-009",
+    "arrival_s": 26.386507323090648
+  },
+  {
+    "id": "a000393",
+    "source_id": "mixed-000",
+    "arrival_s": 26.414640669395492
+  },
+  {
+    "id": "a000394",
+    "source_id": "mixed-012",
+    "arrival_s": 26.49365750331123
+  },
+  {
+    "id": "a000395",
+    "source_id": "mixed-006",
+    "arrival_s": 26.547589591575207
+  },
+  {
+    "id": "a000396",
+    "source_id": "mixed-008",
+    "arrival_s": 26.650252771384963
+  },
+  {
+    "id": "a000397",
+    "source_id": "mixed-005",
+    "arrival_s": 26.675066550174257
+  },
+  {
+    "id": "a000398",
+    "source_id": "mixed-003",
+    "arrival_s": 26.708325784793118
+  },
+  {
+    "id": "a000399",
+    "source_id": "mixed-013",
+    "arrival_s": 26.832595137012998
+  },
+  {
+    "id": "a000400",
+    "source_id": "mixed-008",
+    "arrival_s": 26.846228455354694
+  },
+  {
+    "id": "a000401",
+    "source_id": "mixed-010",
+    "arrival_s": 26.86136702671747
+  },
+  {
+    "id": "a000402",
+    "source_id": "mixed-002",
+    "arrival_s": 26.94151183631263
+  },
+  {
+    "id": "a000403",
+    "source_id": "mixed-003",
+    "arrival_s": 27.058356181127877
+  },
+  {
+    "id": "a000404",
+    "source_id": "mixed-004",
+    "arrival_s": 27.09743556874334
+  },
+  {
+    "id": "a000405",
+    "source_id": "mixed-014",
+    "arrival_s": 27.13140669661144
+  },
+  {
+    "id": "a000406",
+    "source_id": "mixed-000",
+    "arrival_s": 27.16615246770649
+  },
+  {
+    "id": "a000407",
+    "source_id": "mixed-009",
+    "arrival_s": 27.32071481160978
+  },
+  {
+    "id": "a000408",
+    "source_id": "mixed-001",
+    "arrival_s": 27.331044052889354
+  },
+  {
+    "id": "a000409",
+    "source_id": "mixed-011",
+    "arrival_s": 27.35425780132174
+  },
+  {
+    "id": "a000410",
+    "source_id": "mixed-006",
+    "arrival_s": 27.388579790658937
+  },
+  {
+    "id": "a000411",
+    "source_id": "mixed-007",
+    "arrival_s": 27.482064079536755
+  },
+  {
+    "id": "a000412",
+    "source_id": "mixed-013",
+    "arrival_s": 27.605264823012647
+  },
+  {
+    "id": "a000413",
+    "source_id": "mixed-012",
+    "arrival_s": 27.624688253359427
+  },
+  {
+    "id": "a000414",
+    "source_id": "mixed-005",
+    "arrival_s": 27.62524318156634
+  },
+  {
+    "id": "a000415",
+    "source_id": "mixed-015",
+    "arrival_s": 27.642379598719412
+  },
+  {
+    "id": "a000416",
+    "source_id": "mixed-003",
+    "arrival_s": 27.678942127650142
+  },
+  {
+    "id": "a000417",
+    "source_id": "mixed-006",
+    "arrival_s": 27.685368922929108
+  },
+  {
+    "id": "a000418",
+    "source_id": "mixed-007",
+    "arrival_s": 27.776839637703628
+  },
+  {
+    "id": "a000419",
+    "source_id": "mixed-015",
+    "arrival_s": 27.858197185218128
+  },
+  {
+    "id": "a000420",
+    "source_id": "mixed-000",
+    "arrival_s": 27.879466842120426
+  },
+  {
+    "id": "a000421",
+    "source_id": "mixed-008",
+    "arrival_s": 27.922358152509574
+  },
+  {
+    "id": "a000422",
+    "source_id": "mixed-011",
+    "arrival_s": 27.976056278449505
+  },
+  {
+    "id": "a000423",
+    "source_id": "mixed-004",
+    "arrival_s": 28.01856008715643
+  },
+  {
+    "id": "a000424",
+    "source_id": "mixed-001",
+    "arrival_s": 28.110870113073858
+  },
+  {
+    "id": "a000425",
+    "source_id": "mixed-013",
+    "arrival_s": 28.205592431564696
+  },
+  {
+    "id": "a000426",
+    "source_id": "mixed-005",
+    "arrival_s": 28.240133781543236
+  },
+  {
+    "id": "a000427",
+    "source_id": "mixed-010",
+    "arrival_s": 28.38646485370945
+  },
+  {
+    "id": "a000428",
+    "source_id": "mixed-002",
+    "arrival_s": 28.51177240961481
+  },
+  {
+    "id": "a000429",
+    "source_id": "mixed-014",
+    "arrival_s": 28.53493015115989
+  },
+  {
+    "id": "a000430",
+    "source_id": "mixed-012",
+    "arrival_s": 28.565499857928703
+  },
+  {
+    "id": "a000431",
+    "source_id": "mixed-009",
+    "arrival_s": 28.69623116254478
+  },
+  {
+    "id": "a000432",
+    "source_id": "mixed-005",
+    "arrival_s": 28.82076825574548
+  },
+  {
+    "id": "a000433",
+    "source_id": "mixed-006",
+    "arrival_s": 28.902331879621048
+  },
+  {
+    "id": "a000434",
+    "source_id": "mixed-015",
+    "arrival_s": 28.93302857001143
+  },
+  {
+    "id": "a000435",
+    "source_id": "mixed-008",
+    "arrival_s": 28.937793480064556
+  },
+  {
+    "id": "a000436",
+    "source_id": "mixed-011",
+    "arrival_s": 29.02340348126973
+  },
+  {
+    "id": "a000437",
+    "source_id": "mixed-001",
+    "arrival_s": 29.07828857358565
+  },
+  {
+    "id": "a000438",
+    "source_id": "mixed-013",
+    "arrival_s": 29.23776001488134
+  },
+  {
+    "id": "a000439",
+    "source_id": "mixed-002",
+    "arrival_s": 29.417089316939084
+  },
+  {
+    "id": "a000440",
+    "source_id": "mixed-007",
+    "arrival_s": 29.42162734016888
+  },
+  {
+    "id": "a000441",
+    "source_id": "mixed-010",
+    "arrival_s": 29.437555086361748
+  },
+  {
+    "id": "a000442",
+    "source_id": "mixed-009",
+    "arrival_s": 29.450591711115
+  },
+  {
+    "id": "a000443",
+    "source_id": "mixed-000",
+    "arrival_s": 29.47990580757639
+  },
+  {
+    "id": "a000444",
+    "source_id": "mixed-012",
+    "arrival_s": 29.4832945685905
+  },
+  {
+    "id": "a000445",
+    "source_id": "mixed-003",
+    "arrival_s": 29.488376410351762
+  },
+  {
+    "id": "a000446",
+    "source_id": "mixed-004",
+    "arrival_s": 29.607129594875314
+  },
+  {
+    "id": "a000447",
+    "source_id": "mixed-014",
+    "arrival_s": 29.62405091931011
+  },
+  {
+    "id": "a000448",
+    "source_id": "mixed-003",
+    "arrival_s": 29.82855206475471
+  },
+  {
+    "id": "a000449",
+    "source_id": "mixed-004",
+    "arrival_s": 29.849976292604318
+  },
+  {
+    "id": "a000450",
+    "source_id": "mixed-000",
+    "arrival_s": 29.8553672188173
+  },
+  {
+    "id": "a000451",
+    "source_id": "mixed-012",
+    "arrival_s": 29.95304600229003
+  },
+  {
+    "id": "a000452",
+    "source_id": "mixed-008",
+    "arrival_s": 29.961208264726725
+  },
+  {
+    "id": "a000453",
+    "source_id": "mixed-015",
+    "arrival_s": 30.18473455918216
+  },
+  {
+    "id": "a000454",
+    "source_id": "mixed-005",
+    "arrival_s": 30.444257194657403
+  },
+  {
+    "id": "a000455",
+    "source_id": "mixed-014",
+    "arrival_s": 30.46538205043457
+  },
+  {
+    "id": "a000456",
+    "source_id": "mixed-007",
+    "arrival_s": 30.497446692513737
+  },
+  {
+    "id": "a000457",
+    "source_id": "mixed-001",
+    "arrival_s": 30.515088385112968
+  },
+  {
+    "id": "a000458",
+    "source_id": "mixed-013",
+    "arrival_s": 30.55757789444507
+  },
+  {
+    "id": "a000459",
+    "source_id": "mixed-002",
+    "arrival_s": 30.605317400995336
+  },
+  {
+    "id": "a000460",
+    "source_id": "mixed-011",
+    "arrival_s": 30.77222631421683
+  },
+  {
+    "id": "a000461",
+    "source_id": "mixed-006",
+    "arrival_s": 30.778057283002365
+  },
+  {
+    "id": "a000462",
+    "source_id": "mixed-009",
+    "arrival_s": 30.778160051782613
+  },
+  {
+    "id": "a000463",
+    "source_id": "mixed-010",
+    "arrival_s": 30.794578453054015
+  },
+  {
+    "id": "a000464",
+    "source_id": "mixed-001",
+    "arrival_s": 30.80817709990069
+  },
+  {
+    "id": "a000465",
+    "source_id": "mixed-014",
+    "arrival_s": 30.871299496782775
+  },
+  {
+    "id": "a000466",
+    "source_id": "mixed-002",
+    "arrival_s": 30.878531288514832
+  },
+  {
+    "id": "a000467",
+    "source_id": "mixed-009",
+    "arrival_s": 30.949007550373867
+  },
+  {
+    "id": "a000468",
+    "source_id": "mixed-008",
+    "arrival_s": 31.125291227065144
+  },
+  {
+    "id": "a000469",
+    "source_id": "mixed-010",
+    "arrival_s": 31.127223989557105
+  },
+  {
+    "id": "a000470",
+    "source_id": "mixed-006",
+    "arrival_s": 31.12727966951592
+  },
+  {
+    "id": "a000471",
+    "source_id": "mixed-000",
+    "arrival_s": 31.13542528285919
+  },
+  {
+    "id": "a000472",
+    "source_id": "mixed-011",
+    "arrival_s": 31.1827165498926
+  },
+  {
+    "id": "a000473",
+    "source_id": "mixed-013",
+    "arrival_s": 31.185295348199652
+  },
+  {
+    "id": "a000474",
+    "source_id": "mixed-015",
+    "arrival_s": 31.243120529948797
+  },
+  {
+    "id": "a000475",
+    "source_id": "mixed-007",
+    "arrival_s": 31.32087954535582
+  },
+  {
+    "id": "a000476",
+    "source_id": "mixed-003",
+    "arrival_s": 31.393155756349422
+  },
+  {
+    "id": "a000477",
+    "source_id": "mixed-012",
+    "arrival_s": 31.428928273857338
+  },
+  {
+    "id": "a000478",
+    "source_id": "mixed-005",
+    "arrival_s": 31.583395264273047
+  },
+  {
+    "id": "a000479",
+    "source_id": "mixed-004",
+    "arrival_s": 31.694408929091544
+  },
+  {
+    "id": "a000480",
+    "source_id": "mixed-008",
+    "arrival_s": 31.77584403341366
+  },
+  {
+    "id": "a000481",
+    "source_id": "mixed-014",
+    "arrival_s": 31.776438235805664
+  },
+  {
+    "id": "a000482",
+    "source_id": "mixed-005",
+    "arrival_s": 31.923209697785083
+  },
+  {
+    "id": "a000483",
+    "source_id": "mixed-007",
+    "arrival_s": 31.92776571655651
+  },
+  {
+    "id": "a000484",
+    "source_id": "mixed-004",
+    "arrival_s": 31.98950552275534
+  },
+  {
+    "id": "a000485",
+    "source_id": "mixed-011",
+    "arrival_s": 32.01282583022369
+  },
+  {
+    "id": "a000486",
+    "source_id": "mixed-001",
+    "arrival_s": 32.13541570756861
+  },
+  {
+    "id": "a000487",
+    "source_id": "mixed-009",
+    "arrival_s": 32.188831037131756
+  },
+  {
+    "id": "a000488",
+    "source_id": "mixed-013",
+    "arrival_s": 32.223633825138194
+  },
+  {
+    "id": "a000489",
+    "source_id": "mixed-015",
+    "arrival_s": 32.23338948423294
+  },
+  {
+    "id": "a000490",
+    "source_id": "mixed-002",
+    "arrival_s": 32.292968718181015
+  },
+  {
+    "id": "a000491",
+    "source_id": "mixed-000",
+    "arrival_s": 32.29510541379542
+  },
+  {
+    "id": "a000492",
+    "source_id": "mixed-006",
+    "arrival_s": 32.40961314262376
+  },
+  {
+    "id": "a000493",
+    "source_id": "mixed-010",
+    "arrival_s": 32.441321531291536
+  },
+  {
+    "id": "a000494",
+    "source_id": "mixed-012",
+    "arrival_s": 32.52505096431776
+  },
+  {
+    "id": "a000495",
+    "source_id": "mixed-003",
+    "arrival_s": 32.535896336333515
+  },
+  {
+    "id": "a000496",
+    "source_id": "mixed-008",
+    "arrival_s": 32.577748142931966
+  },
+  {
+    "id": "a000497",
+    "source_id": "mixed-013",
+    "arrival_s": 32.621670803617405
+  },
+  {
+    "id": "a000498",
+    "source_id": "mixed-005",
+    "arrival_s": 32.6396833066665
+  },
+  {
+    "id": "a000499",
+    "source_id": "mixed-007",
+    "arrival_s": 32.643191601221595
+  },
+  {
+    "id": "a000500",
+    "source_id": "mixed-000",
+    "arrival_s": 32.710157025701704
+  },
+  {
+    "id": "a000501",
+    "source_id": "mixed-003",
+    "arrival_s": 32.74387607520462
+  },
+  {
+    "id": "a000502",
+    "source_id": "mixed-014",
+    "arrival_s": 33.07495287059578
+  },
+  {
+    "id": "a000503",
+    "source_id": "mixed-002",
+    "arrival_s": 33.123081511779354
+  },
+  {
+    "id": "a000504",
+    "source_id": "mixed-009",
+    "arrival_s": 33.15405152768411
+  },
+  {
+    "id": "a000505",
+    "source_id": "mixed-015",
+    "arrival_s": 33.165300062442235
+  },
+  {
+    "id": "a000506",
+    "source_id": "mixed-012",
+    "arrival_s": 33.21193689553451
+  },
+  {
+    "id": "a000507",
+    "source_id": "mixed-011",
+    "arrival_s": 33.22843929369822
+  },
+  {
+    "id": "a000508",
+    "source_id": "mixed-010",
+    "arrival_s": 33.23301707059991
+  },
+  {
+    "id": "a000509",
+    "source_id": "mixed-001",
+    "arrival_s": 33.342462060653226
+  },
+  {
+    "id": "a000510",
+    "source_id": "mixed-004",
+    "arrival_s": 33.349606783213794
+  },
+  {
+    "id": "a000511",
+    "source_id": "mixed-006",
+    "arrival_s": 33.38086159652717
+  },
+  {
+    "id": "a000512",
+    "source_id": "mixed-014",
+    "arrival_s": 33.39748689970714
+  },
+  {
+    "id": "a000513",
+    "source_id": "mixed-005",
+    "arrival_s": 33.42038982618161
+  },
+  {
+    "id": "a000514",
+    "source_id": "mixed-006",
+    "arrival_s": 33.45488343875873
+  },
+  {
+    "id": "a000515",
+    "source_id": "mixed-003",
+    "arrival_s": 33.475667031059075
+  },
+  {
+    "id": "a000516",
+    "source_id": "mixed-010",
+    "arrival_s": 33.48621768006322
+  },
+  {
+    "id": "a000517",
+    "source_id": "mixed-012",
+    "arrival_s": 33.565456453226226
+  },
+  {
+    "id": "a000518",
+    "source_id": "mixed-015",
+    "arrival_s": 33.64704620241336
+  },
+  {
+    "id": "a000519",
+    "source_id": "mixed-001",
+    "arrival_s": 33.71002033450155
+  },
+  {
+    "id": "a000520",
+    "source_id": "mixed-009",
+    "arrival_s": 33.73526737895783
+  },
+  {
+    "id": "a000521",
+    "source_id": "mixed-002",
+    "arrival_s": 33.76214313882299
+  },
+  {
+    "id": "a000522",
+    "source_id": "mixed-008",
+    "arrival_s": 33.80985871889133
+  },
+  {
+    "id": "a000523",
+    "source_id": "mixed-007",
+    "arrival_s": 33.82400690679101
+  },
+  {
+    "id": "a000524",
+    "source_id": "mixed-011",
+    "arrival_s": 33.88560850342272
+  },
+  {
+    "id": "a000525",
+    "source_id": "mixed-000",
+    "arrival_s": 33.943322561758244
+  },
+  {
+    "id": "a000526",
+    "source_id": "mixed-013",
+    "arrival_s": 34.014243280022356
+  },
+  {
+    "id": "a000527",
+    "source_id": "mixed-004",
+    "arrival_s": 34.021857618182835
+  },
+  {
+    "id": "a000528",
+    "source_id": "mixed-006",
+    "arrival_s": 34.08324337783026
+  },
+  {
+    "id": "a000529",
+    "source_id": "mixed-004",
+    "arrival_s": 34.18227641318834
+  },
+  {
+    "id": "a000530",
+    "source_id": "mixed-011",
+    "arrival_s": 34.25160317492368
+  },
+  {
+    "id": "a000531",
+    "source_id": "mixed-014",
+    "arrival_s": 34.32299178295838
+  },
+  {
+    "id": "a000532",
+    "source_id": "mixed-001",
+    "arrival_s": 34.42459596037526
+  },
+  {
+    "id": "a000533",
+    "source_id": "mixed-009",
+    "arrival_s": 34.445343767954355
+  },
+  {
+    "id": "a000534",
+    "source_id": "mixed-015",
+    "arrival_s": 34.54830213871906
+  },
+  {
+    "id": "a000535",
+    "source_id": "mixed-008",
+    "arrival_s": 34.58891712148897
+  },
+  {
+    "id": "a000536",
+    "source_id": "mixed-005",
+    "arrival_s": 34.58896723092887
+  },
+  {
+    "id": "a000537",
+    "source_id": "mixed-013",
+    "arrival_s": 34.603157539701655
+  },
+  {
+    "id": "a000538",
+    "source_id": "mixed-010",
+    "arrival_s": 34.60532301025601
+  },
+  {
+    "id": "a000539",
+    "source_id": "mixed-003",
+    "arrival_s": 34.606895779597956
+  },
+  {
+    "id": "a000540",
+    "source_id": "mixed-007",
+    "arrival_s": 34.68093875609725
+  },
+  {
+    "id": "a000541",
+    "source_id": "mixed-000",
+    "arrival_s": 34.686606577876745
+  },
+  {
+    "id": "a000542",
+    "source_id": "mixed-012",
+    "arrival_s": 34.76452068419051
+  },
+  {
+    "id": "a000543",
+    "source_id": "mixed-002",
+    "arrival_s": 34.76716967487824
+  },
+  {
+    "id": "a000544",
+    "source_id": "mixed-001",
+    "arrival_s": 34.84992960317306
+  },
+  {
+    "id": "a000545",
+    "source_id": "mixed-011",
+    "arrival_s": 34.874876992225026
+  },
+  {
+    "id": "a000546",
+    "source_id": "mixed-002",
+    "arrival_s": 34.956890027465434
+  },
+  {
+    "id": "a000547",
+    "source_id": "mixed-008",
+    "arrival_s": 34.98216556232009
+  },
+  {
+    "id": "a000548",
+    "source_id": "mixed-004",
+    "arrival_s": 35.00332527051956
+  },
+  {
+    "id": "a000549",
+    "source_id": "mixed-006",
+    "arrival_s": 35.01348055518671
+  },
+  {
+    "id": "a000550",
+    "source_id": "mixed-014",
+    "arrival_s": 35.033801941489564
+  },
+  {
+    "id": "a000551",
+    "source_id": "mixed-000",
+    "arrival_s": 35.10472850894731
+  },
+  {
+    "id": "a000552",
+    "source_id": "mixed-003",
+    "arrival_s": 35.22365518309552
+  },
+  {
+    "id": "a000553",
+    "source_id": "mixed-015",
+    "arrival_s": 35.30913479593489
+  },
+  {
+    "id": "a000554",
+    "source_id": "mixed-013",
+    "arrival_s": 35.33700989495955
+  },
+  {
+    "id": "a000555",
+    "source_id": "mixed-010",
+    "arrival_s": 35.34778642952864
+  },
+  {
+    "id": "a000556",
+    "source_id": "mixed-012",
+    "arrival_s": 35.38546018480106
+  },
+  {
+    "id": "a000557",
+    "source_id": "mixed-009",
+    "arrival_s": 35.442328211854935
+  },
+  {
+    "id": "a000558",
+    "source_id": "mixed-007",
+    "arrival_s": 35.563731244947434
+  },
+  {
+    "id": "a000559",
+    "source_id": "mixed-005",
+    "arrival_s": 35.67501124818594
+  },
+  {
+    "id": "a000560",
+    "source_id": "mixed-014",
+    "arrival_s": 35.78105997860524
+  },
+  {
+    "id": "a000561",
+    "source_id": "mixed-015",
+    "arrival_s": 35.88037843765889
+  },
+  {
+    "id": "a000562",
+    "source_id": "mixed-005",
+    "arrival_s": 35.88836074103062
+  },
+  {
+    "id": "a000563",
+    "source_id": "mixed-002",
+    "arrival_s": 35.89535872104916
+  },
+  {
+    "id": "a000564",
+    "source_id": "mixed-006",
+    "arrival_s": 35.91195976312603
+  },
+  {
+    "id": "a000565",
+    "source_id": "mixed-000",
+    "arrival_s": 35.9187579130648
+  },
+  {
+    "id": "a000566",
+    "source_id": "mixed-003",
+    "arrival_s": 35.96824384615932
+  },
+  {
+    "id": "a000567",
+    "source_id": "mixed-010",
+    "arrival_s": 35.993326873821715
+  },
+  {
+    "id": "a000568",
+    "source_id": "mixed-001",
+    "arrival_s": 36.01509599438608
+  },
+  {
+    "id": "a000569",
+    "source_id": "mixed-011",
+    "arrival_s": 36.01595186621601
+  },
+  {
+    "id": "a000570",
+    "source_id": "mixed-007",
+    "arrival_s": 36.01768131291263
+  },
+  {
+    "id": "a000571",
+    "source_id": "mixed-008",
+    "arrival_s": 36.033296957655025
+  },
+  {
+    "id": "a000572",
+    "source_id": "mixed-004",
+    "arrival_s": 36.12467304291599
+  },
+  {
+    "id": "a000573",
+    "source_id": "mixed-013",
+    "arrival_s": 36.16657276475671
+  },
+  {
+    "id": "a000574",
+    "source_id": "mixed-009",
+    "arrival_s": 36.22052854774722
+  },
+  {
+    "id": "a000575",
+    "source_id": "mixed-012",
+    "arrival_s": 36.34029690622086
+  },
+  {
+    "id": "a000576",
+    "source_id": "mixed-010",
+    "arrival_s": 36.4202578553642
+  },
+  {
+    "id": "a000577",
+    "source_id": "mixed-004",
+    "arrival_s": 36.420429690691506
+  },
+  {
+    "id": "a000578",
+    "source_id": "mixed-003",
+    "arrival_s": 36.47574101614374
+  },
+  {
+    "id": "a000579",
+    "source_id": "mixed-014",
+    "arrival_s": 36.48069931734447
+  },
+  {
+    "id": "a000580",
+    "source_id": "mixed-015",
+    "arrival_s": 36.56022937172954
+  },
+  {
+    "id": "a000581",
+    "source_id": "mixed-000",
+    "arrival_s": 36.597603333185496
+  },
+  {
+    "id": "a000582",
+    "source_id": "mixed-009",
+    "arrival_s": 36.60917615428255
+  },
+  {
+    "id": "a000583",
+    "source_id": "mixed-005",
+    "arrival_s": 36.6630033418844
+  },
+  {
+    "id": "a000584",
+    "source_id": "mixed-011",
+    "arrival_s": 36.72059372827892
+  },
+  {
+    "id": "a000585",
+    "source_id": "mixed-012",
+    "arrival_s": 36.81330112608812
+  },
+  {
+    "id": "a000586",
+    "source_id": "mixed-001",
+    "arrival_s": 36.93446384334451
+  },
+  {
+    "id": "a000587",
+    "source_id": "mixed-006",
+    "arrival_s": 37.138422413939985
+  },
+  {
+    "id": "a000588",
+    "source_id": "mixed-002",
+    "arrival_s": 37.14187056091851
+  },
+  {
+    "id": "a000589",
+    "source_id": "mixed-013",
+    "arrival_s": 37.14712489686642
+  },
+  {
+    "id": "a000590",
+    "source_id": "mixed-008",
+    "arrival_s": 37.16300359957258
+  },
+  {
+    "id": "a000591",
+    "source_id": "mixed-007",
+    "arrival_s": 37.19142121261898
+  },
+  {
+    "id": "a000592",
+    "source_id": "mixed-015",
+    "arrival_s": 37.20523286695251
+  },
+  {
+    "id": "a000593",
+    "source_id": "mixed-005",
+    "arrival_s": 37.30549293602729
+  },
+  {
+    "id": "a000594",
+    "source_id": "mixed-011",
+    "arrival_s": 37.33252000347623
+  },
+  {
+    "id": "a000595",
+    "source_id": "mixed-007",
+    "arrival_s": 37.33689171458128
+  },
+  {
+    "id": "a000596",
+    "source_id": "mixed-012",
+    "arrival_s": 37.43830255003631
+  },
+  {
+    "id": "a000597",
+    "source_id": "mixed-004",
+    "arrival_s": 37.45635187322838
+  },
+  {
+    "id": "a000598",
+    "source_id": "mixed-010",
+    "arrival_s": 37.472432445148065
+  },
+  {
+    "id": "a000599",
+    "source_id": "mixed-002",
+    "arrival_s": 37.63166382722386
+  },
+  {
+    "id": "a000600",
+    "source_id": "mixed-013",
+    "arrival_s": 37.643435232652415
+  },
+  {
+    "id": "a000601",
+    "source_id": "mixed-008",
+    "arrival_s": 37.81822324022453
+  },
+  {
+    "id": "a000602",
+    "source_id": "mixed-009",
+    "arrival_s": 37.84218316148715
+  },
+  {
+    "id": "a000603",
+    "source_id": "mixed-000",
+    "arrival_s": 37.993896114456085
+  },
+  {
+    "id": "a000604",
+    "source_id": "mixed-014",
+    "arrival_s": 38.053098903511135
+  },
+  {
+    "id": "a000605",
+    "source_id": "mixed-003",
+    "arrival_s": 38.12725715981079
+  },
+  {
+    "id": "a000606",
+    "source_id": "mixed-006",
+    "arrival_s": 38.15441739826906
+  },
+  {
+    "id": "a000607",
+    "source_id": "mixed-001",
+    "arrival_s": 38.18751830349663
+  },
+  {
+    "id": "a000608",
+    "source_id": "mixed-010",
+    "arrival_s": 38.249709125735045
+  },
+  {
+    "id": "a000609",
+    "source_id": "mixed-012",
+    "arrival_s": 38.35488777043407
+  },
+  {
+    "id": "a000610",
+    "source_id": "mixed-015",
+    "arrival_s": 38.38636649266711
+  },
+  {
+    "id": "a000611",
+    "source_id": "mixed-008",
+    "arrival_s": 38.52016985448209
+  },
+  {
+    "id": "a000612",
+    "source_id": "mixed-000",
+    "arrival_s": 38.55422120973362
+  },
+  {
+    "id": "a000613",
+    "source_id": "mixed-004",
+    "arrival_s": 38.614603707803475
+  },
+  {
+    "id": "a000614",
+    "source_id": "mixed-009",
+    "arrival_s": 38.843288814523106
+  },
+  {
+    "id": "a000615",
+    "source_id": "mixed-002",
+    "arrival_s": 38.858949304405094
+  },
+  {
+    "id": "a000616",
+    "source_id": "mixed-007",
+    "arrival_s": 38.87992955360939
+  },
+  {
+    "id": "a000617",
+    "source_id": "mixed-006",
+    "arrival_s": 38.88195364340195
+  },
+  {
+    "id": "a000618",
+    "source_id": "mixed-013",
+    "arrival_s": 38.90035633283553
+  },
+  {
+    "id": "a000619",
+    "source_id": "mixed-014",
+    "arrival_s": 38.93677912606765
+  },
+  {
+    "id": "a000620",
+    "source_id": "mixed-003",
+    "arrival_s": 38.94225221982683
+  },
+  {
+    "id": "a000621",
+    "source_id": "mixed-005",
+    "arrival_s": 38.96014112855736
+  },
+  {
+    "id": "a000622",
+    "source_id": "mixed-001",
+    "arrival_s": 39.1198745527491
+  },
+  {
+    "id": "a000623",
+    "source_id": "mixed-011",
+    "arrival_s": 39.24631878805223
+  },
+  {
+    "id": "a000624",
+    "source_id": "mixed-002",
+    "arrival_s": 39.28941713329986
+  },
+  {
+    "id": "a000625",
+    "source_id": "mixed-009",
+    "arrival_s": 39.346177449469494
+  },
+  {
+    "id": "a000626",
+    "source_id": "mixed-003",
+    "arrival_s": 39.48696748102647
+  },
+  {
+    "id": "a000627",
+    "source_id": "mixed-011",
+    "arrival_s": 39.50617671729219
+  },
+  {
+    "id": "a000628",
+    "source_id": "mixed-004",
+    "arrival_s": 39.512608013867116
+  },
+  {
+    "id": "a000629",
+    "source_id": "mixed-006",
+    "arrival_s": 39.587277242580036
+  },
+  {
+    "id": "a000630",
+    "source_id": "mixed-012",
+    "arrival_s": 39.66730541697607
+  },
+  {
+    "id": "a000631",
+    "source_id": "mixed-001",
+    "arrival_s": 39.69535314117161
+  },
+  {
+    "id": "a000632",
+    "source_id": "mixed-013",
+    "arrival_s": 39.72145715651402
+  }
+]

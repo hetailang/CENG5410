@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "same_measurement_sources": true,
+  "same_prompt_trace": true,
+  "same_arrival_files": true,
+  "same_gpu_uuid": true,
+  "main_directory": "/data/260010071/CENG5410/results/h100-online-20261115-v1"
+}

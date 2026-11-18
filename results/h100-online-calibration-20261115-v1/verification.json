@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "independent_processes": 6,
+  "timed_bursts": 18,
+  "timed_requests": 288,
+  "source_hashes_verified": true,
+  "output_hashes_verified": true,
+  "rate_rule_verified": true,
+  "gpu": "NVIDIA H100 80GB HBM3, GPU-a9613237-47d6-a443-813d-85ab4cfcc7c8, 580.95.05, 81559, 0, 0",
+  "trace_sha256": "a64734b9e19427fa69065994b415ab6b2d0c9a120a780141a10e219f49b3ca45"
+}

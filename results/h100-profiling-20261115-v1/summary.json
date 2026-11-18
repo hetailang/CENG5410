@@ -1,0 +1,209 @@
+{
+  "status": "passed",
+  "analyzed_at_utc": "2026-11-15T14:37:12.832117+00:00",
+  "captures": 9,
+  "pure_decode_steps": 1506,
+  "attention_kernel_calls": 84336,
+  "unmatched_kernels": 0,
+  "source_sha256_verified": true,
+  "gpu": "NVIDIA H100 80GB HBM3, GPU-a9613237-47d6-a443-813d-85ab4cfcc7c8, 580.95.05, 81559, 0, 0",
+  "trace_sha256": "ebfa80a9e0c9f1e20d33824343c6590449efb81a75003512115ecc1105309861",
+  "input_sha256": {
+    "mixed-768-b16/kernel-analysis.json": "43d9e90af2606cb741294347aaeafb5ca94b4f0e2f05627e9c8f2568c9ba790a",
+    "long-1536-b16/kernel-analysis.json": "45743632f2c8d627f0175425b7234b127cc5eacf38815c40e8258045db809302",
+    "mixed-1536-b32/kernel-analysis.json": "d7e3d901165608e17de0f7b2cb52c511ca3295f81d18971099f96012d005e7ef",
+    "mixed-1536-b64/kernel-analysis.json": "f7e75e4ea19dca4148cdb73b0b0c831cb68e33c5da7ecf19b3ae526caba6f08b",
+    "mixed-768-b32/kernel-analysis.json": "c526d9a32ab764a6611bf5c76c7f1828e5196bf126f66dc64011e3d4505091b2",
+    "long-1536-b32/kernel-analysis.json": "08ac1167a7ef7915d80212005cba1f200d63ccfacdaa61eeec48ca8547e4fdb8",
+    "long-1536-b64/kernel-analysis.json": "16912a7e795b33905f1dea06ad2ef2b17c8108a88d17396e5b3b8e57e6a36d41",
+    "mixed-768-b64/kernel-analysis.json": "a13b5572d79c0c98710267c83ba1bd88dbe58013ca6a0f11b5e676d38a5482af",
+    "mixed-1536-b16/kernel-analysis.json": "ef2f4a0298bb6080ea96555736bddbaf5bce668b094f15d91a23ee97d8704670"
+  },
+  "rows": [
+    {
+      "run_id": "mixed-768-b16",
+      "block_size": 16,
+      "budget_mib": 768,
+      "workload": "mixed",
+      "pure_decode_steps": 248,
+      "mean_scheduled_batch": 7.911290322580645,
+      "mean_total_context_tokens": 7380.2661290322585,
+      "attention_mean_us_per_step": 508.0349919354839,
+      "attention_kernel_calls": 13888
+    },
+    {
+      "run_id": "long-1536-b16",
+      "block_size": 16,
+      "budget_mib": 1536,
+      "workload": "long",
+      "pure_decode_steps": 127,
+      "mean_scheduled_batch": 15.409448818897637,
+      "mean_total_context_tokens": 22454.228346456694,
+      "attention_mean_us_per_step": 818.2345826771655,
+      "attention_kernel_calls": 7112
+    },
+    {
+      "run_id": "mixed-1536-b32",
+      "block_size": 32,
+      "budget_mib": 1536,
+      "workload": "mixed",
+      "pure_decode_steps": 127,
+      "mean_scheduled_batch": 15.622047244094489,
+      "mean_total_context_tokens": 14585.094488188977,
+      "attention_mean_us_per_step": 645.8404015748031,
+      "attention_kernel_calls": 7112
+    },
+    {
+      "run_id": "mixed-1536-b64",
+      "block_size": 64,
+      "budget_mib": 1536,
+      "workload": "mixed",
+      "pure_decode_steps": 127,
+      "mean_scheduled_batch": 15.622047244094489,
+      "mean_total_context_tokens": 14585.094488188977,
+      "attention_mean_us_per_step": 645.807905511811,
+      "attention_kernel_calls": 7112
+    },
+    {
+      "run_id": "mixed-768-b32",
+      "block_size": 32,
+      "budget_mib": 768,
+      "workload": "mixed",
+      "pure_decode_steps": 248,
+      "mean_scheduled_batch": 7.911290322580645,
+      "mean_total_context_tokens": 7380.435483870968,
+      "attention_mean_us_per_step": 492.7293669354839,
+      "attention_kernel_calls": 13888
+    },
+    {
+      "run_id": "long-1536-b32",
+      "block_size": 32,
+      "budget_mib": 1536,
+      "workload": "long",
+      "pure_decode_steps": 127,
+      "mean_scheduled_batch": 15.409448818897637,
+      "mean_total_context_tokens": 22454.228346456694,
+      "attention_mean_us_per_step": 805.1078582677167,
+      "attention_kernel_calls": 7112
+    },
+    {
+      "run_id": "long-1536-b64",
+      "block_size": 64,
+      "budget_mib": 1536,
+      "workload": "long",
+      "pure_decode_steps": 127,
+      "mean_scheduled_batch": 15.409448818897637,
+      "mean_total_context_tokens": 22454.228346456694,
+      "attention_mean_us_per_step": 807.232283464567,
+      "attention_kernel_calls": 7112
+    },
+    {
+      "run_id": "mixed-768-b64",
+      "block_size": 64,
+      "budget_mib": 768,
+      "workload": "mixed",
+      "pure_decode_steps": 248,
+      "mean_scheduled_batch": 7.911290322580645,
+      "mean_total_context_tokens": 7380.7338709677415,
+      "attention_mean_us_per_step": 487.6047862903226,
+      "attention_kernel_calls": 13888
+    },
+    {
+      "run_id": "mixed-1536-b16",
+      "block_size": 16,
+      "budget_mib": 1536,
+      "workload": "mixed",
+      "pure_decode_steps": 127,
+      "mean_scheduled_batch": 15.622047244094489,
+      "mean_total_context_tokens": 14585.094488188977,
+      "attention_mean_us_per_step": 652.8550866141733,
+      "attention_kernel_calls": 7112
+    }
+  ],
+  "matched_groups": [
+    {
+      "workload": "mixed",
+      "budget_mib": 768,
+      "matching_key": "scheduled_requests + ordered context_lengths",
+      "matched_context_vectors": 137,
+      "full_batch_16_vectors": 0,
+      "same_symbols": true,
+      "same_calls_and_launch_shapes_at_matched_vectors": true,
+      "means": [
+        {
+          "block_size": 16,
+          "matched_mean_us": 504.13224817518255,
+          "full_batch_16_mean_us": null
+        },
+        {
+          "block_size": 32,
+          "matched_mean_us": 491.73677372262773,
+          "full_batch_16_mean_us": null
+        },
+        {
+          "block_size": 64,
+          "matched_mean_us": 487.11131386861314,
+          "full_batch_16_mean_us": null
+        }
+      ]
+    },
+    {
+      "workload": "mixed",
+      "budget_mib": 1536,
+      "matching_key": "scheduled_requests + ordered context_lengths",
+      "matched_context_vectors": 127,
+      "full_batch_16_vectors": 121,
+      "same_symbols": true,
+      "same_calls_and_launch_shapes_at_matched_vectors": true,
+      "means": [
+        {
+          "block_size": 16,
+          "matched_mean_us": 652.8550866141733,
+          "full_batch_16_mean_us": 659.717214876033
+        },
+        {
+          "block_size": 32,
+          "matched_mean_us": 645.8404015748031,
+          "full_batch_16_mean_us": 652.4832561983471
+        },
+        {
+          "block_size": 64,
+          "matched_mean_us": 645.807905511811,
+          "full_batch_16_mean_us": 652.5139256198347
+        }
+      ]
+    },
+    {
+      "workload": "long",
+      "budget_mib": 1536,
+      "matching_key": "scheduled_requests + ordered context_lengths",
+      "matched_context_vectors": 127,
+      "full_batch_16_vectors": 117,
+      "same_symbols": true,
+      "same_calls_and_launch_shapes_at_matched_vectors": true,
+      "means": [
+        {
+          "block_size": 16,
+          "matched_mean_us": 818.2345826771655,
+          "full_batch_16_mean_us": 833.2110683760685
+        },
+        {
+          "block_size": 32,
+          "matched_mean_us": 805.1078582677167,
+          "full_batch_16_mean_us": 819.9480427350429
+        },
+        {
+          "block_size": 64,
+          "matched_mean_us": 807.232283464567,
+          "full_batch_16_mean_us": 822.1944529914531
+        }
+      ]
+    }
+  ],
+  "same_symbols_across_all_captures": true,
+  "attention_kernel_symbols": [
+    "void cutlass::device_kernel<flash::FlashAttnFwdCombine<cute::tuple<cute::C<(int)8>, cute::C<(int)128>>, (int)5, (int)256, (int)1, (bool)0, (bool)1, cutlass::bfloat16_t, float, cutlass::arch::Sm90>>(T1::Params)",
+    "void cutlass::device_kernel<flash::enable_sm90_or_later<flash::FlashAttnFwdSm90<flash::CollectiveMainloopFwdSm90<(int)2, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::tuple<cute::C<(int)64>, cute::C<(int)128>, cute::C<(int)128>>, (int)128, cutlass::bfloat16_t, float, cutlass::arch::Sm90, (bool)1, (bool)0, (bool)0, (bool)1, (bool)1, (bool)0, (bool)0, (bool)0, (bool)1, (bool)1, (bool)1, (bool)1, (bool)0, cutlass::bfloat16_t, (int)1>, flash::CollectiveEpilogueFwd<cute::tuple<cute::C<(int)64>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cutlass::bfloat16_t, cutlass::arch::Sm90, (int)128, (bool)1, (bool)1, (bool)1, (bool)0, (int)1>, flash::VarlenDynamicPersistentTileScheduler<(int)64, (int)128, (int)128, (int)128, (bool)1, (bool)1, (bool)1, (bool)1, (bool)0, (bool)1>>>>(T1::Params)"
+  ],
+  "caveat": "One capture per configuration. Steps are not independent process replicates. Ordered context matching does not match physical KV layout or all runtime branches. Kernel duration sums exclude other kernels and are not service latency. No HBM counters."
+}

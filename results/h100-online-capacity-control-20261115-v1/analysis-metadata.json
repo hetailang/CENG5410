@@ -1,0 +1,9 @@
+{
+  "analyzed_at_utc": "2026-11-15T14:40:23.872319+00:00",
+  "analysis_source_sha256": "29498a157f78936b56b4f6c1c86b1de6aec3a451c013bfabee6a8352500f3959",
+  "summary_sha256": "aeec24f037347ac763877c9d78a6bea27cc3844673cbc5184c995b367802c01c",
+  "note": "Final analyzer first ran after supplemental GPU measurements finished; uses archived raw data and frozen measurement-source checks.",
+  "checks": "Queue conservation; clipped step-weighted running/waiting/KV occupancy; all original request, token and configuration checks.",
+  "plot_updated_at_utc": "2026-11-15T14:42:56.847839+00:00",
+  "plot_update": "Wrap single-panel queue title; all summary bytes unchanged."
+}

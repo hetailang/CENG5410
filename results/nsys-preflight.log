@@ -1,0 +1,6 @@
+BF16 result: 64.0
+Collecting data...
+Generating '/tmp/nsys-report-5679.qdstrm'
+[1/1] [0%                          ] nsys-preflight.nsys-rep[1/1] [0%                          ] nsys-preflight.nsys-rep[1/1] [================69%         ] nsys-preflight.nsys-rep[1/1] [================70%         ] nsys-preflight.nsys-rep[1/1] [===================81%      ] nsys-preflight.nsys-rep[1/1] [======================92%   ] nsys-preflight.nsys-rep[1/1] [=======================94%  ] nsys-preflight.nsys-rep[1/1] [=======================96%  ] nsys-preflight.nsys-rep[1/1] [========================97% ] nsys-preflight.nsys-rep[1/1] [========================100%] nsys-preflight.nsys-rep[1/1] [========================100%] nsys-preflight.nsys-rep
+Generated:
+	/data/260010071/CENG5410/results/nsys-preflight.nsys-rep

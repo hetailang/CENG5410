@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "independent_processes": 81,
+  "conditions": 27,
+  "timed_requests": 3888,
+  "timed_output_tokens": 497664,
+  "allocator_steps_independently_recomputed": 13977,
+  "probe_replay_check": "explicit token-position sets",
+  "timed_preemptions": 225,
+  "timed_recomputed_tokens": 145404,
+  "same_condition_output_hash_variants": [],
+  "conditions_with_variable_preemption_or_recompute_counts": [],
+  "all_final_kv_pools_fully_free": true,
+  "sources_and_archive_match": true,
+  "trace_sha256": "a64734b9e19427fa69065994b415ab6b2d0c9a120a780141a10e219f49b3ca45",
+  "gpu_uuid": "GPU-c6c439dd-10e0-07b0-e469-474abd96fb81",
+  "versions": {
+    "torch": "2.13.0+cu129",
+    "vllm": "0.32.0+cu129",
+    "transformers": "5.19.0",
+    "triton": "3.7.1"
+  },
+  "verifier_sha256": "c1e1e0dbc35f0d3e8ef841bbe0a3621a8a6ec513d2a2d903ee4c1ae04d4b9f71"
+}

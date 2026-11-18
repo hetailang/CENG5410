@@ -1,0 +1,24 @@
+{
+  "created_at_utc": "2026-11-15T14:22:22.728484+00:00",
+  "command": [
+    "ncu",
+    "--set",
+    "basic",
+    "--launch-count",
+    "1",
+    "--csv",
+    "--log-file",
+    "/data/260010071/CENG5410/results/h100-ncu-preflight-20261115-v1/ncu.log",
+    "/tmp/ceng5410-online-runtime-20261115/.venv/bin/python",
+    "/data/260010071/CENG5410/results/h100-ncu-preflight-20261115-v1/check.py"
+  ],
+  "gpu_before": "NVIDIA H100 80GB HBM3, GPU-a9613237-47d6-a443-813d-85ab4cfcc7c8, 580.95.05, 81559, 0, 0",
+  "driver_params": "ResmanDebugLevel: 4294967295\nRmLogonRC: 1\nModifyDeviceFiles: 0\nDeviceFileUID: 0\nDeviceFileGID: 0\nDeviceFileMode: 438\nInitializeSystemMemoryAllocations: 1\nUsePageAttributeTable: 4294967295\nEnableMSI: 1\nEnablePCIeGen3: 0\nMemoryPoolSize: 0\nKMallocHeapMaxSize: 0\nVMallocHeapMaxSize: 0\nIgnoreMMIOCheck: 0\nEnableStreamMemOPs: 1\nEnableUserNUMAManagement: 1\nNvLinkDisable: 0\nRmProfilingAdminOnly: 1\nPreserveVideoMemoryAllocations: 0\nEnableS0ixPowerManagement: 0\nS0ixPowerManagementVideoMemoryThreshold: 256\nDynamicPowerManagement: 3\nDynamicPowerManagementVideoMemoryThreshold: 200\nRegisterPCIDriver: 1\nEnablePCIERelaxedOrderingMode: 0\nEnableResizableBar: 0\nEnableGpuFirmware: 0\nEnableGpuFirmwareLogs: 2\nRmNvlinkBandwidthLinkCount: 0\nEnableDbgBreakpoint: 0\nOpenRmEnableUnsupportedGpus: 1\nDmaRemapPeerMmio: 1\nImexChannelCount: 2048\nCreateImexChannel0: 0\nGrdmaPciTopoCheckOverride: 0\nCoherentGPUMemoryMode: \"\"\nRegistryDwords: \"PeerMappingOverride=1;\"\nRegistryDwordsPerDevice: \"\"\nRmMsg: \"\"\nGpuBlacklist: \"\"\nTemporaryFilePath: \"\"\nExcludedGpus: \"\"\n",
+  "process_capabilities": [
+    "Uid:\t0\t0\t0\t0",
+    "CapEff:\t00000000a80c25fb"
+  ],
+  "returncode": 1,
+  "status": "permission_denied",
+  "gpu_after": "NVIDIA H100 80GB HBM3, GPU-a9613237-47d6-a443-813d-85ab4cfcc7c8, 580.95.05, 81559, 0, 0"
+}

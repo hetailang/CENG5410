@@ -1,0 +1,10 @@
+{
+  "recorded_at_utc": "2026-11-15T13:34:04.349410+00:00",
+  "kernel": "5.14.0-284.25.1.el9_2.x86_64",
+  "architecture": "x86_64",
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8468V",
+  "logical_cpus_visible": 192,
+  "cpu_affinity_count": 192,
+  "cgroup_cpu_max": "2200000 100000",
+  "note": "Read-only host snapshot during the online matrix; no CPU affinity or GPU clock settings changed."
+}

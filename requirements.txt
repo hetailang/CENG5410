@@ -1,0 +1,2 @@
+-r requirements-download.txt
+pyarrow==26.0.1

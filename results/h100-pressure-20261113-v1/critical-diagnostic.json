@@ -1,0 +1,168 @@
+{
+  "status": "passed",
+  "independent_processes_per_condition": 1,
+  "rows": [
+    {
+      "workload": "short",
+      "block_size": 16,
+      "budget_mib": 352,
+      "output_tokens_per_s": 1978.8623801454166,
+      "preemptions": [
+        0,
+        0,
+        0
+      ],
+      "recomputed_tokens": [
+        0,
+        0,
+        0
+      ],
+      "probe_steps": 129,
+      "allocation_mismatches": 0
+    },
+    {
+      "workload": "long",
+      "block_size": 16,
+      "budget_mib": 1376,
+      "output_tokens_per_s": 1349.9964691985394,
+      "preemptions": [
+        0,
+        0,
+        0
+      ],
+      "recomputed_tokens": [
+        0,
+        0,
+        0
+      ],
+      "probe_steps": 139,
+      "allocation_mismatches": 0
+    },
+    {
+      "workload": "mixed",
+      "block_size": 32,
+      "budget_mib": 864,
+      "output_tokens_per_s": 1596.8411184156532,
+      "preemptions": [
+        0,
+        0,
+        0
+      ],
+      "recomputed_tokens": [
+        0,
+        0,
+        0
+      ],
+      "probe_steps": 134,
+      "allocation_mismatches": 0
+    },
+    {
+      "workload": "mixed",
+      "block_size": 64,
+      "budget_mib": 864,
+      "output_tokens_per_s": 1457.8131452151047,
+      "preemptions": [
+        1,
+        1,
+        1
+      ],
+      "recomputed_tokens": [
+        1558,
+        1558,
+        1558
+      ],
+      "probe_steps": 151,
+      "allocation_mismatches": 0
+    },
+    {
+      "workload": "short",
+      "block_size": 32,
+      "budget_mib": 352,
+      "output_tokens_per_s": 2000.6263842571896,
+      "preemptions": [
+        0,
+        0,
+        0
+      ],
+      "recomputed_tokens": [
+        0,
+        0,
+        0
+      ],
+      "probe_steps": 129,
+      "allocation_mismatches": 0
+    },
+    {
+      "workload": "long",
+      "block_size": 32,
+      "budget_mib": 1376,
+      "output_tokens_per_s": 1379.5552586730682,
+      "preemptions": [
+        0,
+        0,
+        0
+      ],
+      "recomputed_tokens": [
+        0,
+        0,
+        0
+      ],
+      "probe_steps": 139,
+      "allocation_mismatches": 0
+    },
+    {
+      "workload": "long",
+      "block_size": 64,
+      "budget_mib": 1376,
+      "output_tokens_per_s": 1314.4907123165879,
+      "preemptions": [
+        1,
+        1,
+        1
+      ],
+      "recomputed_tokens": [
+        1536,
+        1536,
+        1536
+      ],
+      "probe_steps": 144,
+      "allocation_mismatches": 0
+    },
+    {
+      "workload": "short",
+      "block_size": 64,
+      "budget_mib": 352,
+      "output_tokens_per_s": 1853.3566919566817,
+      "preemptions": [
+        1,
+        1,
+        1
+      ],
+      "recomputed_tokens": [
+        420,
+        420,
+        420
+      ],
+      "probe_steps": 140,
+      "allocation_mismatches": 0
+    },
+    {
+      "workload": "mixed",
+      "block_size": 16,
+      "budget_mib": 864,
+      "output_tokens_per_s": 1622.2495949587985,
+      "preemptions": [
+        0,
+        0,
+        0
+      ],
+      "recomputed_tokens": [
+        0,
+        0,
+        0
+      ],
+      "probe_steps": 134,
+      "allocation_mismatches": 0
+    }
+  ]
+}

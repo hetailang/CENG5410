@@ -1,0 +1,445 @@
+{
+  "trace_sha256": "a64734b9e19427fa69065994b415ab6b2d0c9a120a780141a10e219f49b3ca45",
+  "geometry": {
+    "layers": 28,
+    "kv_heads": 4,
+    "head_dim": 128,
+    "bytes_per_element": 2,
+    "bytes_per_token": 57344
+  },
+  "rows": [
+    {
+      "workload": "short",
+      "regime": "critical",
+      "block_size": 16,
+      "budget_mib": 352,
+      "pool_blocks": 402,
+      "usable_blocks": 401,
+      "budget_rounding_bytes": 262144,
+      "all_resident_final_upper_bound": {
+        "blocks": 390,
+        "useful_bytes": 349855744,
+        "allocated_bytes": 357826560,
+        "waste_bytes": 7970816
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "long",
+      "regime": "critical",
+      "block_size": 16,
+      "budget_mib": 1376,
+      "pool_blocks": 1572,
+      "usable_blocks": 1571,
+      "budget_rounding_bytes": 524288,
+      "all_resident_final_upper_bound": {
+        "blocks": 1563,
+        "useful_bytes": 1426948096,
+        "allocated_bytes": 1434058752,
+        "waste_bytes": 7110656
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "mixed",
+      "regime": "critical",
+      "block_size": 32,
+      "budget_mib": 864,
+      "pool_blocks": 493,
+      "usable_blocks": 492,
+      "budget_rounding_bytes": 1310720,
+      "all_resident_final_upper_bound": {
+        "blocks": 492,
+        "useful_bytes": 886996992,
+        "allocated_bytes": 902823936,
+        "waste_bytes": 15826944
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "mixed",
+      "regime": "critical",
+      "block_size": 64,
+      "budget_mib": 864,
+      "pool_blocks": 246,
+      "usable_blocks": 245,
+      "budget_rounding_bytes": 3145728,
+      "all_resident_final_upper_bound": {
+        "blocks": 251,
+        "useful_bytes": 886996992,
+        "allocated_bytes": 921174016,
+        "waste_bytes": 34177024
+      },
+      "upper_bound_fits": false
+    },
+    {
+      "workload": "short",
+      "regime": "critical",
+      "block_size": 32,
+      "budget_mib": 352,
+      "pool_blocks": 201,
+      "usable_blocks": 200,
+      "budget_rounding_bytes": 262144,
+      "all_resident_final_upper_bound": {
+        "blocks": 200,
+        "useful_bytes": 349855744,
+        "allocated_bytes": 367001600,
+        "waste_bytes": 17145856
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "long",
+      "regime": "critical",
+      "block_size": 32,
+      "budget_mib": 1376,
+      "pool_blocks": 786,
+      "usable_blocks": 785,
+      "budget_rounding_bytes": 524288,
+      "all_resident_final_upper_bound": {
+        "blocks": 785,
+        "useful_bytes": 1426948096,
+        "allocated_bytes": 1440481280,
+        "waste_bytes": 13533184
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "long",
+      "regime": "critical",
+      "block_size": 64,
+      "budget_mib": 1376,
+      "pool_blocks": 393,
+      "usable_blocks": 392,
+      "budget_rounding_bytes": 524288,
+      "all_resident_final_upper_bound": {
+        "blocks": 397,
+        "useful_bytes": 1426948096,
+        "allocated_bytes": 1456996352,
+        "waste_bytes": 30048256
+      },
+      "upper_bound_fits": false
+    },
+    {
+      "workload": "short",
+      "regime": "critical",
+      "block_size": 64,
+      "budget_mib": 352,
+      "pool_blocks": 100,
+      "usable_blocks": 99,
+      "budget_rounding_bytes": 2097152,
+      "all_resident_final_upper_bound": {
+        "blocks": 104,
+        "useful_bytes": 349855744,
+        "allocated_bytes": 381681664,
+        "waste_bytes": 31825920
+      },
+      "upper_bound_fits": false
+    },
+    {
+      "workload": "mixed",
+      "regime": "critical",
+      "block_size": 16,
+      "budget_mib": 864,
+      "pool_blocks": 987,
+      "usable_blocks": 986,
+      "budget_rounding_bytes": 393216,
+      "all_resident_final_upper_bound": {
+        "blocks": 975,
+        "useful_bytes": 886996992,
+        "allocated_bytes": 894566400,
+        "waste_bytes": 7569408
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "long",
+      "regime": "ample",
+      "block_size": 16,
+      "budget_mib": 1536,
+      "pool_blocks": 1755,
+      "usable_blocks": 1754,
+      "budget_rounding_bytes": 393216,
+      "all_resident_final_upper_bound": {
+        "blocks": 1563,
+        "useful_bytes": 1426948096,
+        "allocated_bytes": 1434058752,
+        "waste_bytes": 7110656
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "long",
+      "regime": "tight",
+      "block_size": 32,
+      "budget_mib": 1024,
+      "pool_blocks": 585,
+      "usable_blocks": 584,
+      "budget_rounding_bytes": 262144,
+      "all_resident_final_upper_bound": {
+        "blocks": 785,
+        "useful_bytes": 1426948096,
+        "allocated_bytes": 1440481280,
+        "waste_bytes": 13533184
+      },
+      "upper_bound_fits": false
+    },
+    {
+      "workload": "mixed",
+      "regime": "tight",
+      "block_size": 16,
+      "budget_mib": 768,
+      "pool_blocks": 877,
+      "usable_blocks": 876,
+      "budget_rounding_bytes": 655360,
+      "all_resident_final_upper_bound": {
+        "blocks": 975,
+        "useful_bytes": 886996992,
+        "allocated_bytes": 894566400,
+        "waste_bytes": 7569408
+      },
+      "upper_bound_fits": false
+    },
+    {
+      "workload": "long",
+      "regime": "tight",
+      "block_size": 16,
+      "budget_mib": 1024,
+      "pool_blocks": 1170,
+      "usable_blocks": 1169,
+      "budget_rounding_bytes": 262144,
+      "all_resident_final_upper_bound": {
+        "blocks": 1563,
+        "useful_bytes": 1426948096,
+        "allocated_bytes": 1434058752,
+        "waste_bytes": 7110656
+      },
+      "upper_bound_fits": false
+    },
+    {
+      "workload": "mixed",
+      "regime": "ample",
+      "block_size": 32,
+      "budget_mib": 1024,
+      "pool_blocks": 585,
+      "usable_blocks": 584,
+      "budget_rounding_bytes": 262144,
+      "all_resident_final_upper_bound": {
+        "blocks": 492,
+        "useful_bytes": 886996992,
+        "allocated_bytes": 902823936,
+        "waste_bytes": 15826944
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "mixed",
+      "regime": "tight",
+      "block_size": 32,
+      "budget_mib": 768,
+      "pool_blocks": 438,
+      "usable_blocks": 437,
+      "budget_rounding_bytes": 1572864,
+      "all_resident_final_upper_bound": {
+        "blocks": 492,
+        "useful_bytes": 886996992,
+        "allocated_bytes": 902823936,
+        "waste_bytes": 15826944
+      },
+      "upper_bound_fits": false
+    },
+    {
+      "workload": "short",
+      "regime": "ample",
+      "block_size": 64,
+      "budget_mib": 512,
+      "pool_blocks": 146,
+      "usable_blocks": 145,
+      "budget_rounding_bytes": 1048576,
+      "all_resident_final_upper_bound": {
+        "blocks": 104,
+        "useful_bytes": 349855744,
+        "allocated_bytes": 381681664,
+        "waste_bytes": 31825920
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "short",
+      "regime": "ample",
+      "block_size": 32,
+      "budget_mib": 512,
+      "pool_blocks": 292,
+      "usable_blocks": 291,
+      "budget_rounding_bytes": 1048576,
+      "all_resident_final_upper_bound": {
+        "blocks": 200,
+        "useful_bytes": 349855744,
+        "allocated_bytes": 367001600,
+        "waste_bytes": 17145856
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "short",
+      "regime": "tight",
+      "block_size": 16,
+      "budget_mib": 256,
+      "pool_blocks": 292,
+      "usable_blocks": 291,
+      "budget_rounding_bytes": 524288,
+      "all_resident_final_upper_bound": {
+        "blocks": 390,
+        "useful_bytes": 349855744,
+        "allocated_bytes": 357826560,
+        "waste_bytes": 7970816
+      },
+      "upper_bound_fits": false
+    },
+    {
+      "workload": "short",
+      "regime": "tight",
+      "block_size": 32,
+      "budget_mib": 256,
+      "pool_blocks": 146,
+      "usable_blocks": 145,
+      "budget_rounding_bytes": 524288,
+      "all_resident_final_upper_bound": {
+        "blocks": 200,
+        "useful_bytes": 349855744,
+        "allocated_bytes": 367001600,
+        "waste_bytes": 17145856
+      },
+      "upper_bound_fits": false
+    },
+    {
+      "workload": "short",
+      "regime": "ample",
+      "block_size": 16,
+      "budget_mib": 512,
+      "pool_blocks": 585,
+      "usable_blocks": 584,
+      "budget_rounding_bytes": 131072,
+      "all_resident_final_upper_bound": {
+        "blocks": 390,
+        "useful_bytes": 349855744,
+        "allocated_bytes": 357826560,
+        "waste_bytes": 7970816
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "long",
+      "regime": "ample",
+      "block_size": 64,
+      "budget_mib": 1536,
+      "pool_blocks": 438,
+      "usable_blocks": 437,
+      "budget_rounding_bytes": 3145728,
+      "all_resident_final_upper_bound": {
+        "blocks": 397,
+        "useful_bytes": 1426948096,
+        "allocated_bytes": 1456996352,
+        "waste_bytes": 30048256
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "mixed",
+      "regime": "ample",
+      "block_size": 64,
+      "budget_mib": 1024,
+      "pool_blocks": 292,
+      "usable_blocks": 291,
+      "budget_rounding_bytes": 2097152,
+      "all_resident_final_upper_bound": {
+        "blocks": 251,
+        "useful_bytes": 886996992,
+        "allocated_bytes": 921174016,
+        "waste_bytes": 34177024
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "mixed",
+      "regime": "tight",
+      "block_size": 64,
+      "budget_mib": 768,
+      "pool_blocks": 219,
+      "usable_blocks": 218,
+      "budget_rounding_bytes": 1572864,
+      "all_resident_final_upper_bound": {
+        "blocks": 251,
+        "useful_bytes": 886996992,
+        "allocated_bytes": 921174016,
+        "waste_bytes": 34177024
+      },
+      "upper_bound_fits": false
+    },
+    {
+      "workload": "long",
+      "regime": "ample",
+      "block_size": 32,
+      "budget_mib": 1536,
+      "pool_blocks": 877,
+      "usable_blocks": 876,
+      "budget_rounding_bytes": 1310720,
+      "all_resident_final_upper_bound": {
+        "blocks": 785,
+        "useful_bytes": 1426948096,
+        "allocated_bytes": 1440481280,
+        "waste_bytes": 13533184
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "mixed",
+      "regime": "ample",
+      "block_size": 16,
+      "budget_mib": 1024,
+      "pool_blocks": 1170,
+      "usable_blocks": 1169,
+      "budget_rounding_bytes": 262144,
+      "all_resident_final_upper_bound": {
+        "blocks": 975,
+        "useful_bytes": 886996992,
+        "allocated_bytes": 894566400,
+        "waste_bytes": 7569408
+      },
+      "upper_bound_fits": true
+    },
+    {
+      "workload": "long",
+      "regime": "tight",
+      "block_size": 64,
+      "budget_mib": 1024,
+      "pool_blocks": 292,
+      "usable_blocks": 291,
+      "budget_rounding_bytes": 2097152,
+      "all_resident_final_upper_bound": {
+        "blocks": 397,
+        "useful_bytes": 1426948096,
+        "allocated_bytes": 1456996352,
+        "waste_bytes": 30048256
+      },
+      "upper_bound_fits": false
+    },
+    {
+      "workload": "short",
+      "regime": "tight",
+      "block_size": 64,
+      "budget_mib": 256,
+      "pool_blocks": 73,
+      "usable_blocks": 72,
+      "budget_rounding_bytes": 524288,
+      "all_resident_final_upper_bound": {
+        "blocks": 104,
+        "useful_bytes": 349855744,
+        "allocated_bytes": 381681664,
+        "waste_bytes": 31825920
+      },
+      "upper_bound_fits": false
+    }
+  ],
+  "scope": "Static all-resident maximum-length bound; actual admission/preemption measured separately."
+}

@@ -1,0 +1,3872 @@
+[
+  {
+    "id": "a000000",
+    "source_id": "short-002",
+    "arrival_s": 0.022707533285137128
+  },
+  {
+    "id": "a000001",
+    "source_id": "short-008",
+    "arrival_s": 0.02512248944362782
+  },
+  {
+    "id": "a000002",
+    "source_id": "short-005",
+    "arrival_s": 0.06988460906040946
+  },
+  {
+    "id": "a000003",
+    "source_id": "short-013",
+    "arrival_s": 0.11797719461573786
+  },
+  {
+    "id": "a000004",
+    "source_id": "short-004",
+    "arrival_s": 0.17445121854480333
+  },
+  {
+    "id": "a000005",
+    "source_id": "short-012",
+    "arrival_s": 0.2259882587181753
+  },
+  {
+    "id": "a000006",
+    "source_id": "short-006",
+    "arrival_s": 0.2633622726199776
+  },
+  {
+    "id": "a000007",
+    "source_id": "short-009",
+    "arrival_s": 0.3669157457159696
+  },
+  {
+    "id": "a000008",
+    "source_id": "short-007",
+    "arrival_s": 0.4634036124959175
+  },
+  {
+    "id": "a000009",
+    "source_id": "short-003",
+    "arrival_s": 0.49860939880252864
+  },
+  {
+    "id": "a000010",
+    "source_id": "short-011",
+    "arrival_s": 0.5737545872231491
+  },
+  {
+    "id": "a000011",
+    "source_id": "short-015",
+    "arrival_s": 0.6857226755025677
+  },
+  {
+    "id": "a000012",
+    "source_id": "short-010",
+    "arrival_s": 0.6910774982757713
+  },
+  {
+    "id": "a000013",
+    "source_id": "short-014",
+    "arrival_s": 0.6947710990799135
+  },
+  {
+    "id": "a000014",
+    "source_id": "short-000",
+    "arrival_s": 0.7202642654766966
+  },
+  {
+    "id": "a000015",
+    "source_id": "short-001",
+    "arrival_s": 0.7285957737462851
+  },
+  {
+    "id": "a000016",
+    "source_id": "short-002",
+    "arrival_s": 0.7368328266389039
+  },
+  {
+    "id": "a000017",
+    "source_id": "short-006",
+    "arrival_s": 0.7664701397152923
+  },
+  {
+    "id": "a000018",
+    "source_id": "short-011",
+    "arrival_s": 0.7981769915484792
+  },
+  {
+    "id": "a000019",
+    "source_id": "short-013",
+    "arrival_s": 0.8029146396948575
+  },
+  {
+    "id": "a000020",
+    "source_id": "short-014",
+    "arrival_s": 0.8071428218767416
+  },
+  {
+    "id": "a000021",
+    "source_id": "short-005",
+    "arrival_s": 0.8878800850672515
+  },
+  {
+    "id": "a000022",
+    "source_id": "short-000",
+    "arrival_s": 0.9655374893797161
+  },
+  {
+    "id": "a000023",
+    "source_id": "short-009",
+    "arrival_s": 1.057637419883898
+  },
+  {
+    "id": "a000024",
+    "source_id": "short-010",
+    "arrival_s": 1.0663279602666729
+  },
+  {
+    "id": "a000025",
+    "source_id": "short-015",
+    "arrival_s": 1.07920095240393
+  },
+  {
+    "id": "a000026",
+    "source_id": "short-001",
+    "arrival_s": 1.1178421993423249
+  },
+  {
+    "id": "a000027",
+    "source_id": "short-003",
+    "arrival_s": 1.1239162564184473
+  },
+  {
+    "id": "a000028",
+    "source_id": "short-012",
+    "arrival_s": 1.1262496732810434
+  },
+  {
+    "id": "a000029",
+    "source_id": "short-007",
+    "arrival_s": 1.145540719271721
+  },
+  {
+    "id": "a000030",
+    "source_id": "short-008",
+    "arrival_s": 1.192068201881566
+  },
+  {
+    "id": "a000031",
+    "source_id": "short-004",
+    "arrival_s": 1.293116520076137
+  },
+  {
+    "id": "a000032",
+    "source_id": "short-004",
+    "arrival_s": 1.3413009849499289
+  },
+  {
+    "id": "a000033",
+    "source_id": "short-002",
+    "arrival_s": 1.3600499121438792
+  },
+  {
+    "id": "a000034",
+    "source_id": "short-006",
+    "arrival_s": 1.3658552464839762
+  },
+  {
+    "id": "a000035",
+    "source_id": "short-012",
+    "arrival_s": 1.4323320113796332
+  },
+  {
+    "id": "a000036",
+    "source_id": "short-007",
+    "arrival_s": 1.5068539004547545
+  },
+  {
+    "id": "a000037",
+    "source_id": "short-001",
+    "arrival_s": 1.5198111616194419
+  },
+  {
+    "id": "a000038",
+    "source_id": "short-009",
+    "arrival_s": 1.5283991974941877
+  },
+  {
+    "id": "a000039",
+    "source_id": "short-014",
+    "arrival_s": 1.5320781340305776
+  },
+  {
+    "id": "a000040",
+    "source_id": "short-000",
+    "arrival_s": 1.5602944051464316
+  },
+  {
+    "id": "a000041",
+    "source_id": "short-008",
+    "arrival_s": 1.6393089683297444
+  },
+  {
+    "id": "a000042",
+    "source_id": "short-011",
+    "arrival_s": 1.7542473545306845
+  },
+  {
+    "id": "a000043",
+    "source_id": "short-003",
+    "arrival_s": 1.8345434107324374
+  },
+  {
+    "id": "a000044",
+    "source_id": "short-015",
+    "arrival_s": 1.8598244588379256
+  },
+  {
+    "id": "a000045",
+    "source_id": "short-013",
+    "arrival_s": 1.8938360889483736
+  },
+  {
+    "id": "a000046",
+    "source_id": "short-005",
+    "arrival_s": 1.8944629337304064
+  },
+  {
+    "id": "a000047",
+    "source_id": "short-010",
+    "arrival_s": 1.905710953977249
+  },
+  {
+    "id": "a000048",
+    "source_id": "short-004",
+    "arrival_s": 2.11701916064884
+  },
+  {
+    "id": "a000049",
+    "source_id": "short-007",
+    "arrival_s": 2.21274190314066
+  },
+  {
+    "id": "a000050",
+    "source_id": "short-003",
+    "arrival_s": 2.247640518254876
+  },
+  {
+    "id": "a000051",
+    "source_id": "short-013",
+    "arrival_s": 2.441831225530704
+  },
+  {
+    "id": "a000052",
+    "source_id": "short-006",
+    "arrival_s": 2.4497772650954137
+  },
+  {
+    "id": "a000053",
+    "source_id": "short-000",
+    "arrival_s": 2.520826669777461
+  },
+  {
+    "id": "a000054",
+    "source_id": "short-015",
+    "arrival_s": 2.6294415550610664
+  },
+  {
+    "id": "a000055",
+    "source_id": "short-010",
+    "arrival_s": 2.6390582537118066
+  },
+  {
+    "id": "a000056",
+    "source_id": "short-008",
+    "arrival_s": 2.6579384569217708
+  },
+  {
+    "id": "a000057",
+    "source_id": "short-014",
+    "arrival_s": 2.748099160581571
+  },
+  {
+    "id": "a000058",
+    "source_id": "short-005",
+    "arrival_s": 2.820910046129705
+  },
+  {
+    "id": "a000059",
+    "source_id": "short-002",
+    "arrival_s": 2.8943406943420045
+  },
+  {
+    "id": "a000060",
+    "source_id": "short-011",
+    "arrival_s": 2.9461453618093807
+  },
+  {
+    "id": "a000061",
+    "source_id": "short-012",
+    "arrival_s": 2.9905382817609594
+  },
+  {
+    "id": "a000062",
+    "source_id": "short-001",
+    "arrival_s": 2.993462096815161
+  },
+  {
+    "id": "a000063",
+    "source_id": "short-009",
+    "arrival_s": 3.062987968300261
+  },
+  {
+    "id": "a000064",
+    "source_id": "short-012",
+    "arrival_s": 3.095375524476081
+  },
+  {
+    "id": "a000065",
+    "source_id": "short-013",
+    "arrival_s": 3.429995627228522
+  },
+  {
+    "id": "a000066",
+    "source_id": "short-001",
+    "arrival_s": 3.5056135299180435
+  },
+  {
+    "id": "a000067",
+    "source_id": "short-004",
+    "arrival_s": 3.6004878941004534
+  },
+  {
+    "id": "a000068",
+    "source_id": "short-007",
+    "arrival_s": 3.606980811390239
+  },
+  {
+    "id": "a000069",
+    "source_id": "short-005",
+    "arrival_s": 3.607067554480807
+  },
+  {
+    "id": "a000070",
+    "source_id": "short-002",
+    "arrival_s": 3.6893603262974466
+  },
+  {
+    "id": "a000071",
+    "source_id": "short-008",
+    "arrival_s": 3.6956429952891727
+  },
+  {
+    "id": "a000072",
+    "source_id": "short-003",
+    "arrival_s": 3.711237404234657
+  },
+  {
+    "id": "a000073",
+    "source_id": "short-009",
+    "arrival_s": 3.7526229349668947
+  },
+  {
+    "id": "a000074",
+    "source_id": "short-015",
+    "arrival_s": 3.7534359838516584
+  },
+  {
+    "id": "a000075",
+    "source_id": "short-011",
+    "arrival_s": 3.761031966975946
+  },
+  {
+    "id": "a000076",
+    "source_id": "short-010",
+    "arrival_s": 3.7631932167467497
+  },
+  {
+    "id": "a000077",
+    "source_id": "short-006",
+    "arrival_s": 3.76340548626967
+  },
+  {
+    "id": "a000078",
+    "source_id": "short-000",
+    "arrival_s": 3.819643425968284
+  },
+  {
+    "id": "a000079",
+    "source_id": "short-014",
+    "arrival_s": 3.8330393424066878
+  },
+  {
+    "id": "a000080",
+    "source_id": "short-000",
+    "arrival_s": 3.851133800698342
+  },
+  {
+    "id": "a000081",
+    "source_id": "short-014",
+    "arrival_s": 3.9141186550583025
+  },
+  {
+    "id": "a000082",
+    "source_id": "short-011",
+    "arrival_s": 4.033807719068661
+  },
+  {
+    "id": "a000083",
+    "source_id": "short-003",
+    "arrival_s": 4.130457757845789
+  },
+  {
+    "id": "a000084",
+    "source_id": "short-005",
+    "arrival_s": 4.1572897165862335
+  },
+  {
+    "id": "a000085",
+    "source_id": "short-006",
+    "arrival_s": 4.1627842702303175
+  },
+  {
+    "id": "a000086",
+    "source_id": "short-008",
+    "arrival_s": 4.177978705141307
+  },
+  {
+    "id": "a000087",
+    "source_id": "short-012",
+    "arrival_s": 4.256553663930807
+  },
+  {
+    "id": "a000088",
+    "source_id": "short-015",
+    "arrival_s": 4.307467667886236
+  },
+  {
+    "id": "a000089",
+    "source_id": "short-001",
+    "arrival_s": 4.3257963255770235
+  },
+  {
+    "id": "a000090",
+    "source_id": "short-007",
+    "arrival_s": 4.403099634889712
+  },
+  {
+    "id": "a000091",
+    "source_id": "short-002",
+    "arrival_s": 4.462232474644394
+  },
+  {
+    "id": "a000092",
+    "source_id": "short-013",
+    "arrival_s": 4.468561941681771
+  },
+  {
+    "id": "a000093",
+    "source_id": "short-010",
+    "arrival_s": 4.567631343073425
+  },
+  {
+    "id": "a000094",
+    "source_id": "short-004",
+    "arrival_s": 4.666262796019543
+  },
+  {
+    "id": "a000095",
+    "source_id": "short-009",
+    "arrival_s": 4.689237055770967
+  },
+  {
+    "id": "a000096",
+    "source_id": "short-000",
+    "arrival_s": 4.706942086701788
+  },
+  {
+    "id": "a000097",
+    "source_id": "short-008",
+    "arrival_s": 4.756211319545674
+  },
+  {
+    "id": "a000098",
+    "source_id": "short-007",
+    "arrival_s": 4.908874448440795
+  },
+  {
+    "id": "a000099",
+    "source_id": "short-014",
+    "arrival_s": 5.012334651544734
+  },
+  {
+    "id": "a000100",
+    "source_id": "short-004",
+    "arrival_s": 5.0769916472191445
+  },
+  {
+    "id": "a000101",
+    "source_id": "short-011",
+    "arrival_s": 5.187522620833574
+  },
+  {
+    "id": "a000102",
+    "source_id": "short-005",
+    "arrival_s": 5.199949436692737
+  },
+  {
+    "id": "a000103",
+    "source_id": "short-013",
+    "arrival_s": 5.30039307695841
+  },
+  {
+    "id": "a000104",
+    "source_id": "short-015",
+    "arrival_s": 5.355683818483222
+  },
+  {
+    "id": "a000105",
+    "source_id": "short-012",
+    "arrival_s": 5.461346344293901
+  },
+  {
+    "id": "a000106",
+    "source_id": "short-006",
+    "arrival_s": 5.612569711397383
+  },
+  {
+    "id": "a000107",
+    "source_id": "short-009",
+    "arrival_s": 5.675701720036849
+  },
+  {
+    "id": "a000108",
+    "source_id": "short-001",
+    "arrival_s": 5.705995161147424
+  },
+  {
+    "id": "a000109",
+    "source_id": "short-010",
+    "arrival_s": 5.707342512642708
+  },
+  {
+    "id": "a000110",
+    "source_id": "short-002",
+    "arrival_s": 5.739907269882395
+  },
+  {
+    "id": "a000111",
+    "source_id": "short-003",
+    "arrival_s": 5.93006945734848
+  },
+  {
+    "id": "a000112",
+    "source_id": "short-009",
+    "arrival_s": 5.967653274380325
+  },
+  {
+    "id": "a000113",
+    "source_id": "short-013",
+    "arrival_s": 6.078572985096593
+  },
+  {
+    "id": "a000114",
+    "source_id": "short-008",
+    "arrival_s": 6.08059894997852
+  },
+  {
+    "id": "a000115",
+    "source_id": "short-014",
+    "arrival_s": 6.192538451186371
+  },
+  {
+    "id": "a000116",
+    "source_id": "short-001",
+    "arrival_s": 6.193769657046448
+  },
+  {
+    "id": "a000117",
+    "source_id": "short-010",
+    "arrival_s": 6.301306674474017
+  },
+  {
+    "id": "a000118",
+    "source_id": "short-011",
+    "arrival_s": 6.35122710020224
+  },
+  {
+    "id": "a000119",
+    "source_id": "short-007",
+    "arrival_s": 6.355126814532702
+  },
+  {
+    "id": "a000120",
+    "source_id": "short-003",
+    "arrival_s": 6.453310994323118
+  },
+  {
+    "id": "a000121",
+    "source_id": "short-000",
+    "arrival_s": 6.469781636868014
+  },
+  {
+    "id": "a000122",
+    "source_id": "short-005",
+    "arrival_s": 6.521344725611317
+  },
+  {
+    "id": "a000123",
+    "source_id": "short-004",
+    "arrival_s": 6.652456415863776
+  },
+  {
+    "id": "a000124",
+    "source_id": "short-015",
+    "arrival_s": 6.65765524563174
+  },
+  {
+    "id": "a000125",
+    "source_id": "short-012",
+    "arrival_s": 6.702338220350679
+  },
+  {
+    "id": "a000126",
+    "source_id": "short-006",
+    "arrival_s": 6.7155157277539095
+  },
+  {
+    "id": "a000127",
+    "source_id": "short-002",
+    "arrival_s": 6.854223622488818
+  },
+  {
+    "id": "a000128",
+    "source_id": "short-000",
+    "arrival_s": 6.942860808268616
+  },
+  {
+    "id": "a000129",
+    "source_id": "short-015",
+    "arrival_s": 6.958837470963805
+  },
+  {
+    "id": "a000130",
+    "source_id": "short-010",
+    "arrival_s": 6.990213924214778
+  },
+  {
+    "id": "a000131",
+    "source_id": "short-008",
+    "arrival_s": 7.074047632270203
+  },
+  {
+    "id": "a000132",
+    "source_id": "short-007",
+    "arrival_s": 7.141927181833809
+  },
+  {
+    "id": "a000133",
+    "source_id": "short-001",
+    "arrival_s": 7.197693504461618
+  },
+  {
+    "id": "a000134",
+    "source_id": "short-014",
+    "arrival_s": 7.288515224035273
+  },
+  {
+    "id": "a000135",
+    "source_id": "short-005",
+    "arrival_s": 7.49331778399243
+  },
+  {
+    "id": "a000136",
+    "source_id": "short-013",
+    "arrival_s": 7.501833843660538
+  },
+  {
+    "id": "a000137",
+    "source_id": "short-006",
+    "arrival_s": 7.570225532721705
+  },
+  {
+    "id": "a000138",
+    "source_id": "short-004",
+    "arrival_s": 7.604429266975527
+  },
+  {
+    "id": "a000139",
+    "source_id": "short-012",
+    "arrival_s": 7.708096999125184
+  },
+  {
+    "id": "a000140",
+    "source_id": "short-009",
+    "arrival_s": 7.807297136660303
+  },
+  {
+    "id": "a000141",
+    "source_id": "short-002",
+    "arrival_s": 7.852177848287412
+  },
+  {
+    "id": "a000142",
+    "source_id": "short-011",
+    "arrival_s": 7.941998503622691
+  },
+  {
+    "id": "a000143",
+    "source_id": "short-003",
+    "arrival_s": 8.122993496717504
+  },
+  {
+    "id": "a000144",
+    "source_id": "short-003",
+    "arrival_s": 8.186358407499132
+  },
+  {
+    "id": "a000145",
+    "source_id": "short-004",
+    "arrival_s": 8.213088754147515
+  },
+  {
+    "id": "a000146",
+    "source_id": "short-012",
+    "arrival_s": 8.24450281942734
+  },
+  {
+    "id": "a000147",
+    "source_id": "short-008",
+    "arrival_s": 8.268599783557253
+  },
+  {
+    "id": "a000148",
+    "source_id": "short-011",
+    "arrival_s": 8.273088923666874
+  },
+  {
+    "id": "a000149",
+    "source_id": "short-010",
+    "arrival_s": 8.328882637671644
+  },
+  {
+    "id": "a000150",
+    "source_id": "short-005",
+    "arrival_s": 8.340237596169512
+  },
+  {
+    "id": "a000151",
+    "source_id": "short-014",
+    "arrival_s": 8.366220870414965
+  },
+  {
+    "id": "a000152",
+    "source_id": "short-013",
+    "arrival_s": 8.37663361722084
+  },
+  {
+    "id": "a000153",
+    "source_id": "short-006",
+    "arrival_s": 8.46902933279947
+  },
+  {
+    "id": "a000154",
+    "source_id": "short-007",
+    "arrival_s": 8.47332597942094
+  },
+  {
+    "id": "a000155",
+    "source_id": "short-002",
+    "arrival_s": 8.543578744542438
+  },
+  {
+    "id": "a000156",
+    "source_id": "short-015",
+    "arrival_s": 8.557225118939364
+  },
+  {
+    "id": "a000157",
+    "source_id": "short-009",
+    "arrival_s": 8.592131370130806
+  },
+  {
+    "id": "a000158",
+    "source_id": "short-000",
+    "arrival_s": 8.608041706033598
+  },
+  {
+    "id": "a000159",
+    "source_id": "short-001",
+    "arrival_s": 8.643770609620018
+  },
+  {
+    "id": "a000160",
+    "source_id": "short-000",
+    "arrival_s": 8.6888525261111
+  },
+  {
+    "id": "a000161",
+    "source_id": "short-007",
+    "arrival_s": 8.755906445980933
+  },
+  {
+    "id": "a000162",
+    "source_id": "short-006",
+    "arrival_s": 8.81733292311886
+  },
+  {
+    "id": "a000163",
+    "source_id": "short-015",
+    "arrival_s": 8.852882380472515
+  },
+  {
+    "id": "a000164",
+    "source_id": "short-003",
+    "arrival_s": 8.943665634295836
+  },
+  {
+    "id": "a000165",
+    "source_id": "short-008",
+    "arrival_s": 8.989434951754943
+  },
+  {
+    "id": "a000166",
+    "source_id": "short-005",
+    "arrival_s": 9.072290500880678
+  },
+  {
+    "id": "a000167",
+    "source_id": "short-002",
+    "arrival_s": 9.09286686422751
+  },
+  {
+    "id": "a000168",
+    "source_id": "short-010",
+    "arrival_s": 9.109946585396738
+  },
+  {
+    "id": "a000169",
+    "source_id": "short-011",
+    "arrival_s": 9.112016561246982
+  },
+  {
+    "id": "a000170",
+    "source_id": "short-014",
+    "arrival_s": 9.1124591090233
+  },
+  {
+    "id": "a000171",
+    "source_id": "short-009",
+    "arrival_s": 9.118331753253912
+  },
+  {
+    "id": "a000172",
+    "source_id": "short-004",
+    "arrival_s": 9.16304182529914
+  },
+  {
+    "id": "a000173",
+    "source_id": "short-013",
+    "arrival_s": 9.17706957362934
+  },
+  {
+    "id": "a000174",
+    "source_id": "short-001",
+    "arrival_s": 9.236102494962934
+  },
+  {
+    "id": "a000175",
+    "source_id": "short-012",
+    "arrival_s": 9.238139718602921
+  },
+  {
+    "id": "a000176",
+    "source_id": "short-014",
+    "arrival_s": 9.258885443427278
+  },
+  {
+    "id": "a000177",
+    "source_id": "short-002",
+    "arrival_s": 9.286625040575037
+  },
+  {
+    "id": "a000178",
+    "source_id": "short-007",
+    "arrival_s": 9.369266567480318
+  },
+  {
+    "id": "a000179",
+    "source_id": "short-008",
+    "arrival_s": 9.41489768055069
+  },
+  {
+    "id": "a000180",
+    "source_id": "short-003",
+    "arrival_s": 9.433463862924562
+  },
+  {
+    "id": "a000181",
+    "source_id": "short-010",
+    "arrival_s": 9.439189222903222
+  },
+  {
+    "id": "a000182",
+    "source_id": "short-004",
+    "arrival_s": 9.525158721765235
+  },
+  {
+    "id": "a000183",
+    "source_id": "short-009",
+    "arrival_s": 9.594270671142715
+  },
+  {
+    "id": "a000184",
+    "source_id": "short-001",
+    "arrival_s": 9.716229541567243
+  },
+  {
+    "id": "a000185",
+    "source_id": "short-012",
+    "arrival_s": 9.71691972473437
+  },
+  {
+    "id": "a000186",
+    "source_id": "short-015",
+    "arrival_s": 9.761592205560218
+  },
+  {
+    "id": "a000187",
+    "source_id": "short-011",
+    "arrival_s": 9.763978782119485
+  },
+  {
+    "id": "a000188",
+    "source_id": "short-006",
+    "arrival_s": 9.823516999645108
+  },
+  {
+    "id": "a000189",
+    "source_id": "short-013",
+    "arrival_s": 9.860983467782608
+  },
+  {
+    "id": "a000190",
+    "source_id": "short-000",
+    "arrival_s": 9.889409300005582
+  },
+  {
+    "id": "a000191",
+    "source_id": "short-005",
+    "arrival_s": 9.913806213910497
+  },
+  {
+    "id": "a000192",
+    "source_id": "short-003",
+    "arrival_s": 9.952208666384724
+  },
+  {
+    "id": "a000193",
+    "source_id": "short-010",
+    "arrival_s": 10.06015953180237
+  },
+  {
+    "id": "a000194",
+    "source_id": "short-000",
+    "arrival_s": 10.141506337468055
+  },
+  {
+    "id": "a000195",
+    "source_id": "short-002",
+    "arrival_s": 10.15729363544065
+  },
+  {
+    "id": "a000196",
+    "source_id": "short-001",
+    "arrival_s": 10.203706072723264
+  },
+  {
+    "id": "a000197",
+    "source_id": "short-005",
+    "arrival_s": 10.220646725682554
+  },
+  {
+    "id": "a000198",
+    "source_id": "short-007",
+    "arrival_s": 10.22535576457711
+  },
+  {
+    "id": "a000199",
+    "source_id": "short-013",
+    "arrival_s": 10.234121495387871
+  },
+  {
+    "id": "a000200",
+    "source_id": "short-008",
+    "arrival_s": 10.234960495966885
+  },
+  {
+    "id": "a000201",
+    "source_id": "short-015",
+    "arrival_s": 10.238780749940112
+  },
+  {
+    "id": "a000202",
+    "source_id": "short-014",
+    "arrival_s": 10.258853198195233
+  },
+  {
+    "id": "a000203",
+    "source_id": "short-009",
+    "arrival_s": 10.260551103770581
+  },
+  {
+    "id": "a000204",
+    "source_id": "short-012",
+    "arrival_s": 10.303087500076202
+  },
+  {
+    "id": "a000205",
+    "source_id": "short-011",
+    "arrival_s": 10.365758331353424
+  },
+  {
+    "id": "a000206",
+    "source_id": "short-004",
+    "arrival_s": 10.416600690924575
+  },
+  {
+    "id": "a000207",
+    "source_id": "short-006",
+    "arrival_s": 10.433924841532138
+  },
+  {
+    "id": "a000208",
+    "source_id": "short-014",
+    "arrival_s": 10.438899582191581
+  },
+  {
+    "id": "a000209",
+    "source_id": "short-011",
+    "arrival_s": 10.578913225101791
+  },
+  {
+    "id": "a000210",
+    "source_id": "short-000",
+    "arrival_s": 10.6132667699094
+  },
+  {
+    "id": "a000211",
+    "source_id": "short-003",
+    "arrival_s": 10.627246312088783
+  },
+  {
+    "id": "a000212",
+    "source_id": "short-015",
+    "arrival_s": 10.647002723901187
+  },
+  {
+    "id": "a000213",
+    "source_id": "short-002",
+    "arrival_s": 10.716313024439206
+  },
+  {
+    "id": "a000214",
+    "source_id": "short-004",
+    "arrival_s": 10.71800632431059
+  },
+  {
+    "id": "a000215",
+    "source_id": "short-005",
+    "arrival_s": 10.737237315574145
+  },
+  {
+    "id": "a000216",
+    "source_id": "short-010",
+    "arrival_s": 10.837420311338853
+  },
+  {
+    "id": "a000217",
+    "source_id": "short-008",
+    "arrival_s": 10.849529589124558
+  },
+  {
+    "id": "a000218",
+    "source_id": "short-007",
+    "arrival_s": 10.936105782261365
+  },
+  {
+    "id": "a000219",
+    "source_id": "short-009",
+    "arrival_s": 10.984786548991806
+  },
+  {
+    "id": "a000220",
+    "source_id": "short-013",
+    "arrival_s": 11.00068787594506
+  },
+  {
+    "id": "a000221",
+    "source_id": "short-001",
+    "arrival_s": 11.063641707144646
+  },
+  {
+    "id": "a000222",
+    "source_id": "short-012",
+    "arrival_s": 11.147463384650942
+  },
+  {
+    "id": "a000223",
+    "source_id": "short-006",
+    "arrival_s": 11.239394892644441
+  },
+  {
+    "id": "a000224",
+    "source_id": "short-010",
+    "arrival_s": 11.24127485584829
+  },
+  {
+    "id": "a000225",
+    "source_id": "short-013",
+    "arrival_s": 11.244557296077401
+  },
+  {
+    "id": "a000226",
+    "source_id": "short-007",
+    "arrival_s": 11.264661375821913
+  },
+  {
+    "id": "a000227",
+    "source_id": "short-011",
+    "arrival_s": 11.27967337708398
+  },
+  {
+    "id": "a000228",
+    "source_id": "short-002",
+    "arrival_s": 11.420974617520292
+  },
+  {
+    "id": "a000229",
+    "source_id": "short-000",
+    "arrival_s": 11.531214487833939
+  },
+  {
+    "id": "a000230",
+    "source_id": "short-004",
+    "arrival_s": 11.660557602998864
+  },
+  {
+    "id": "a000231",
+    "source_id": "short-006",
+    "arrival_s": 11.665552925469992
+  },
+  {
+    "id": "a000232",
+    "source_id": "short-003",
+    "arrival_s": 11.719430359614988
+  },
+  {
+    "id": "a000233",
+    "source_id": "short-001",
+    "arrival_s": 11.737799254422013
+  },
+  {
+    "id": "a000234",
+    "source_id": "short-008",
+    "arrival_s": 11.827724598377976
+  },
+  {
+    "id": "a000235",
+    "source_id": "short-009",
+    "arrival_s": 11.865117998473576
+  },
+  {
+    "id": "a000236",
+    "source_id": "short-005",
+    "arrival_s": 11.893009673695182
+  },
+  {
+    "id": "a000237",
+    "source_id": "short-014",
+    "arrival_s": 11.906884622109207
+  },
+  {
+    "id": "a000238",
+    "source_id": "short-015",
+    "arrival_s": 11.911968977372103
+  },
+  {
+    "id": "a000239",
+    "source_id": "short-012",
+    "arrival_s": 11.9176023754015
+  },
+  {
+    "id": "a000240",
+    "source_id": "short-003",
+    "arrival_s": 11.93912085186535
+  },
+  {
+    "id": "a000241",
+    "source_id": "short-000",
+    "arrival_s": 11.968578781376774
+  },
+  {
+    "id": "a000242",
+    "source_id": "short-009",
+    "arrival_s": 11.97838873179102
+  },
+  {
+    "id": "a000243",
+    "source_id": "short-010",
+    "arrival_s": 12.016465073807867
+  },
+  {
+    "id": "a000244",
+    "source_id": "short-001",
+    "arrival_s": 12.01946138372479
+  },
+  {
+    "id": "a000245",
+    "source_id": "short-006",
+    "arrival_s": 12.04812494929504
+  },
+  {
+    "id": "a000246",
+    "source_id": "short-005",
+    "arrival_s": 12.095839719502353
+  },
+  {
+    "id": "a000247",
+    "source_id": "short-008",
+    "arrival_s": 12.1303123258969
+  },
+  {
+    "id": "a000248",
+    "source_id": "short-004",
+    "arrival_s": 12.135071595397164
+  },
+  {
+    "id": "a000249",
+    "source_id": "short-007",
+    "arrival_s": 12.274710945042898
+  },
+  {
+    "id": "a000250",
+    "source_id": "short-014",
+    "arrival_s": 12.293307221576807
+  },
+  {
+    "id": "a000251",
+    "source_id": "short-002",
+    "arrival_s": 12.29683124800604
+  },
+  {
+    "id": "a000252",
+    "source_id": "short-015",
+    "arrival_s": 12.307969200682514
+  },
+  {
+    "id": "a000253",
+    "source_id": "short-011",
+    "arrival_s": 12.340562208455877
+  },
+  {
+    "id": "a000254",
+    "source_id": "short-013",
+    "arrival_s": 12.385013715275516
+  },
+  {
+    "id": "a000255",
+    "source_id": "short-012",
+    "arrival_s": 12.414745681768876
+  },
+  {
+    "id": "a000256",
+    "source_id": "short-004",
+    "arrival_s": 12.553353046607919
+  },
+  {
+    "id": "a000257",
+    "source_id": "short-013",
+    "arrival_s": 12.55835449700467
+  },
+  {
+    "id": "a000258",
+    "source_id": "short-000",
+    "arrival_s": 12.739969148846459
+  },
+  {
+    "id": "a000259",
+    "source_id": "short-014",
+    "arrival_s": 12.740515113841978
+  },
+  {
+    "id": "a000260",
+    "source_id": "short-012",
+    "arrival_s": 12.75920503486998
+  },
+  {
+    "id": "a000261",
+    "source_id": "short-002",
+    "arrival_s": 12.774894487860712
+  },
+  {
+    "id": "a000262",
+    "source_id": "short-006",
+    "arrival_s": 12.816847432336642
+  },
+  {
+    "id": "a000263",
+    "source_id": "short-003",
+    "arrival_s": 12.8445051472211
+  },
+  {
+    "id": "a000264",
+    "source_id": "short-011",
+    "arrival_s": 12.927168306940182
+  },
+  {
+    "id": "a000265",
+    "source_id": "short-007",
+    "arrival_s": 12.948989512778091
+  },
+  {
+    "id": "a000266",
+    "source_id": "short-001",
+    "arrival_s": 12.962133787622632
+  },
+  {
+    "id": "a000267",
+    "source_id": "short-015",
+    "arrival_s": 13.053949239564542
+  },
+  {
+    "id": "a000268",
+    "source_id": "short-008",
+    "arrival_s": 13.071461479310917
+  },
+  {
+    "id": "a000269",
+    "source_id": "short-010",
+    "arrival_s": 13.117635575637637
+  },
+  {
+    "id": "a000270",
+    "source_id": "short-009",
+    "arrival_s": 13.151475410352807
+  },
+  {
+    "id": "a000271",
+    "source_id": "short-005",
+    "arrival_s": 13.231418758536067
+  },
+  {
+    "id": "a000272",
+    "source_id": "short-008",
+    "arrival_s": 13.261011606087193
+  },
+  {
+    "id": "a000273",
+    "source_id": "short-002",
+    "arrival_s": 13.312343391941111
+  },
+  {
+    "id": "a000274",
+    "source_id": "short-010",
+    "arrival_s": 13.318869202992216
+  },
+  {
+    "id": "a000275",
+    "source_id": "short-009",
+    "arrival_s": 13.353995531279924
+  },
+  {
+    "id": "a000276",
+    "source_id": "short-005",
+    "arrival_s": 13.397898597321843
+  },
+  {
+    "id": "a000277",
+    "source_id": "short-003",
+    "arrival_s": 13.465928876350677
+  },
+  {
+    "id": "a000278",
+    "source_id": "short-011",
+    "arrival_s": 13.487652403821533
+  },
+  {
+    "id": "a000279",
+    "source_id": "short-004",
+    "arrival_s": 13.543397998340142
+  },
+  {
+    "id": "a000280",
+    "source_id": "short-000",
+    "arrival_s": 13.559724584746007
+  },
+  {
+    "id": "a000281",
+    "source_id": "short-013",
+    "arrival_s": 13.650171684013788
+  },
+  {
+    "id": "a000282",
+    "source_id": "short-001",
+    "arrival_s": 13.68787927023617
+  },
+  {
+    "id": "a000283",
+    "source_id": "short-012",
+    "arrival_s": 13.694551827409851
+  },
+  {
+    "id": "a000284",
+    "source_id": "short-006",
+    "arrival_s": 13.717113631262386
+  },
+  {
+    "id": "a000285",
+    "source_id": "short-007",
+    "arrival_s": 13.72552677821137
+  },
+  {
+    "id": "a000286",
+    "source_id": "short-014",
+    "arrival_s": 13.762924679952258
+  },
+  {
+    "id": "a000287",
+    "source_id": "short-015",
+    "arrival_s": 13.7987801395925
+  },
+  {
+    "id": "a000288",
+    "source_id": "short-008",
+    "arrival_s": 13.805079428750757
+  },
+  {
+    "id": "a000289",
+    "source_id": "short-000",
+    "arrival_s": 13.979202114665428
+  },
+  {
+    "id": "a000290",
+    "source_id": "short-004",
+    "arrival_s": 14.01277678008985
+  },
+  {
+    "id": "a000291",
+    "source_id": "short-009",
+    "arrival_s": 14.029095523885381
+  },
+  {
+    "id": "a000292",
+    "source_id": "short-001",
+    "arrival_s": 14.029362802332852
+  },
+  {
+    "id": "a000293",
+    "source_id": "short-007",
+    "arrival_s": 14.133801198296464
+  },
+  {
+    "id": "a000294",
+    "source_id": "short-005",
+    "arrival_s": 14.163444510344794
+  },
+  {
+    "id": "a000295",
+    "source_id": "short-014",
+    "arrival_s": 14.196828124732647
+  },
+  {
+    "id": "a000296",
+    "source_id": "short-003",
+    "arrival_s": 14.198516329275762
+  },
+  {
+    "id": "a000297",
+    "source_id": "short-002",
+    "arrival_s": 14.246899233917686
+  },
+  {
+    "id": "a000298",
+    "source_id": "short-012",
+    "arrival_s": 14.249715934699758
+  },
+  {
+    "id": "a000299",
+    "source_id": "short-015",
+    "arrival_s": 14.304341475580646
+  },
+  {
+    "id": "a000300",
+    "source_id": "short-011",
+    "arrival_s": 14.36600137285272
+  },
+  {
+    "id": "a000301",
+    "source_id": "short-006",
+    "arrival_s": 14.488188865253266
+  },
+  {
+    "id": "a000302",
+    "source_id": "short-013",
+    "arrival_s": 14.737274782187894
+  },
+  {
+    "id": "a000303",
+    "source_id": "short-010",
+    "arrival_s": 14.760278130007052
+  },
+  {
+    "id": "a000304",
+    "source_id": "short-015",
+    "arrival_s": 14.768369519476286
+  },
+  {
+    "id": "a000305",
+    "source_id": "short-006",
+    "arrival_s": 14.807401203878662
+  },
+  {
+    "id": "a000306",
+    "source_id": "short-011",
+    "arrival_s": 14.833741340268663
+  },
+  {
+    "id": "a000307",
+    "source_id": "short-001",
+    "arrival_s": 14.858939389834113
+  },
+  {
+    "id": "a000308",
+    "source_id": "short-008",
+    "arrival_s": 14.882186830980286
+  },
+  {
+    "id": "a000309",
+    "source_id": "short-007",
+    "arrival_s": 14.93076805765893
+  },
+  {
+    "id": "a000310",
+    "source_id": "short-004",
+    "arrival_s": 14.94623894393259
+  },
+  {
+    "id": "a000311",
+    "source_id": "short-013",
+    "arrival_s": 14.983219885957928
+  },
+  {
+    "id": "a000312",
+    "source_id": "short-002",
+    "arrival_s": 15.025450756529409
+  },
+  {
+    "id": "a000313",
+    "source_id": "short-003",
+    "arrival_s": 15.077882738461835
+  },
+  {
+    "id": "a000314",
+    "source_id": "short-005",
+    "arrival_s": 15.113137233540822
+  },
+  {
+    "id": "a000315",
+    "source_id": "short-014",
+    "arrival_s": 15.202907684955628
+  },
+  {
+    "id": "a000316",
+    "source_id": "short-010",
+    "arrival_s": 15.244502732853872
+  },
+  {
+    "id": "a000317",
+    "source_id": "short-012",
+    "arrival_s": 15.289687739346636
+  },
+  {
+    "id": "a000318",
+    "source_id": "short-009",
+    "arrival_s": 15.464040557470648
+  },
+  {
+    "id": "a000319",
+    "source_id": "short-000",
+    "arrival_s": 15.506910526179636
+  },
+  {
+    "id": "a000320",
+    "source_id": "short-007",
+    "arrival_s": 15.67695989506839
+  },
+  {
+    "id": "a000321",
+    "source_id": "short-013",
+    "arrival_s": 15.714801104636432
+  },
+  {
+    "id": "a000322",
+    "source_id": "short-014",
+    "arrival_s": 15.904009721748855
+  },
+  {
+    "id": "a000323",
+    "source_id": "short-015",
+    "arrival_s": 15.927185767645463
+  },
+  {
+    "id": "a000324",
+    "source_id": "short-009",
+    "arrival_s": 16.22878840351003
+  },
+  {
+    "id": "a000325",
+    "source_id": "short-003",
+    "arrival_s": 16.279463934608472
+  },
+  {
+    "id": "a000326",
+    "source_id": "short-006",
+    "arrival_s": 16.289970199295862
+  },
+  {
+    "id": "a000327",
+    "source_id": "short-008",
+    "arrival_s": 16.34347341581912
+  },
+  {
+    "id": "a000328",
+    "source_id": "short-002",
+    "arrival_s": 16.421342520444835
+  },
+  {
+    "id": "a000329",
+    "source_id": "short-011",
+    "arrival_s": 16.424447514598917
+  },
+  {
+    "id": "a000330",
+    "source_id": "short-004",
+    "arrival_s": 16.438121315051657
+  },
+  {
+    "id": "a000331",
+    "source_id": "short-005",
+    "arrival_s": 16.52335390638643
+  },
+  {
+    "id": "a000332",
+    "source_id": "short-010",
+    "arrival_s": 16.552994641589713
+  },
+  {
+    "id": "a000333",
+    "source_id": "short-001",
+    "arrival_s": 16.560845972875562
+  },
+  {
+    "id": "a000334",
+    "source_id": "short-012",
+    "arrival_s": 16.574449112720107
+  },
+  {
+    "id": "a000335",
+    "source_id": "short-000",
+    "arrival_s": 16.62119588067246
+  },
+  {
+    "id": "a000336",
+    "source_id": "short-013",
+    "arrival_s": 16.628211469801535
+  },
+  {
+    "id": "a000337",
+    "source_id": "short-012",
+    "arrival_s": 16.632446712918448
+  },
+  {
+    "id": "a000338",
+    "source_id": "short-010",
+    "arrival_s": 16.637522865480193
+  },
+  {
+    "id": "a000339",
+    "source_id": "short-011",
+    "arrival_s": 16.6846844873068
+  },
+  {
+    "id": "a000340",
+    "source_id": "short-000",
+    "arrival_s": 16.696868350100125
+  },
+  {
+    "id": "a000341",
+    "source_id": "short-001",
+    "arrival_s": 16.766517672664854
+  },
+  {
+    "id": "a000342",
+    "source_id": "short-003",
+    "arrival_s": 16.77629541828448
+  },
+  {
+    "id": "a000343",
+    "source_id": "short-007",
+    "arrival_s": 16.85467042813443
+  },
+  {
+    "id": "a000344",
+    "source_id": "short-002",
+    "arrival_s": 16.911149796344407
+  },
+  {
+    "id": "a000345",
+    "source_id": "short-004",
+    "arrival_s": 17.014555277492473
+  },
+  {
+    "id": "a000346",
+    "source_id": "short-014",
+    "arrival_s": 17.028308716214706
+  },
+  {
+    "id": "a000347",
+    "source_id": "short-008",
+    "arrival_s": 17.05724261075997
+  },
+  {
+    "id": "a000348",
+    "source_id": "short-009",
+    "arrival_s": 17.068109997926356
+  },
+  {
+    "id": "a000349",
+    "source_id": "short-006",
+    "arrival_s": 17.080797543083253
+  },
+  {
+    "id": "a000350",
+    "source_id": "short-015",
+    "arrival_s": 17.284223456966163
+  },
+  {
+    "id": "a000351",
+    "source_id": "short-005",
+    "arrival_s": 17.443792837572875
+  },
+  {
+    "id": "a000352",
+    "source_id": "short-014",
+    "arrival_s": 17.4931559741367
+  },
+  {
+    "id": "a000353",
+    "source_id": "short-012",
+    "arrival_s": 17.56053508579211
+  },
+  {
+    "id": "a000354",
+    "source_id": "short-006",
+    "arrival_s": 17.580997362624874
+  },
+  {
+    "id": "a000355",
+    "source_id": "short-010",
+    "arrival_s": 17.584188844735667
+  },
+  {
+    "id": "a000356",
+    "source_id": "short-007",
+    "arrival_s": 17.60159813538833
+  },
+  {
+    "id": "a000357",
+    "source_id": "short-015",
+    "arrival_s": 17.619793321667395
+  },
+  {
+    "id": "a000358",
+    "source_id": "short-002",
+    "arrival_s": 17.641515785168227
+  },
+  {
+    "id": "a000359",
+    "source_id": "short-008",
+    "arrival_s": 17.652199564378613
+  },
+  {
+    "id": "a000360",
+    "source_id": "short-011",
+    "arrival_s": 17.719571789147817
+  },
+  {
+    "id": "a000361",
+    "source_id": "short-013",
+    "arrival_s": 17.743004806673515
+  },
+  {
+    "id": "a000362",
+    "source_id": "short-003",
+    "arrival_s": 17.74924711679064
+  },
+  {
+    "id": "a000363",
+    "source_id": "short-000",
+    "arrival_s": 17.769908053244823
+  },
+  {
+    "id": "a000364",
+    "source_id": "short-005",
+    "arrival_s": 17.850035723751695
+  },
+  {
+    "id": "a000365",
+    "source_id": "short-001",
+    "arrival_s": 17.988041217594034
+  },
+  {
+    "id": "a000366",
+    "source_id": "short-004",
+    "arrival_s": 17.996817858551328
+  },
+  {
+    "id": "a000367",
+    "source_id": "short-009",
+    "arrival_s": 18.08270103675986
+  },
+  {
+    "id": "a000368",
+    "source_id": "short-006",
+    "arrival_s": 18.153760212722318
+  },
+  {
+    "id": "a000369",
+    "source_id": "short-008",
+    "arrival_s": 18.16622220753062
+  },
+  {
+    "id": "a000370",
+    "source_id": "short-013",
+    "arrival_s": 18.199824381819774
+  },
+  {
+    "id": "a000371",
+    "source_id": "short-012",
+    "arrival_s": 18.243873383823257
+  },
+  {
+    "id": "a000372",
+    "source_id": "short-011",
+    "arrival_s": 18.33252289677254
+  },
+  {
+    "id": "a000373",
+    "source_id": "short-001",
+    "arrival_s": 18.45567049120571
+  },
+  {
+    "id": "a000374",
+    "source_id": "short-000",
+    "arrival_s": 18.47931729067578
+  },
+  {
+    "id": "a000375",
+    "source_id": "short-005",
+    "arrival_s": 18.49970948373722
+  },
+  {
+    "id": "a000376",
+    "source_id": "short-007",
+    "arrival_s": 18.630540805216707
+  },
+  {
+    "id": "a000377",
+    "source_id": "short-014",
+    "arrival_s": 18.655089731049582
+  },
+  {
+    "id": "a000378",
+    "source_id": "short-010",
+    "arrival_s": 18.96709210435663
+  },
+  {
+    "id": "a000379",
+    "source_id": "short-015",
+    "arrival_s": 19.008539201314647
+  },
+  {
+    "id": "a000380",
+    "source_id": "short-009",
+    "arrival_s": 19.045198311349587
+  },
+  {
+    "id": "a000381",
+    "source_id": "short-002",
+    "arrival_s": 19.04867089015479
+  },
+  {
+    "id": "a000382",
+    "source_id": "short-003",
+    "arrival_s": 19.08331161373604
+  },
+  {
+    "id": "a000383",
+    "source_id": "short-004",
+    "arrival_s": 19.092067049282
+  },
+  {
+    "id": "a000384",
+    "source_id": "short-006",
+    "arrival_s": 19.15200287214255
+  },
+  {
+    "id": "a000385",
+    "source_id": "short-003",
+    "arrival_s": 19.181795996787315
+  },
+  {
+    "id": "a000386",
+    "source_id": "short-009",
+    "arrival_s": 19.26908413791748
+  },
+  {
+    "id": "a000387",
+    "source_id": "short-015",
+    "arrival_s": 19.27204203659501
+  },
+  {
+    "id": "a000388",
+    "source_id": "short-002",
+    "arrival_s": 19.31511800229985
+  },
+  {
+    "id": "a000389",
+    "source_id": "short-012",
+    "arrival_s": 19.575225477296208
+  },
+  {
+    "id": "a000390",
+    "source_id": "short-007",
+    "arrival_s": 19.662970800867342
+  },
+  {
+    "id": "a000391",
+    "source_id": "short-005",
+    "arrival_s": 19.712021731045887
+  },
+  {
+    "id": "a000392",
+    "source_id": "short-004",
+    "arrival_s": 19.71949692232324
+  },
+  {
+    "id": "a000393",
+    "source_id": "short-010",
+    "arrival_s": 19.783182468387114
+  },
+  {
+    "id": "a000394",
+    "source_id": "short-001",
+    "arrival_s": 19.815981430166108
+  },
+  {
+    "id": "a000395",
+    "source_id": "short-014",
+    "arrival_s": 19.868552729800033
+  },
+  {
+    "id": "a000396",
+    "source_id": "short-013",
+    "arrival_s": 19.890714922785786
+  },
+  {
+    "id": "a000397",
+    "source_id": "short-000",
+    "arrival_s": 19.904658334062383
+  },
+  {
+    "id": "a000398",
+    "source_id": "short-011",
+    "arrival_s": 19.91113318467499
+  },
+  {
+    "id": "a000399",
+    "source_id": "short-008",
+    "arrival_s": 19.945581069372846
+  },
+  {
+    "id": "a000400",
+    "source_id": "short-000",
+    "arrival_s": 19.98826322395264
+  },
+  {
+    "id": "a000401",
+    "source_id": "short-006",
+    "arrival_s": 20.066692834864316
+  },
+  {
+    "id": "a000402",
+    "source_id": "short-010",
+    "arrival_s": 20.094796246519284
+  },
+  {
+    "id": "a000403",
+    "source_id": "short-015",
+    "arrival_s": 20.339633136423412
+  },
+  {
+    "id": "a000404",
+    "source_id": "short-005",
+    "arrival_s": 20.365040298398483
+  },
+  {
+    "id": "a000405",
+    "source_id": "short-003",
+    "arrival_s": 20.372360830131253
+  },
+  {
+    "id": "a000406",
+    "source_id": "short-007",
+    "arrival_s": 20.405206508696978
+  },
+  {
+    "id": "a000407",
+    "source_id": "short-013",
+    "arrival_s": 20.42269191905495
+  },
+  {
+    "id": "a000408",
+    "source_id": "short-001",
+    "arrival_s": 20.440879278899892
+  },
+  {
+    "id": "a000409",
+    "source_id": "short-014",
+    "arrival_s": 20.44211485196907
+  },
+  {
+    "id": "a000410",
+    "source_id": "short-011",
+    "arrival_s": 20.449524436316846
+  },
+  {
+    "id": "a000411",
+    "source_id": "short-009",
+    "arrival_s": 20.466021120755915
+  },
+  {
+    "id": "a000412",
+    "source_id": "short-008",
+    "arrival_s": 20.51680872504821
+  },
+  {
+    "id": "a000413",
+    "source_id": "short-002",
+    "arrival_s": 20.575733658842907
+  },
+  {
+    "id": "a000414",
+    "source_id": "short-012",
+    "arrival_s": 20.702707300085983
+  },
+  {
+    "id": "a000415",
+    "source_id": "short-004",
+    "arrival_s": 20.70441610606916
+  },
+  {
+    "id": "a000416",
+    "source_id": "short-011",
+    "arrival_s": 20.899368986007552
+  },
+  {
+    "id": "a000417",
+    "source_id": "short-000",
+    "arrival_s": 20.948944810416847
+  },
+  {
+    "id": "a000418",
+    "source_id": "short-003",
+    "arrival_s": 20.956882612493676
+  },
+  {
+    "id": "a000419",
+    "source_id": "short-005",
+    "arrival_s": 20.977302060940122
+  },
+  {
+    "id": "a000420",
+    "source_id": "short-009",
+    "arrival_s": 21.10812425941141
+  },
+  {
+    "id": "a000421",
+    "source_id": "short-008",
+    "arrival_s": 21.164200563546466
+  },
+  {
+    "id": "a000422",
+    "source_id": "short-006",
+    "arrival_s": 21.26181777826633
+  },
+  {
+    "id": "a000423",
+    "source_id": "short-014",
+    "arrival_s": 21.46487434655828
+  },
+  {
+    "id": "a000424",
+    "source_id": "short-015",
+    "arrival_s": 21.47238223498877
+  },
+  {
+    "id": "a000425",
+    "source_id": "short-002",
+    "arrival_s": 21.47453642902798
+  },
+  {
+    "id": "a000426",
+    "source_id": "short-010",
+    "arrival_s": 21.48497506679155
+  },
+  {
+    "id": "a000427",
+    "source_id": "short-004",
+    "arrival_s": 21.56749637368871
+  },
+  {
+    "id": "a000428",
+    "source_id": "short-001",
+    "arrival_s": 21.78678318727377
+  },
+  {
+    "id": "a000429",
+    "source_id": "short-007",
+    "arrival_s": 21.903282475537388
+  },
+  {
+    "id": "a000430",
+    "source_id": "short-013",
+    "arrival_s": 21.905439981639173
+  },
+  {
+    "id": "a000431",
+    "source_id": "short-012",
+    "arrival_s": 22.008673977793134
+  },
+  {
+    "id": "a000432",
+    "source_id": "short-010",
+    "arrival_s": 22.036285700487902
+  },
+  {
+    "id": "a000433",
+    "source_id": "short-005",
+    "arrival_s": 22.07501567111015
+  },
+  {
+    "id": "a000434",
+    "source_id": "short-014",
+    "arrival_s": 22.14753511937827
+  },
+  {
+    "id": "a000435",
+    "source_id": "short-001",
+    "arrival_s": 22.177198940782752
+  },
+  {
+    "id": "a000436",
+    "source_id": "short-003",
+    "arrival_s": 22.250855013436688
+  },
+  {
+    "id": "a000437",
+    "source_id": "short-004",
+    "arrival_s": 22.59116756024429
+  },
+  {
+    "id": "a000438",
+    "source_id": "short-013",
+    "arrival_s": 22.62231226372632
+  },
+  {
+    "id": "a000439",
+    "source_id": "short-002",
+    "arrival_s": 22.666915729715548
+  },
+  {
+    "id": "a000440",
+    "source_id": "short-000",
+    "arrival_s": 22.758381755816977
+  },
+  {
+    "id": "a000441",
+    "source_id": "short-011",
+    "arrival_s": 22.800526927704645
+  },
+  {
+    "id": "a000442",
+    "source_id": "short-007",
+    "arrival_s": 22.819354931181735
+  },
+  {
+    "id": "a000443",
+    "source_id": "short-015",
+    "arrival_s": 22.821212952128125
+  },
+  {
+    "id": "a000444",
+    "source_id": "short-009",
+    "arrival_s": 23.015718585206375
+  },
+  {
+    "id": "a000445",
+    "source_id": "short-008",
+    "arrival_s": 23.04047647716011
+  },
+  {
+    "id": "a000446",
+    "source_id": "short-012",
+    "arrival_s": 23.198511123783433
+  },
+  {
+    "id": "a000447",
+    "source_id": "short-006",
+    "arrival_s": 23.204802985562885
+  },
+  {
+    "id": "a000448",
+    "source_id": "short-009",
+    "arrival_s": 23.212447099103453
+  },
+  {
+    "id": "a000449",
+    "source_id": "short-000",
+    "arrival_s": 23.300890978463233
+  },
+  {
+    "id": "a000450",
+    "source_id": "short-006",
+    "arrival_s": 23.391365340633584
+  },
+  {
+    "id": "a000451",
+    "source_id": "short-012",
+    "arrival_s": 23.526958258497487
+  },
+  {
+    "id": "a000452",
+    "source_id": "short-013",
+    "arrival_s": 23.64959675838441
+  },
+  {
+    "id": "a000453",
+    "source_id": "short-008",
+    "arrival_s": 23.659182605865276
+  },
+  {
+    "id": "a000454",
+    "source_id": "short-007",
+    "arrival_s": 23.70128148580038
+  },
+  {
+    "id": "a000455",
+    "source_id": "short-011",
+    "arrival_s": 23.731317545148897
+  },
+  {
+    "id": "a000456",
+    "source_id": "short-003",
+    "arrival_s": 23.736311087235105
+  },
+  {
+    "id": "a000457",
+    "source_id": "short-004",
+    "arrival_s": 23.812572771463838
+  },
+  {
+    "id": "a000458",
+    "source_id": "short-010",
+    "arrival_s": 23.848840175884963
+  },
+  {
+    "id": "a000459",
+    "source_id": "short-002",
+    "arrival_s": 23.91898453323702
+  },
+  {
+    "id": "a000460",
+    "source_id": "short-001",
+    "arrival_s": 23.96389713690953
+  },
+  {
+    "id": "a000461",
+    "source_id": "short-014",
+    "arrival_s": 24.001277446729976
+  },
+  {
+    "id": "a000462",
+    "source_id": "short-015",
+    "arrival_s": 24.036906621839297
+  },
+  {
+    "id": "a000463",
+    "source_id": "short-005",
+    "arrival_s": 24.082241374173663
+  },
+  {
+    "id": "a000464",
+    "source_id": "short-007",
+    "arrival_s": 24.135435532144538
+  },
+  {
+    "id": "a000465",
+    "source_id": "short-004",
+    "arrival_s": 24.138024989521266
+  },
+  {
+    "id": "a000466",
+    "source_id": "short-013",
+    "arrival_s": 24.167383089287096
+  },
+  {
+    "id": "a000467",
+    "source_id": "short-003",
+    "arrival_s": 24.197394026300053
+  },
+  {
+    "id": "a000468",
+    "source_id": "short-010",
+    "arrival_s": 24.251071156953646
+  },
+  {
+    "id": "a000469",
+    "source_id": "short-006",
+    "arrival_s": 24.29603422441307
+  },
+  {
+    "id": "a000470",
+    "source_id": "short-009",
+    "arrival_s": 24.45682263296852
+  },
+  {
+    "id": "a000471",
+    "source_id": "short-014",
+    "arrival_s": 24.49919470551552
+  },
+  {
+    "id": "a000472",
+    "source_id": "short-001",
+    "arrival_s": 24.50575674273053
+  },
+  {
+    "id": "a000473",
+    "source_id": "short-011",
+    "arrival_s": 24.680369842846257
+  },
+  {
+    "id": "a000474",
+    "source_id": "short-000",
+    "arrival_s": 24.74648305824653
+  },
+  {
+    "id": "a000475",
+    "source_id": "short-008",
+    "arrival_s": 24.870500505417255
+  },
+  {
+    "id": "a000476",
+    "source_id": "short-005",
+    "arrival_s": 24.887771385166932
+  },
+  {
+    "id": "a000477",
+    "source_id": "short-015",
+    "arrival_s": 25.03372935140902
+  },
+  {
+    "id": "a000478",
+    "source_id": "short-002",
+    "arrival_s": 25.144688115389876
+  },
+  {
+    "id": "a000479",
+    "source_id": "short-012",
+    "arrival_s": 25.3218050088064
+  },
+  {
+    "id": "a000480",
+    "source_id": "short-000",
+    "arrival_s": 25.327547240367977
+  },
+  {
+    "id": "a000481",
+    "source_id": "short-007",
+    "arrival_s": 25.393422135660728
+  },
+  {
+    "id": "a000482",
+    "source_id": "short-004",
+    "arrival_s": 25.41287962000109
+  },
+  {
+    "id": "a000483",
+    "source_id": "short-010",
+    "arrival_s": 25.475022769021518
+  },
+  {
+    "id": "a000484",
+    "source_id": "short-008",
+    "arrival_s": 25.500988731619938
+  },
+  {
+    "id": "a000485",
+    "source_id": "short-009",
+    "arrival_s": 25.599244040016675
+  },
+  {
+    "id": "a000486",
+    "source_id": "short-011",
+    "arrival_s": 25.612978227985263
+  },
+  {
+    "id": "a000487",
+    "source_id": "short-001",
+    "arrival_s": 25.70569351463514
+  },
+  {
+    "id": "a000488",
+    "source_id": "short-006",
+    "arrival_s": 25.76515258470584
+  },
+  {
+    "id": "a000489",
+    "source_id": "short-012",
+    "arrival_s": 25.80548640572475
+  },
+  {
+    "id": "a000490",
+    "source_id": "short-003",
+    "arrival_s": 25.86189097664446
+  },
+  {
+    "id": "a000491",
+    "source_id": "short-015",
+    "arrival_s": 25.86952899459008
+  },
+  {
+    "id": "a000492",
+    "source_id": "short-005",
+    "arrival_s": 25.88393518355916
+  },
+  {
+    "id": "a000493",
+    "source_id": "short-014",
+    "arrival_s": 25.977227429254054
+  },
+  {
+    "id": "a000494",
+    "source_id": "short-013",
+    "arrival_s": 26.01246517366837
+  },
+  {
+    "id": "a000495",
+    "source_id": "short-002",
+    "arrival_s": 26.041974273097143
+  },
+  {
+    "id": "a000496",
+    "source_id": "short-011",
+    "arrival_s": 26.21210902138307
+  },
+  {
+    "id": "a000497",
+    "source_id": "short-007",
+    "arrival_s": 26.316112528437685
+  },
+  {
+    "id": "a000498",
+    "source_id": "short-002",
+    "arrival_s": 26.475940521661318
+  },
+  {
+    "id": "a000499",
+    "source_id": "short-004",
+    "arrival_s": 26.50313045763699
+  },
+  {
+    "id": "a000500",
+    "source_id": "short-000",
+    "arrival_s": 26.514188902536713
+  },
+  {
+    "id": "a000501",
+    "source_id": "short-014",
+    "arrival_s": 26.654987412797734
+  },
+  {
+    "id": "a000502",
+    "source_id": "short-012",
+    "arrival_s": 26.662863764784063
+  },
+  {
+    "id": "a000503",
+    "source_id": "short-006",
+    "arrival_s": 26.738024150750604
+  },
+  {
+    "id": "a000504",
+    "source_id": "short-015",
+    "arrival_s": 26.748683159817894
+  },
+  {
+    "id": "a000505",
+    "source_id": "short-010",
+    "arrival_s": 26.80850101358969
+  },
+  {
+    "id": "a000506",
+    "source_id": "short-013",
+    "arrival_s": 26.824322487120558
+  },
+  {
+    "id": "a000507",
+    "source_id": "short-005",
+    "arrival_s": 26.83919571881952
+  },
+  {
+    "id": "a000508",
+    "source_id": "short-001",
+    "arrival_s": 26.849809386800477
+  },
+  {
+    "id": "a000509",
+    "source_id": "short-003",
+    "arrival_s": 26.862094425209254
+  },
+  {
+    "id": "a000510",
+    "source_id": "short-008",
+    "arrival_s": 27.014320303814277
+  },
+  {
+    "id": "a000511",
+    "source_id": "short-009",
+    "arrival_s": 27.244873117021463
+  },
+  {
+    "id": "a000512",
+    "source_id": "short-002",
+    "arrival_s": 27.35308924282968
+  },
+  {
+    "id": "a000513",
+    "source_id": "short-007",
+    "arrival_s": 27.38216507186308
+  },
+  {
+    "id": "a000514",
+    "source_id": "short-008",
+    "arrival_s": 27.393773977212458
+  },
+  {
+    "id": "a000515",
+    "source_id": "short-003",
+    "arrival_s": 27.4561000271183
+  },
+  {
+    "id": "a000516",
+    "source_id": "short-012",
+    "arrival_s": 27.521399756044584
+  },
+  {
+    "id": "a000517",
+    "source_id": "short-009",
+    "arrival_s": 27.549804850351666
+  },
+  {
+    "id": "a000518",
+    "source_id": "short-000",
+    "arrival_s": 27.569813909361553
+  },
+  {
+    "id": "a000519",
+    "source_id": "short-010",
+    "arrival_s": 27.61201826992469
+  },
+  {
+    "id": "a000520",
+    "source_id": "short-004",
+    "arrival_s": 27.651958221753315
+  },
+  {
+    "id": "a000521",
+    "source_id": "short-005",
+    "arrival_s": 27.6648951664469
+  },
+  {
+    "id": "a000522",
+    "source_id": "short-014",
+    "arrival_s": 27.71098917038647
+  },
+  {
+    "id": "a000523",
+    "source_id": "short-015",
+    "arrival_s": 27.77659918734382
+  },
+  {
+    "id": "a000524",
+    "source_id": "short-013",
+    "arrival_s": 27.888082610020813
+  },
+  {
+    "id": "a000525",
+    "source_id": "short-006",
+    "arrival_s": 27.921949436462654
+  },
+  {
+    "id": "a000526",
+    "source_id": "short-001",
+    "arrival_s": 27.972494523586942
+  },
+  {
+    "id": "a000527",
+    "source_id": "short-011",
+    "arrival_s": 28.042782038440624
+  },
+  {
+    "id": "a000528",
+    "source_id": "short-007",
+    "arrival_s": 28.045621478392157
+  },
+  {
+    "id": "a000529",
+    "source_id": "short-009",
+    "arrival_s": 28.049698583927594
+  },
+  {
+    "id": "a000530",
+    "source_id": "short-010",
+    "arrival_s": 28.116536384254207
+  },
+  {
+    "id": "a000531",
+    "source_id": "short-004",
+    "arrival_s": 28.12171809136288
+  },
+  {
+    "id": "a000532",
+    "source_id": "short-011",
+    "arrival_s": 28.15287516957769
+  },
+  {
+    "id": "a000533",
+    "source_id": "short-014",
+    "arrival_s": 28.176054978915257
+  },
+  {
+    "id": "a000534",
+    "source_id": "short-012",
+    "arrival_s": 28.241294407750555
+  },
+  {
+    "id": "a000535",
+    "source_id": "short-002",
+    "arrival_s": 28.26352256027017
+  },
+  {
+    "id": "a000536",
+    "source_id": "short-015",
+    "arrival_s": 28.28407163971829
+  },
+  {
+    "id": "a000537",
+    "source_id": "short-005",
+    "arrival_s": 28.303994283519415
+  },
+  {
+    "id": "a000538",
+    "source_id": "short-001",
+    "arrival_s": 28.385108664822383
+  },
+  {
+    "id": "a000539",
+    "source_id": "short-008",
+    "arrival_s": 28.474796299658347
+  },
+  {
+    "id": "a000540",
+    "source_id": "short-003",
+    "arrival_s": 28.697436421393487
+  },
+  {
+    "id": "a000541",
+    "source_id": "short-000",
+    "arrival_s": 28.704190501652064
+  },
+  {
+    "id": "a000542",
+    "source_id": "short-013",
+    "arrival_s": 28.824251621844226
+  },
+  {
+    "id": "a000543",
+    "source_id": "short-006",
+    "arrival_s": 28.97384719287891
+  },
+  {
+    "id": "a000544",
+    "source_id": "short-013",
+    "arrival_s": 28.994642477106385
+  },
+  {
+    "id": "a000545",
+    "source_id": "short-015",
+    "arrival_s": 29.03076145905012
+  },
+  {
+    "id": "a000546",
+    "source_id": "short-006",
+    "arrival_s": 29.075294188405806
+  },
+  {
+    "id": "a000547",
+    "source_id": "short-012",
+    "arrival_s": 29.075587690184523
+  },
+  {
+    "id": "a000548",
+    "source_id": "short-008",
+    "arrival_s": 29.107780684633056
+  },
+  {
+    "id": "a000549",
+    "source_id": "short-014",
+    "arrival_s": 29.23409864499803
+  },
+  {
+    "id": "a000550",
+    "source_id": "short-004",
+    "arrival_s": 29.257535560552196
+  },
+  {
+    "id": "a000551",
+    "source_id": "short-011",
+    "arrival_s": 29.26685462449554
+  },
+  {
+    "id": "a000552",
+    "source_id": "short-007",
+    "arrival_s": 29.27728704621492
+  },
+  {
+    "id": "a000553",
+    "source_id": "short-001",
+    "arrival_s": 29.346196073936465
+  },
+  {
+    "id": "a000554",
+    "source_id": "short-009",
+    "arrival_s": 29.424917468342226
+  },
+  {
+    "id": "a000555",
+    "source_id": "short-010",
+    "arrival_s": 29.447678661150004
+  },
+  {
+    "id": "a000556",
+    "source_id": "short-005",
+    "arrival_s": 29.46277569388828
+  },
+  {
+    "id": "a000557",
+    "source_id": "short-002",
+    "arrival_s": 29.469297709088007
+  },
+  {
+    "id": "a000558",
+    "source_id": "short-003",
+    "arrival_s": 29.599188487586314
+  },
+  {
+    "id": "a000559",
+    "source_id": "short-000",
+    "arrival_s": 29.668307659672944
+  },
+  {
+    "id": "a000560",
+    "source_id": "short-007",
+    "arrival_s": 29.674923891158972
+  },
+  {
+    "id": "a000561",
+    "source_id": "short-002",
+    "arrival_s": 29.696647944889932
+  },
+  {
+    "id": "a000562",
+    "source_id": "short-006",
+    "arrival_s": 29.739097433919014
+  },
+  {
+    "id": "a000563",
+    "source_id": "short-011",
+    "arrival_s": 29.806446100501397
+  },
+  {
+    "id": "a000564",
+    "source_id": "short-008",
+    "arrival_s": 29.845834030093346
+  },
+  {
+    "id": "a000565",
+    "source_id": "short-001",
+    "arrival_s": 30.00520699858536
+  },
+  {
+    "id": "a000566",
+    "source_id": "short-003",
+    "arrival_s": 30.096713518898532
+  },
+  {
+    "id": "a000567",
+    "source_id": "short-005",
+    "arrival_s": 30.100918296330843
+  },
+  {
+    "id": "a000568",
+    "source_id": "short-000",
+    "arrival_s": 30.115850543568104
+  },
+  {
+    "id": "a000569",
+    "source_id": "short-014",
+    "arrival_s": 30.152569958640733
+  },
+  {
+    "id": "a000570",
+    "source_id": "short-009",
+    "arrival_s": 30.25986467882087
+  },
+  {
+    "id": "a000571",
+    "source_id": "short-013",
+    "arrival_s": 30.266816540424642
+  },
+  {
+    "id": "a000572",
+    "source_id": "short-012",
+    "arrival_s": 30.272884899890116
+  },
+  {
+    "id": "a000573",
+    "source_id": "short-010",
+    "arrival_s": 30.274367591620823
+  },
+  {
+    "id": "a000574",
+    "source_id": "short-015",
+    "arrival_s": 30.304769132426465
+  },
+  {
+    "id": "a000575",
+    "source_id": "short-004",
+    "arrival_s": 30.320841416123816
+  },
+  {
+    "id": "a000576",
+    "source_id": "short-005",
+    "arrival_s": 30.32245492873499
+  },
+  {
+    "id": "a000577",
+    "source_id": "short-007",
+    "arrival_s": 30.33094201175021
+  },
+  {
+    "id": "a000578",
+    "source_id": "short-009",
+    "arrival_s": 30.404606175400414
+  },
+  {
+    "id": "a000579",
+    "source_id": "short-010",
+    "arrival_s": 30.46097130891246
+  },
+  {
+    "id": "a000580",
+    "source_id": "short-008",
+    "arrival_s": 30.53149323374038
+  },
+  {
+    "id": "a000581",
+    "source_id": "short-004",
+    "arrival_s": 30.55856355458488
+  },
+  {
+    "id": "a000582",
+    "source_id": "short-015",
+    "arrival_s": 30.615353849201515
+  },
+  {
+    "id": "a000583",
+    "source_id": "short-014",
+    "arrival_s": 30.647473912009048
+  },
+  {
+    "id": "a000584",
+    "source_id": "short-011",
+    "arrival_s": 30.759502359581788
+  },
+  {
+    "id": "a000585",
+    "source_id": "short-001",
+    "arrival_s": 30.766330843811268
+  },
+  {
+    "id": "a000586",
+    "source_id": "short-003",
+    "arrival_s": 30.86352831742153
+  },
+  {
+    "id": "a000587",
+    "source_id": "short-013",
+    "arrival_s": 30.926628585654978
+  },
+  {
+    "id": "a000588",
+    "source_id": "short-012",
+    "arrival_s": 30.95464007256304
+  },
+  {
+    "id": "a000589",
+    "source_id": "short-002",
+    "arrival_s": 31.005465396146388
+  },
+  {
+    "id": "a000590",
+    "source_id": "short-006",
+    "arrival_s": 31.056851830135166
+  },
+  {
+    "id": "a000591",
+    "source_id": "short-000",
+    "arrival_s": 31.10370660793109
+  },
+  {
+    "id": "a000592",
+    "source_id": "short-008",
+    "arrival_s": 31.13331667355729
+  },
+  {
+    "id": "a000593",
+    "source_id": "short-001",
+    "arrival_s": 31.15245091041844
+  },
+  {
+    "id": "a000594",
+    "source_id": "short-007",
+    "arrival_s": 31.18292513888147
+  },
+  {
+    "id": "a000595",
+    "source_id": "short-005",
+    "arrival_s": 31.194496994241614
+  },
+  {
+    "id": "a000596",
+    "source_id": "short-002",
+    "arrival_s": 31.218350680618215
+  },
+  {
+    "id": "a000597",
+    "source_id": "short-003",
+    "arrival_s": 31.286145058126248
+  },
+  {
+    "id": "a000598",
+    "source_id": "short-014",
+    "arrival_s": 31.32191197935826
+  },
+  {
+    "id": "a000599",
+    "source_id": "short-009",
+    "arrival_s": 31.36431331538164
+  },
+  {
+    "id": "a000600",
+    "source_id": "short-010",
+    "arrival_s": 31.36517224731434
+  },
+  {
+    "id": "a000601",
+    "source_id": "short-006",
+    "arrival_s": 31.39109278914151
+  },
+  {
+    "id": "a000602",
+    "source_id": "short-013",
+    "arrival_s": 31.438880687486385
+  },
+  {
+    "id": "a000603",
+    "source_id": "short-012",
+    "arrival_s": 31.486311454549288
+  },
+  {
+    "id": "a000604",
+    "source_id": "short-000",
+    "arrival_s": 31.49892646387963
+  },
+  {
+    "id": "a000605",
+    "source_id": "short-004",
+    "arrival_s": 31.49903311889567
+  },
+  {
+    "id": "a000606",
+    "source_id": "short-015",
+    "arrival_s": 31.602147130480937
+  },
+  {
+    "id": "a000607",
+    "source_id": "short-011",
+    "arrival_s": 31.60250040274338
+  },
+  {
+    "id": "a000608",
+    "source_id": "short-010",
+    "arrival_s": 31.757063556300448
+  },
+  {
+    "id": "a000609",
+    "source_id": "short-006",
+    "arrival_s": 31.85976464933922
+  },
+  {
+    "id": "a000610",
+    "source_id": "short-015",
+    "arrival_s": 31.929194222958905
+  },
+  {
+    "id": "a000611",
+    "source_id": "short-001",
+    "arrival_s": 31.994040730482926
+  },
+  {
+    "id": "a000612",
+    "source_id": "short-013",
+    "arrival_s": 32.04988039996495
+  },
+  {
+    "id": "a000613",
+    "source_id": "short-008",
+    "arrival_s": 32.0642865253494
+  },
+  {
+    "id": "a000614",
+    "source_id": "short-002",
+    "arrival_s": 32.11888419119842
+  },
+  {
+    "id": "a000615",
+    "source_id": "short-014",
+    "arrival_s": 32.18404502547163
+  },
+  {
+    "id": "a000616",
+    "source_id": "short-004",
+    "arrival_s": 32.18964424542046
+  },
+  {
+    "id": "a000617",
+    "source_id": "short-007",
+    "arrival_s": 32.19797561336237
+  },
+  {
+    "id": "a000618",
+    "source_id": "short-012",
+    "arrival_s": 32.23024278091315
+  },
+  {
+    "id": "a000619",
+    "source_id": "short-000",
+    "arrival_s": 32.38835148032261
+  },
+  {
+    "id": "a000620",
+    "source_id": "short-009",
+    "arrival_s": 32.443720687825866
+  },
+  {
+    "id": "a000621",
+    "source_id": "short-011",
+    "arrival_s": 32.53484452191377
+  },
+  {
+    "id": "a000622",
+    "source_id": "short-003",
+    "arrival_s": 32.583102937501295
+  },
+  {
+    "id": "a000623",
+    "source_id": "short-005",
+    "arrival_s": 32.66136099735827
+  },
+  {
+    "id": "a000624",
+    "source_id": "short-010",
+    "arrival_s": 32.74270919397712
+  },
+  {
+    "id": "a000625",
+    "source_id": "short-014",
+    "arrival_s": 32.83527142086788
+  },
+  {
+    "id": "a000626",
+    "source_id": "short-015",
+    "arrival_s": 32.87209248131826
+  },
+  {
+    "id": "a000627",
+    "source_id": "short-013",
+    "arrival_s": 32.88026810936159
+  },
+  {
+    "id": "a000628",
+    "source_id": "short-004",
+    "arrival_s": 32.900830748789275
+  },
+  {
+    "id": "a000629",
+    "source_id": "short-002",
+    "arrival_s": 32.90875244550331
+  },
+  {
+    "id": "a000630",
+    "source_id": "short-003",
+    "arrival_s": 32.92196094404221
+  },
+  {
+    "id": "a000631",
+    "source_id": "short-009",
+    "arrival_s": 32.93201544497741
+  },
+  {
+    "id": "a000632",
+    "source_id": "short-000",
+    "arrival_s": 33.043342375216746
+  },
+  {
+    "id": "a000633",
+    "source_id": "short-012",
+    "arrival_s": 33.04738263537396
+  },
+  {
+    "id": "a000634",
+    "source_id": "short-006",
+    "arrival_s": 33.06389475149728
+  },
+  {
+    "id": "a000635",
+    "source_id": "short-007",
+    "arrival_s": 33.065248701808876
+  },
+  {
+    "id": "a000636",
+    "source_id": "short-011",
+    "arrival_s": 33.12172058439425
+  },
+  {
+    "id": "a000637",
+    "source_id": "short-008",
+    "arrival_s": 33.14551015664155
+  },
+  {
+    "id": "a000638",
+    "source_id": "short-005",
+    "arrival_s": 33.300307892670695
+  },
+  {
+    "id": "a000639",
+    "source_id": "short-001",
+    "arrival_s": 33.31001932046777
+  },
+  {
+    "id": "a000640",
+    "source_id": "short-007",
+    "arrival_s": 33.37502184408815
+  },
+  {
+    "id": "a000641",
+    "source_id": "short-008",
+    "arrival_s": 33.39249643609701
+  },
+  {
+    "id": "a000642",
+    "source_id": "short-009",
+    "arrival_s": 33.393207844424666
+  },
+  {
+    "id": "a000643",
+    "source_id": "short-011",
+    "arrival_s": 33.41550164717863
+  },
+  {
+    "id": "a000644",
+    "source_id": "short-005",
+    "arrival_s": 33.424645679534436
+  },
+  {
+    "id": "a000645",
+    "source_id": "short-000",
+    "arrival_s": 33.49643162333971
+  },
+  {
+    "id": "a000646",
+    "source_id": "short-014",
+    "arrival_s": 33.58954454208468
+  },
+  {
+    "id": "a000647",
+    "source_id": "short-001",
+    "arrival_s": 33.59260296221161
+  },
+  {
+    "id": "a000648",
+    "source_id": "short-012",
+    "arrival_s": 33.647918203478845
+  },
+  {
+    "id": "a000649",
+    "source_id": "short-002",
+    "arrival_s": 33.66064583884868
+  },
+  {
+    "id": "a000650",
+    "source_id": "short-010",
+    "arrival_s": 33.695892842287215
+  },
+  {
+    "id": "a000651",
+    "source_id": "short-004",
+    "arrival_s": 33.743108568314824
+  },
+  {
+    "id": "a000652",
+    "source_id": "short-003",
+    "arrival_s": 33.78396051987918
+  },
+  {
+    "id": "a000653",
+    "source_id": "short-006",
+    "arrival_s": 33.887645321025225
+  },
+  {
+    "id": "a000654",
+    "source_id": "short-015",
+    "arrival_s": 33.90467115000956
+  },
+  {
+    "id": "a000655",
+    "source_id": "short-013",
+    "arrival_s": 33.93460570519356
+  },
+  {
+    "id": "a000656",
+    "source_id": "short-010",
+    "arrival_s": 34.04133800820204
+  },
+  {
+    "id": "a000657",
+    "source_id": "short-007",
+    "arrival_s": 34.08668321942338
+  },
+  {
+    "id": "a000658",
+    "source_id": "short-005",
+    "arrival_s": 34.09733461027628
+  },
+  {
+    "id": "a000659",
+    "source_id": "short-013",
+    "arrival_s": 34.30754918263535
+  },
+  {
+    "id": "a000660",
+    "source_id": "short-002",
+    "arrival_s": 34.309072911282314
+  },
+  {
+    "id": "a000661",
+    "source_id": "short-011",
+    "arrival_s": 34.421403559308956
+  },
+  {
+    "id": "a000662",
+    "source_id": "short-014",
+    "arrival_s": 34.47656351844309
+  },
+  {
+    "id": "a000663",
+    "source_id": "short-009",
+    "arrival_s": 34.50103363224183
+  },
+  {
+    "id": "a000664",
+    "source_id": "short-015",
+    "arrival_s": 34.502702568265235
+  },
+  {
+    "id": "a000665",
+    "source_id": "short-001",
+    "arrival_s": 34.51713809329152
+  },
+  {
+    "id": "a000666",
+    "source_id": "short-006",
+    "arrival_s": 34.53758881790931
+  },
+  {
+    "id": "a000667",
+    "source_id": "short-012",
+    "arrival_s": 34.57364216052585
+  },
+  {
+    "id": "a000668",
+    "source_id": "short-000",
+    "arrival_s": 34.62181431091799
+  },
+  {
+    "id": "a000669",
+    "source_id": "short-004",
+    "arrival_s": 34.64060134799988
+  },
+  {
+    "id": "a000670",
+    "source_id": "short-008",
+    "arrival_s": 34.668133553025804
+  },
+  {
+    "id": "a000671",
+    "source_id": "short-003",
+    "arrival_s": 34.6745061291008
+  },
+  {
+    "id": "a000672",
+    "source_id": "short-001",
+    "arrival_s": 34.68428311637237
+  },
+  {
+    "id": "a000673",
+    "source_id": "short-004",
+    "arrival_s": 34.766768011698716
+  },
+  {
+    "id": "a000674",
+    "source_id": "short-010",
+    "arrival_s": 34.8785088563441
+  },
+  {
+    "id": "a000675",
+    "source_id": "short-002",
+    "arrival_s": 34.93113009228557
+  },
+  {
+    "id": "a000676",
+    "source_id": "short-015",
+    "arrival_s": 35.036920655527325
+  },
+  {
+    "id": "a000677",
+    "source_id": "short-009",
+    "arrival_s": 35.11069074859507
+  },
+  {
+    "id": "a000678",
+    "source_id": "short-008",
+    "arrival_s": 35.242970193824945
+  },
+  {
+    "id": "a000679",
+    "source_id": "short-011",
+    "arrival_s": 35.388122900169016
+  },
+  {
+    "id": "a000680",
+    "source_id": "short-012",
+    "arrival_s": 35.41589848675327
+  },
+  {
+    "id": "a000681",
+    "source_id": "short-006",
+    "arrival_s": 35.4283014871504
+  },
+  {
+    "id": "a000682",
+    "source_id": "short-013",
+    "arrival_s": 35.515114356479025
+  },
+  {
+    "id": "a000683",
+    "source_id": "short-014",
+    "arrival_s": 35.62471340208945
+  },
+  {
+    "id": "a000684",
+    "source_id": "short-000",
+    "arrival_s": 35.64353568919873
+  },
+  {
+    "id": "a000685",
+    "source_id": "short-003",
+    "arrival_s": 35.665690887233986
+  },
+  {
+    "id": "a000686",
+    "source_id": "short-005",
+    "arrival_s": 35.67658225445935
+  },
+  {
+    "id": "a000687",
+    "source_id": "short-007",
+    "arrival_s": 35.68853977541667
+  },
+  {
+    "id": "a000688",
+    "source_id": "short-001",
+    "arrival_s": 35.71714308855028
+  },
+  {
+    "id": "a000689",
+    "source_id": "short-010",
+    "arrival_s": 35.726019480523874
+  },
+  {
+    "id": "a000690",
+    "source_id": "short-015",
+    "arrival_s": 35.78072488058622
+  },
+  {
+    "id": "a000691",
+    "source_id": "short-006",
+    "arrival_s": 35.79198478658403
+  },
+  {
+    "id": "a000692",
+    "source_id": "short-014",
+    "arrival_s": 35.9042066731597
+  },
+  {
+    "id": "a000693",
+    "source_id": "short-007",
+    "arrival_s": 35.99836182208459
+  },
+  {
+    "id": "a000694",
+    "source_id": "short-013",
+    "arrival_s": 36.11494183761538
+  },
+  {
+    "id": "a000695",
+    "source_id": "short-003",
+    "arrival_s": 36.1910428951697
+  },
+  {
+    "id": "a000696",
+    "source_id": "short-008",
+    "arrival_s": 36.26457791383669
+  },
+  {
+    "id": "a000697",
+    "source_id": "short-011",
+    "arrival_s": 36.30606255750026
+  },
+  {
+    "id": "a000698",
+    "source_id": "short-012",
+    "arrival_s": 36.469900664716825
+  },
+  {
+    "id": "a000699",
+    "source_id": "short-009",
+    "arrival_s": 36.523007778276316
+  },
+  {
+    "id": "a000700",
+    "source_id": "short-000",
+    "arrival_s": 36.57458747844291
+  },
+  {
+    "id": "a000701",
+    "source_id": "short-004",
+    "arrival_s": 36.65606157951227
+  },
+  {
+    "id": "a000702",
+    "source_id": "short-005",
+    "arrival_s": 36.67431774543155
+  },
+  {
+    "id": "a000703",
+    "source_id": "short-002",
+    "arrival_s": 36.7253000717257
+  },
+  {
+    "id": "a000704",
+    "source_id": "short-006",
+    "arrival_s": 36.760380497278604
+  },
+  {
+    "id": "a000705",
+    "source_id": "short-012",
+    "arrival_s": 36.789527679025895
+  },
+  {
+    "id": "a000706",
+    "source_id": "short-003",
+    "arrival_s": 36.94186275796671
+  },
+  {
+    "id": "a000707",
+    "source_id": "short-009",
+    "arrival_s": 37.00645725364436
+  },
+  {
+    "id": "a000708",
+    "source_id": "short-011",
+    "arrival_s": 37.192918486085404
+  },
+  {
+    "id": "a000709",
+    "source_id": "short-000",
+    "arrival_s": 37.279131427248
+  },
+  {
+    "id": "a000710",
+    "source_id": "short-013",
+    "arrival_s": 37.305174274055645
+  },
+  {
+    "id": "a000711",
+    "source_id": "short-002",
+    "arrival_s": 37.30564222164113
+  },
+  {
+    "id": "a000712",
+    "source_id": "short-014",
+    "arrival_s": 37.31636734945236
+  },
+  {
+    "id": "a000713",
+    "source_id": "short-005",
+    "arrival_s": 37.34828853943549
+  },
+  {
+    "id": "a000714",
+    "source_id": "short-010",
+    "arrival_s": 37.38988371315136
+  },
+  {
+    "id": "a000715",
+    "source_id": "short-004",
+    "arrival_s": 37.39379890592219
+  },
+  {
+    "id": "a000716",
+    "source_id": "short-001",
+    "arrival_s": 37.40334160458806
+  },
+  {
+    "id": "a000717",
+    "source_id": "short-008",
+    "arrival_s": 37.51590887310402
+  },
+  {
+    "id": "a000718",
+    "source_id": "short-007",
+    "arrival_s": 37.58147117985458
+  },
+  {
+    "id": "a000719",
+    "source_id": "short-015",
+    "arrival_s": 37.683136493590354
+  },
+  {
+    "id": "a000720",
+    "source_id": "short-009",
+    "arrival_s": 37.685734523102866
+  },
+  {
+    "id": "a000721",
+    "source_id": "short-002",
+    "arrival_s": 37.77225883670941
+  },
+  {
+    "id": "a000722",
+    "source_id": "short-008",
+    "arrival_s": 37.779519978345064
+  },
+  {
+    "id": "a000723",
+    "source_id": "short-015",
+    "arrival_s": 37.80207861044876
+  },
+  {
+    "id": "a000724",
+    "source_id": "short-010",
+    "arrival_s": 37.95144898461793
+  },
+  {
+    "id": "a000725",
+    "source_id": "short-013",
+    "arrival_s": 37.979491627631056
+  },
+  {
+    "id": "a000726",
+    "source_id": "short-011",
+    "arrival_s": 38.1007503961294
+  },
+  {
+    "id": "a000727",
+    "source_id": "short-014",
+    "arrival_s": 38.139977990159984
+  },
+  {
+    "id": "a000728",
+    "source_id": "short-000",
+    "arrival_s": 38.19746618725985
+  },
+  {
+    "id": "a000729",
+    "source_id": "short-007",
+    "arrival_s": 38.230108492241065
+  },
+  {
+    "id": "a000730",
+    "source_id": "short-001",
+    "arrival_s": 38.2786487496327
+  },
+  {
+    "id": "a000731",
+    "source_id": "short-005",
+    "arrival_s": 38.32639787211391
+  },
+  {
+    "id": "a000732",
+    "source_id": "short-004",
+    "arrival_s": 38.33554175850349
+  },
+  {
+    "id": "a000733",
+    "source_id": "short-003",
+    "arrival_s": 38.35581368890452
+  },
+  {
+    "id": "a000734",
+    "source_id": "short-006",
+    "arrival_s": 38.39373162603257
+  },
+  {
+    "id": "a000735",
+    "source_id": "short-012",
+    "arrival_s": 38.46495478278806
+  },
+  {
+    "id": "a000736",
+    "source_id": "short-008",
+    "arrival_s": 38.508533242961214
+  },
+  {
+    "id": "a000737",
+    "source_id": "short-015",
+    "arrival_s": 38.510640262648394
+  },
+  {
+    "id": "a000738",
+    "source_id": "short-001",
+    "arrival_s": 38.57490125701855
+  },
+  {
+    "id": "a000739",
+    "source_id": "short-014",
+    "arrival_s": 38.58121922719181
+  },
+  {
+    "id": "a000740",
+    "source_id": "short-012",
+    "arrival_s": 38.60604119113413
+  },
+  {
+    "id": "a000741",
+    "source_id": "short-004",
+    "arrival_s": 38.61137112041735
+  },
+  {
+    "id": "a000742",
+    "source_id": "short-011",
+    "arrival_s": 38.695007727303036
+  },
+  {
+    "id": "a000743",
+    "source_id": "short-010",
+    "arrival_s": 38.71449159959039
+  },
+  {
+    "id": "a000744",
+    "source_id": "short-003",
+    "arrival_s": 38.72278598611588
+  },
+  {
+    "id": "a000745",
+    "source_id": "short-000",
+    "arrival_s": 38.76111683222572
+  },
+  {
+    "id": "a000746",
+    "source_id": "short-009",
+    "arrival_s": 38.77136421035461
+  },
+  {
+    "id": "a000747",
+    "source_id": "short-007",
+    "arrival_s": 38.776206188657696
+  },
+  {
+    "id": "a000748",
+    "source_id": "short-005",
+    "arrival_s": 38.78798948555879
+  },
+  {
+    "id": "a000749",
+    "source_id": "short-006",
+    "arrival_s": 38.831586027503796
+  },
+  {
+    "id": "a000750",
+    "source_id": "short-013",
+    "arrival_s": 38.917261118388474
+  },
+  {
+    "id": "a000751",
+    "source_id": "short-002",
+    "arrival_s": 38.97161740108224
+  },
+  {
+    "id": "a000752",
+    "source_id": "short-002",
+    "arrival_s": 39.13639666087297
+  },
+  {
+    "id": "a000753",
+    "source_id": "short-006",
+    "arrival_s": 39.162104987592954
+  },
+  {
+    "id": "a000754",
+    "source_id": "short-014",
+    "arrival_s": 39.25093663371845
+  },
+  {
+    "id": "a000755",
+    "source_id": "short-011",
+    "arrival_s": 39.26895248264172
+  },
+  {
+    "id": "a000756",
+    "source_id": "short-007",
+    "arrival_s": 39.31890761777455
+  },
+  {
+    "id": "a000757",
+    "source_id": "short-013",
+    "arrival_s": 39.31916977982906
+  },
+  {
+    "id": "a000758",
+    "source_id": "short-010",
+    "arrival_s": 39.48926140322996
+  },
+  {
+    "id": "a000759",
+    "source_id": "short-000",
+    "arrival_s": 39.564291079080505
+  },
+  {
+    "id": "a000760",
+    "source_id": "short-012",
+    "arrival_s": 39.71495779703955
+  },
+  {
+    "id": "a000761",
+    "source_id": "short-001",
+    "arrival_s": 39.73772178509642
+  },
+  {
+    "id": "a000762",
+    "source_id": "short-015",
+    "arrival_s": 39.740300118050634
+  },
+  {
+    "id": "a000763",
+    "source_id": "short-003",
+    "arrival_s": 39.741044740426936
+  },
+  {
+    "id": "a000764",
+    "source_id": "short-005",
+    "arrival_s": 39.76776135793526
+  },
+  {
+    "id": "a000765",
+    "source_id": "short-009",
+    "arrival_s": 39.768650786241324
+  },
+  {
+    "id": "a000766",
+    "source_id": "short-004",
+    "arrival_s": 39.780735101259694
+  },
+  {
+    "id": "a000767",
+    "source_id": "short-008",
+    "arrival_s": 39.78739806212361
+  },
+  {
+    "id": "a000768",
+    "source_id": "short-013",
+    "arrival_s": 39.794591690321475
+  },
+  {
+    "id": "a000769",
+    "source_id": "short-014",
+    "arrival_s": 39.876755696252076
+  },
+  {
+    "id": "a000770",
+    "source_id": "short-003",
+    "arrival_s": 39.9069093353664
+  },
+  {
+    "id": "a000771",
+    "source_id": "short-010",
+    "arrival_s": 39.917595834905676
+  },
+  {
+    "id": "a000772",
+    "source_id": "short-011",
+    "arrival_s": 39.948207830615225
+  },
+  {
+    "id": "a000773",
+    "source_id": "short-005",
+    "arrival_s": 39.97967743491013
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-11-15T14:43:37.947540+00:00",
+  "commands": [
+    [
+      "nvidia-smi",
+      "--query-gpu=name,uuid,memory.used,utilization.gpu",
+      "--format=csv"
+    ],
+    [
+      "nvidia-smi",
+      "--query-compute-apps=pid,process_name,used_gpu_memory",
+      "--format=csv"
+    ]
+  ],
+  "gpu": "name, uuid, memory.used [MiB], utilization.gpu [%]\nNVIDIA H100 80GB HBM3, GPU-a9613237-47d6-a443-813d-85ab4cfcc7c8, 0 MiB, 0 %",
+  "compute_processes": "pid, process_name, used_gpu_memory [MiB]"
+}

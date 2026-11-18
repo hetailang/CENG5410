@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.python-runtime/
+.uv-cache/
+.cache/
+.pytest_cache/
+# Local network configuration is not part of the experiment.
+/proxy_bashrc.sh
+# Reviewed result snapshots are explicitly tracked; new raw runs stay local.
+results/

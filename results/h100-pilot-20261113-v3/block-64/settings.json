@@ -1,0 +1,20 @@
+{
+  "dtype": "bfloat16",
+  "kv_cache_memory_bytes": 2147483648,
+  "max_model_len": 2048,
+  "max_num_seqs": 16,
+  "max_num_batched_tokens": 2048,
+  "async_scheduling": false,
+  "enable_prefix_caching": false,
+  "enable_chunked_prefill": true,
+  "enforce_eager": false,
+  "model": "/data/260010071/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+  "tensor_parallel_size": 1,
+  "seed": 5410,
+  "block_size": 64,
+  "attention_backend": "FLASH_ATTN",
+  "attention_config": {
+    "flash_attn_version": 3
+  },
+  "disable_log_stats": false
+}

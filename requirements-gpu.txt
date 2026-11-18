@@ -1,0 +1,11 @@
+-r requirements.txt
+# Official immutable CUDA 12.9 wheel, matching the PyTorch backend below.
+vllm @ https://wheels.vllm.ai/5df63a7203cdb9328d824a27b682e77c7b9928be/vllm-0.32.0%2Bcu129-cp38-abi3-manylinux_2_28_x86_64.whl#sha256=9918be806fb2808c406547ff4f9f43870ac6ff28dc4b179291fcf532145bb50b
+torch==2.13.0+cu129
+transformers==5.19.0
+tokenizers==0.23.3
+datasets==5.2.0
+pandas==3.1.1
+matplotlib==3.11.2
+scipy==1.17.1
+pytest==9.2.0

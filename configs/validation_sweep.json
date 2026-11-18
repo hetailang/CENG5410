@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "seed": 5410,
+  "block_sizes": [16, 32, 64],
+  "budgets_mib": {
+    "short": {"tight": 256, "critical": 352, "ample": 512},
+    "mixed": {"tight": 768, "critical": 864, "ample": 1024},
+    "long": {"tight": 1024, "critical": 1376, "ample": 1536}
+  },
+  "process_repetitions": 3,
+  "timing_repetitions": 3,
+  "worker_timeout_s": 1200,
+  "scope": "Independent validation trace, request seed 5411; all budgets and engine settings frozen from train. No retuning based on validation outcomes. Critical is a train-derived label, not a guarantee of saturation."
+}

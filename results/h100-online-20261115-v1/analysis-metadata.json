@@ -1,0 +1,9 @@
+{
+  "analyzed_at_utc": "2026-11-15T14:10:34.984221+00:00",
+  "analysis_source_sha256": "29498a157f78936b56b4f6c1c86b1de6aec3a451c013bfabee6a8352500f3959",
+  "summary_sha256": "a61bf36442e68047defeee4906fdb9322a4f138124469d2fd4a51eb41d07d58c",
+  "original_metrics_unchanged": true,
+  "additional_checks": "Queue conservation on each window; clipped step-weighted running/waiting/KV occupancy; log TTFT plots.",
+  "plot_updated_at_utc": "2026-11-15T14:42:55.882500+00:00",
+  "plot_update": "Wrap single-panel queue title; all summary bytes unchanged."
+}

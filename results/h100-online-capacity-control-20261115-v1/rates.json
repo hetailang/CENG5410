@@ -1,0 +1,34 @@
+{
+  "rates_rps": {
+    "long": {
+      "low": 3.3,
+      "high": 13.6
+    },
+    "mixed": {
+      "low": 3.9,
+      "high": 15.8
+    },
+    "short": {
+      "low": 4.5,
+      "high": 19.9
+    }
+  },
+  "calibration_capacity_rps": {
+    "long": {
+      "tight": 6.554679140627041,
+      "ample": 10.48947756358209
+    },
+    "mixed": {
+      "tight": 7.738075507828699,
+      "ample": 12.182962931250337
+    },
+    "short": {
+      "ample": 15.33885057706985,
+      "tight": 8.931451463473834
+    }
+  },
+  "calibration_fingerprint": "395a7912ac9114100f1e8ab181114c09f992275a678170a366ad55cdb10ba00b",
+  "calibration_gpu": "NVIDIA H100 80GB HBM3, GPU-a9613237-47d6-a443-813d-85ab4cfcc7c8, 580.95.05, 81559, 0, 0",
+  "trace_sha256": "a64734b9e19427fa69065994b415ab6b2d0c9a120a780141a10e219f49b3ca45",
+  "selection_rule": "low=0.5*minimum tight/ample burst rps; high=1.3*maximum, rounded to 0.1. Block 32 train only; frozen before online comparisons."
+}

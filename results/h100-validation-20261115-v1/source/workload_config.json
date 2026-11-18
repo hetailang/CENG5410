@@ -1,0 +1,41 @@
+{
+  "async_scheduling": false,
+  "attention_backend": "FLASH_ATTN",
+  "block_sizes": [
+    16,
+    32,
+    64
+  ],
+  "document_pool_size": null,
+  "dtype": "bfloat16",
+  "enable_chunked_prefill": true,
+  "enable_prefix_caching": false,
+  "enforce_eager": false,
+  "flash_attn_version": 3,
+  "kv_cache_memory_bytes": 2147483648,
+  "max_model_len": 2048,
+  "max_num_batched_tokens": 2048,
+  "max_num_seqs": 16,
+  "output_tokens": 128,
+  "prompt_ranges": {
+    "long": [
+      1280,
+      1535
+    ],
+    "short": [
+      192,
+      319
+    ]
+  },
+  "repetitions": 3,
+  "request_seed": 5411,
+  "requests_per_workload": 16,
+  "schema_version": 1,
+  "seed": 5410,
+  "split": "validation",
+  "workloads": [
+    "short",
+    "long",
+    "mixed"
+  ]
+}
