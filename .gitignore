@@ -7,5 +7,7 @@ __pycache__/
 .pytest_cache/
 # Local network configuration is not part of the experiment.
 /proxy_bashrc.sh
+# Final report is a separate Git repo (Overleaf sync).
+/CENG5410_final_report/
 # Reviewed result snapshots are explicitly tracked; new raw runs stay local.
 results/
